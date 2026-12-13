@@ -1,8 +1,8 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-13",
  "repository": "vcasana1/LIBRARY-TOTAL-28oct2026",
  "branch": "main",
- "note": "Flat folder: TP-v13/ and DOCUMENTOS_PARCIALES/ merged into the root and the whole folder renumbered. git blob ids given (identical blob id = identical bytes).",
+ "note": "Flat folder, 492 PDF renumbered alphabetically. Earlier incorporations (2026-12-08) kept with their current names; new on 2026-12-13: 360_Montgomery-Vaughan_1973_The_Large_Sieve.pdf. git blob ids given (identical blob id = identical bytes).",
  "incorporated": [
   {
    "old": "TP-v13/002_Akbary_2014.pdf",
@@ -261,93 +261,98 @@
   },
   {
    "old": "DOCUMENTOS_PARCIALES/Olver_1997_Asymptotics_Special_Functions_SOLO_Portada_Indice_8pp.pdf",
-   "new": "386_Olver_1997_Asymptotics_Special_Functions_SOLO_Portada_Indice_8pp.pdf",
+   "new": "387_Olver_1997_Asymptotics_Special_Functions_SOLO_Portada_Indice_8pp.pdf",
    "git_blob": "cafe42e29c65b7868a29e9f7962384edd5e7e471"
   },
   {
    "old": "TP-v13/093_OpenAI_2026.pdf",
-   "new": "387_OpenAI_2026.pdf",
+   "new": "388_OpenAI_2026.pdf",
    "git_blob": "a6bcdeded9bbafdaf5a826889e544f67e43bbb04"
   },
   {
    "old": "TP-v13/095_Pandey_2024.pdf",
-   "new": "389_Pandey_2024.pdf",
+   "new": "390_Pandey_2024.pdf",
    "git_blob": "dc29d8fc1e2ba3c2048ddebbfea7a2ded7101d59"
   },
   {
    "old": "TP-v13/096_Pandey_2026.pdf",
-   "new": "390_Pandey_2026.pdf",
+   "new": "391_Pandey_2026.pdf",
    "git_blob": "fd127e10586f4a3bf4de44f6cba0e1fcc6abb68d"
   },
   {
    "old": "TP-v13/099_Pollack_2023.pdf",
-   "new": "404_Pollack_2023.pdf",
+   "new": "405_Pollack_2023.pdf",
    "git_blob": "336466da43461e2b2000309d2df7602c848159c1"
   },
   {
    "old": "TP-v13/100_Rademacher_1922.pdf",
-   "new": "407_Rademacher_1922.pdf",
+   "new": "408_Rademacher_1922.pdf",
    "git_blob": "8b480de1dc08a1a7452fc1ab5d807aef092ea032"
   },
   {
    "old": "TP-v13/Resena_Cochran_Sampling_Techniques_1965.pdf",
-   "new": "412_Resena_Cochran_Sampling_Techniques_1965.pdf",
+   "new": "413_Resena_Cochran_Sampling_Techniques_1965.pdf",
    "git_blob": "179d5d16c5bb92428ad65e00175fe08d5e57529d"
   },
   {
    "old": "TP-v13/103_Rigetti_2012.pdf",
-   "new": "418_Rigetti_2012.pdf",
+   "new": "419_Rigetti_2012.pdf",
    "git_blob": "598705a62c70ca3cafda75595355c3b6ac6c716c"
   },
   {
    "old": "TP-v13/108_Sears_2012.pdf",
-   "new": "431_Sears_2012.pdf",
+   "new": "432_Sears_2012.pdf",
    "git_blob": "d7ef5070d68b5c8dae94374b878b3684d43ae7c9"
   },
   {
    "old": "TP-v13/112_Siegel_1935.pdf",
-   "new": "441_Siegel_1935.pdf",
+   "new": "442_Siegel_1935.pdf",
    "git_blob": "5257829db71956b846bc224b5eb8d9c41a200f59"
   },
   {
    "old": "TP-v13/114_Sondow_2010.pdf",
-   "new": "442_Sondow_2010.pdf",
+   "new": "443_Sondow_2010.pdf",
    "git_blob": "40c30c102738266b0c0d1c09dc0fa24da29c3c17"
   },
   {
    "old": "TP-v13/117_Stickelberger_1890.pdf",
-   "new": "450_Stickelberger_1890.pdf",
+   "new": "451_Stickelberger_1890.pdf",
    "git_blob": "491793a80c5991bd342d1b9f934b854c860cfb95"
   },
   {
    "old": "TP-v13/118_Tao_2017.pdf",
-   "new": "457_Tao_2017.pdf",
+   "new": "458_Tao_2017.pdf",
    "git_blob": "5fc54035ffae2a900b4854df8198e3fa974d8ec1"
   },
   {
    "old": "TP-v13/119_Teravainen_2025.pdf",
-   "new": "461_Teravainen_2025.pdf",
+   "new": "462_Teravainen_2025.pdf",
    "git_blob": "f2844ede4f67a640b60c28adee46a689cabaa827"
   },
   {
    "old": "TP-v13/121_Tolev_2006.pdf",
-   "new": "464_Tolev_2006.pdf",
+   "new": "465_Tolev_2006.pdf",
    "git_blob": "62eff31d011fd2f062b2c13fabfb65134f023554"
   },
   {
    "old": "TP-v13/122_Tsang_1986.pdf",
-   "new": "469_Tsang_1986.pdf",
+   "new": "470_Tsang_1986.pdf",
    "git_blob": "d0283559141522385c789615d9de7155252d58bd"
   },
   {
    "old": "TP-v13/125_Verjovsky_2026.pdf",
-   "new": "474_Verjovsky_2026.pdf",
+   "new": "475_Verjovsky_2026.pdf",
    "git_blob": "6781a6a03e43db64235933a54db809b54d4582c3"
   },
   {
    "old": "TP-v13/129_Yan_2018.pdf",
-   "new": "479_Yan_2018.pdf",
+   "new": "480_Yan_2018.pdf",
    "git_blob": "cba30b543f2b93c9d7842caa7f51da8dea87319c"
+  },
+  {
+   "old": "(uploaded by Doktor, 2026-12-13)",
+   "new": "360_Montgomery-Vaughan_1973_The_Large_Sieve.pdf",
+   "git_blob": "be0b2dc536beb454dd30e9d74a6e6e7be4144778"
   }
  ],
  "tp_v13_status_note": "# Referencias TP v13\n\nLa carpeta contiene 68 PDF (61 referencias de la lista original, más los añadidos posteriores indicados abajo). Además, 13 referencias ya estaban en la raíz: 1, 6, 9, 10, 15, 18, 38, 50, 60, 61, 73, 75 y 104.\n\nLos nombres de archivo comienzan con el número de la lista original. Algunas son prepublicaciones; la versión consta en la fuente. La referencia 77 de Lucas está dividida en tres PDF (pp. 184–196, 197–240 y 289–321).\n\nCassels: reimpresión de la edición de 1971, en tres PDF consecutivos. La reseña de Cochran no sustituye al libro, que sigue pendiente.\n\n## Añadido el 2026-12-08\n\n- Matomäki, Shao, Tao, Teräväinen, *Higher uniformity of arithmetic functions in short intervals I. All intervals*, Forum Math. Pi 11 (2023), e29, doi:10.1017/fmp.2023.28 (acceso abierto): `Matomaki-Shao-Tao-Teravainen_2023_Higher_uniformity_I_All_intervals.pdf`.\n\n## Recursos en línea\n\n- 90. [NIST DLMF § 5.11(ii)](https://dlmf.nist.gov/5.11#ii).\n- 91. [NIST Digital Library of Mathematical Functions](https://dlmf.nist.gov/).\n\nLista en texto plano con DOI: [PENDIENTES_DOI.txt](PENDIENTES_DOI.txt).\n\n## Pendientes de conseguir o verificar\n\nLas siguientes 53 referencias aún no tienen PDF verificado aquí. Se han consultado índices y, cuando se identificó, se enlaza la página del artículo. La ausencia de PDF no demuestra que sea inaccesible.\n\n- **27. Cochran (1977)**, Sampling Techniques.\n- **29. Csordas (1994)**, Lehmer pairs of zeros the de Bruijn Newman constant and the Riemann hypothesis.\n- **30. Davenport (2000)**, Multiplicative Number Theory — [fuente](https://doi.org/10.1007/978-1-4757-5927-3).\n- **31. Davenport (1937)**, On some infinite series involving arithmetical functions II.\n- **33. Dykman (1987)**, Zero-phonon lineshape of impurity centers interacting with local or quasilocal vibrations.\n- **35. Esseen (1945)**, Fourier analysis of distribution functions A mathematical study of the Laplace Gaussian law.\n- **36. Feller (1968)**, An Introduction to Probability Theory and Its Applications volume I.\n- **37. Filaseta (1992)**, On gaps between squarefree numbers II.\n- **39. Fisher (1965)**, Lectures in Theoretical Physics Brittin University of Colorado.\n- **41. Glauber (1963)**, Coherent and incoherent states of the radiation field — [fuente](https://doi.org/10.1103/physrev.131.2766).\n- **42. Gonek (1993)**, An explicit formula of Landau and its applications to the theory of the zeta-function.\n- **43. Gonek (1989)**, On negative moments of the Riemann zeta-function — [fuente](https://doi.org/10.1112/s0025579300013589).\n- **46. Gowers (2001)**, A new proof of Szemeredi's theorem — [fuente](https://doi.org/10.1007/s00039-001-0332-9).\n- **47. Grossmann (1913)**, Uber die Nullstellen der Riemannschen Zeta-Funktion und der Dirichletschen L-Funktionen.\n- **49. Hall (1982)**, Squarefree numbers on short intervals.\n- **51. Hecke (1920)**, Eine neue Art von Zetafunktionen und ihre Beziehungen zur Verteilung der Primzahlen Zweite Mitteilung.\n- **52. Heegner (1952)**, Diophantische Analysis und Modulfunktionen.\n- **54. Hildebrand (1986)**, On consecutive values of the Liouville function.\n- **55. Hoeffding (1951)**, A combinatorial central limit theorem — [fuente](https://doi.org/10.1214/aoms/1177729545).\n- **56. Hoeffding (1963)**, Probability inequalities for sums of bounded random variables.\n- **57. Hooley (1973)**, On the distribution of square-free numbers.\n- **58. Hormander (1990)**, The Analysis of Linear Partial Differential Operators I.\n- **59. Hubert (1976)**, Quadratic assignment as a general data analysis strategy — [fuente](https://doi.org/10.1111/j.2044-8317.1976.tb00714.x).\n- **65. Kobayashi (2003)**, Iwasawa theory for elliptic curves at supersingular primes.\n- **69. Lacey (1990)**, A note on the almost sure central limit theorem — [fuente](https://doi.org/10.1016/0167-7152(90)90056-d).\n- **72. Lang (1987)**, Elliptic Functions — [fuente](https://doi.org/10.1007/978-1-4612-4752-4).\n- **76. Liu (2016)**, On the distribution of squarefree numbers — [fuente](https://doi.org/10.1016/j.jnt.2015.07.013).\n- **83. Matulef (2010)**, Testing halfspaces.\n- **86. Metropolis (1983)**, Witt vectors and the algebra of necklaces.\n- **87. Milnor (1983)**, On polylogarithms Hurwitz zeta functions and the Kubert identities — [fuente](https://doi.org/10.5169/seals-52983).\n- **88. Montgomery (2007)**, Multiplicative Number Theory I Classical Theory.\n- **89. Murota (2003)**, Discrete Convex Analysis — [fuente](https://doi.org/10.1137/1.9780898718508).\n- **92. Oberhettinger (1974)**, Tables of Mellin Transforms.\n- **94. Paley (1932)**, A note on analytic functions in the unit circle — [fuente](https://doi.org/10.1017/s0305004100010112).\n- **97. Patri (2013)**, Sum of the generalized harmonic series with even natural exponent.\n- **98. Pollack (2003)**, On the p-adic L-function of a modular form at a supersingular prime — [fuente](https://doi.org/10.1215/s0012-7094-03-11835-9).\n- **101. Rankin (1938)**, The difference between consecutive prime numbers.\n- **102. Riesz (1932)**, Sur un theoreme de maximum de MM Hardy et Littlewood — [fuente](https://doi.org/10.1112/jlms/s1-7.1.10).\n- **105. Royer (1977)**, Wigner function as the expectation value of a parity operator — [fuente](https://doi.org/10.1103/physreva.15.449).\n- **106. Rudin (1971)**, Lectures on the Edge-of-the-Wedge Theorem.\n- **107. Schatte (1988)**, On strong versions of the central limit theorem.\n- **109. Selberg (1946)**, Contributions to the theory of the Riemann zeta-function.\n- **110. Sen (1972)**, Finite population sampling and weak convergence to a Brownian bridge.\n- **111. Serre (1979)**, Local Fields — [fuente](https://doi.org/10.1007/978-1-4757-5673-9).\n- **113. Silverman (2009)**, The Arithmetic of Elliptic Curves.\n- **115. Spira (1994)**, Some zeros of the Titchmarsh counterexample.\n- **116. Stark (1967)**, A complete determination of the complex quadratic fields of class-number one — [fuente](https://doi.org/10.1307/mmj/1028999653).\n- **120. Titchmarsh (1948)**, Introduction to the Theory of Fourier Integrals.\n- **123. Tsang (1985)**, The distribution of r-tuples of squarefree numbers.\n- **124. Tsang (1984)**, The distribution of the values of the Riemann zeta function.\n- **126. Vishik (1976)**, Non-archimedean measures connected with Dirichlet series — [fuente](https://doi.org/10.1070/sm1976v028n02abeh001648).\n- **127. Vlastakis (2013)**, Deterministically encoding quantum information using 100-photon Schrodinger cat states — [fuente](https://doi.org/10.1126/science.1243289).\n- **128. Whittaker (1927)**, A Course of Modern Analysis.\n\nLa referencia 39 carece de título o páginas de capítulo.\n",
