@@ -22,7 +22,7 @@
     "páginas": 21
   },
   {
-    "archivo": "020_AriasdeReyna_2003_X_Ray_of_Riemann_Zeta_Function.pdf",
+    "archivo": "021_AriasdeReyna_2003_X_Ray_of_Riemann_Zeta_Function.pdf",
     "sha256": "fe5f3135e69c4d838c94eedaef65cf18e750a855537518c668c67a3635fd8bc7",
     "autor": "Arias-de-Reyna",
     "año": "2003",
@@ -33,7 +33,7 @@
     "páginas": 42
   },
   {
-    "archivo": "031_BaezDuarte2002_2002_BaezDuarte2002.pdf",
+    "archivo": "033_BaezDuarte2002_2002_BaezDuarte2002.pdf",
     "sha256": "3ce4aff466443c71094affc1f8b6f5f0dd36cb4377dc5d2ceddbd2537c1d1819",
     "autor": "Báez-Duarte",
     "año": "2002",
@@ -44,7 +44,7 @@
     "páginas": 7
   },
   {
-    "archivo": "032_Baker-Wustholz_1993_Logarithmic_Forms_and_Group_Varieties.pdf",
+    "archivo": "034_Baker-Wustholz_1993_Logarithmic_Forms_and_Group_Varieties.pdf",
     "sha256": "4eae1d3db8d89ce6f340ddfa945cdaa21b3c4c9116c38953bf8849f408a7da85",
     "autor": "Baker y Wüstholz",
     "año": "1993",
@@ -55,7 +55,7 @@
     "páginas": 44
   },
   {
-    "archivo": "056_Beukers-Calabi-Kolk_1993_Sums_Generalized_Harmonic_Series_and_Volumes.pdf",
+    "archivo": "058_Beukers-Calabi-Kolk_1993_Sums_Generalized_Harmonic_Series_and_Volumes.pdf",
     "sha256": "6033d6b1fa877097184d72debf166f9c93c0fc3f6c796b8365abc2e949335430",
     "autor": "Beukers, Calabi y Kolk",
     "año": "1993",
@@ -66,7 +66,7 @@
     "páginas": 7
   },
   {
-    "archivo": "059_Billingsley_1995_Probability_and_Measure_3rd_ed.pdf",
+    "archivo": "061_Billingsley_1995_Probability_and_Measure_3rd_ed.pdf",
     "sha256": "1813e8c52c7424a8f4ee7181e107ff96c789c041650c61a17c29ac36b698fb45",
     "autor": "Billingsley",
     "año": "1995",
@@ -77,7 +77,7 @@
     "páginas": 608
   },
   {
-    "archivo": "106_Cashwell-Everett_1959_Ring_of_Number_Theoretic_Functions.pdf",
+    "archivo": "114_Cashwell-Everett_1959_Ring_of_Number_Theoretic_Functions.pdf",
     "sha256": "f2f632c22e26d5d45fa3ec98eda9d15dffa6af259040210bbbc969e95c26ac25",
     "autor": "Cashwell y Everett",
     "año": "1959",
@@ -88,7 +88,7 @@
     "páginas": 15
   },
   {
-    "archivo": "117_Chirre-QuesadaHerrera_2021_Second_Moment_of_Sn_on_RH_arXiv_v2.pdf",
+    "archivo": "125_Chirre-QuesadaHerrera_2021_Second_Moment_of_Sn_on_RH_arXiv_v2.pdf",
     "sha256": "bcabd5424bd0e0a0743158f504dc868d21891609143128a9224e779a8d517fad",
     "autor": "Chirre y Quesada-Herrera",
     "año": "2021",
@@ -99,7 +99,7 @@
     "páginas": 19
   },
   {
-    "archivo": "127_Colmez_2010_Fonctions_d_Une_Variable_p_Adique.pdf",
+    "archivo": "137_Colmez_2010_Fonctions_d_Une_Variable_p_Adique.pdf",
     "sha256": "452cae8f8013670d186d9ca38498a9b1cbf9a0c22d12bd8f478263b7f23f5ffa",
     "autor": "Colmez",
     "año": "2010",
@@ -110,7 +110,7 @@
     "páginas": 48
   },
   {
-    "archivo": "143_Csordas-Smith-Varga_1994_Lehmer_Pairs_and_de_Bruijn_Newman.pdf",
+    "archivo": "153_Csordas-Smith-Varga_1994_Lehmer_Pairs_and_de_Bruijn_Newman.pdf",
     "sha256": "fb10747926815461fbea468409279969f17a523873f0804ef1da26c1436caf80",
     "autor": "Csordas, Smith y Varga",
     "año": "1994",
@@ -121,7 +121,7 @@
     "páginas": 23
   },
   {
-    "archivo": "144_CullyHugill-Leong_2024_Explicit_Estimates_Zeta_Close_to_1_Line_arXiv_v3.pdf",
+    "archivo": "154_CullyHugill-Leong_2024_Explicit_Estimates_Zeta_Close_to_1_Line_arXiv_v3.pdf",
     "sha256": "fca5464078290fcfc4747fe9b18748938cbbbc06350c0e230b5f123df29afbf7",
     "autor": "Cully-Hugill y Leong",
     "año": "2024",
@@ -132,7 +132,7 @@
     "páginas": 21
   },
   {
-    "archivo": "166_Ellingsrud-Benedusi-Kuchta_2025_Discontinuous_Galerkin_Nernst_Planck.pdf",
+    "archivo": "176_Ellingsrud-Benedusi-Kuchta_2025_Discontinuous_Galerkin_Nernst_Planck.pdf",
     "sha256": "a242964c61e290b1e1058bc140d8f272932178920837c87ab2f221dccc2c095f",
     "autor": "Ellingsrud, Benedusi y Kuchta",
     "año": "2025",
@@ -143,7 +143,7 @@
     "páginas": 28
   },
   {
-    "archivo": "170_Esseen_1945_Fourier_Analysis_of_Distribution_Functions.pdf",
+    "archivo": "181_Esseen_1945_Fourier_Analysis_of_Distribution_Functions.pdf",
     "sha256": "717a6db268c14e27c2351b7ba5eb9726e3e44162a1320474cc83841f813e2386",
     "autor": "Esseen",
     "año": "1945",
@@ -154,7 +154,7 @@
     "páginas": 125
   },
   {
-    "archivo": "173_Feller_1968_Introduction_to_Probability_Vol_1_3rd_ed.pdf",
+    "archivo": "184_Feller_1968_Introduction_to_Probability_Vol_1_3rd_ed.pdf",
     "sha256": "a004de480feff77a0cc3f095b36372358bd889818d631dd14ed7486f05c537e2",
     "autor": "Feller",
     "año": "1968",
@@ -165,7 +165,7 @@
     "páginas": 525
   },
   {
-    "archivo": "175_Filaseta-Trifonov_1992_On_Gaps_Between_Squarefree_Numbers_II.pdf",
+    "archivo": "186_Filaseta-Trifonov_1992_On_Gaps_Between_Squarefree_Numbers_II.pdf",
     "sha256": "8adb277dadf7fb878efb3c2a81fb995fab783f492a9c05a8cf0f91b9931cca71",
     "autor": "Filaseta y Trifonov",
     "año": "1992",
@@ -176,7 +176,7 @@
     "páginas": 7
   },
   {
-    "archivo": "200_Garnett_2007_Bounded_Analytic_Functions.pdf",
+    "archivo": "213_Garnett_2007_Bounded_Analytic_Functions.pdf",
     "sha256": "2ad920b519a9a542ec6359c320d96cdc11354500c02ea64f78888e83525f2dc4",
     "autor": "Garnett",
     "año": "2007",
@@ -187,7 +187,7 @@
     "páginas": 471
   },
   {
-    "archivo": "208_Gonek_1989_On_Negative_Moments_of_the_Riemann_Zeta_Function.pdf",
+    "archivo": "221_Gonek_1989_On_Negative_Moments_of_the_Riemann_Zeta_Function.pdf",
     "sha256": "7fb1678cec3ff70b5c21d3481316db984ffc628515f1b8fbb4867c60653826dc",
     "autor": "Gonek",
     "año": "1989",
@@ -198,7 +198,7 @@
     "páginas": 18
   },
   {
-    "archivo": "256_Hoeffding_1963_Probability_Inequalities_for_Sums_of_Bounded_Random_Variables.pdf",
+    "archivo": "268_Hoeffding_1963_Probability_Inequalities_for_Sums_of_Bounded_Random_Variables.pdf",
     "sha256": "1ee21bfb2011ee3c9e781ab2283203e888de5fdcfdd1651c226cf44853e46f28",
     "autor": "Hoeffding",
     "año": "1963",
@@ -209,7 +209,7 @@
     "páginas": 20
   },
   {
-    "archivo": "258_Hooley_1973_Distribution_of_Square_Free_Numbers.pdf",
+    "archivo": "270_Hooley_1973_Distribution_of_Square_Free_Numbers.pdf",
     "sha256": "d9b358d92515fb8f92e898b056dc081cfa359ca1f6fe56d28afe5b1099f39d3b",
     "autor": "Hooley",
     "año": "1973",
@@ -220,7 +220,7 @@
     "páginas": 8
   },
   {
-    "archivo": "259_Hormander_2003_Analysis_Linear_Partial_Differential_Operators_I.pdf",
+    "archivo": "271_Hormander_2003_Analysis_Linear_Partial_Differential_Operators_I.pdf",
     "sha256": "fc145123c17826f2e815aad4ca7466b43b9938c2962e2911c2b06d08477cb387",
     "autor": "Hörmander",
     "año": "2003",
@@ -231,7 +231,7 @@
     "páginas": 450
   },
   {
-    "archivo": "266_Huxley-Watt_2018_Mertens_Sums_Requiring_Fewer_Values.pdf",
+    "archivo": "278_Huxley-Watt_2018_Mertens_Sums_Requiring_Fewer_Values.pdf",
     "sha256": "865c76ad024311a71973598d48fa2ad779360e7c8af6e4eaf19b7db08bb4c65b",
     "autor": "Huxley y Watt",
     "año": "2018",
@@ -242,7 +242,7 @@
     "páginas": 14
   },
   {
-    "archivo": "277_Iwaniec_1974_On_Zeros_of_Dirichlet_L_Series.pdf",
+    "archivo": "291_Iwaniec_1974_On_Zeros_of_Dirichlet_L_Series.pdf",
     "sha256": "476a74253edb7e59cc59f511e7a9f0ebc37aaf8ae99983f8075bca5553acc350",
     "autor": "Iwaniec",
     "año": "1974",
@@ -253,7 +253,7 @@
     "páginas": 8
   },
   {
-    "archivo": "288_Kaczorowski-Perelli_2011_Structure_of_the_Selberg_Class_VII.pdf",
+    "archivo": "303_Kaczorowski-Perelli_2011_Structure_of_the_Selberg_Class_VII.pdf",
     "sha256": "886764e1696edebda5edacb394fc965e1f35bd5da33feaa0926ce45dffd6bd59",
     "autor": "Kaczorowski y Perelli",
     "año": "2011",
@@ -264,7 +264,7 @@
     "páginas": 45
   },
   {
-    "archivo": "297_Karabash_2025_Spectral_Theory_and_Random_Differential_Operators.pdf",
+    "archivo": "312_Karabash_2025_Spectral_Theory_and_Random_Differential_Operators.pdf",
     "sha256": "aab9a529c5f8822249bbb9ed03c07c4cd906c4b22894593309162d6f613d7af6",
     "autor": "Karabash",
     "año": "2025",
@@ -275,7 +275,7 @@
     "páginas": 80
   },
   {
-    "archivo": "334_Kuipers-Niederreiter_1974_Uniform_Distribution_of_Sequences.pdf",
+    "archivo": "350_Kuipers-Niederreiter_1974_Uniform_Distribution_of_Sequences.pdf",
     "sha256": "b52cc1f9a3fa41489d6cb09897608e80644319a3de4a77c284a3671117068b98",
     "autor": "Kuipers y Niederreiter",
     "año": "1974",
@@ -286,7 +286,7 @@
     "páginas": 406
   },
   {
-    "archivo": "337_Lacey-Philipp_1990_Almost_Sure_Central_Limit_Theorem.pdf",
+    "archivo": "354_Lacey-Philipp_1990_Almost_Sure_Central_Limit_Theorem.pdf",
     "sha256": "b4bd98f688e9d192f58ffbb55dbf297ce502f7ce47398afb27abef67cdbdb613",
     "autor": "Lacey y Philipp",
     "año": "1990",
@@ -297,7 +297,7 @@
     "páginas": 5
   },
   {
-    "archivo": "340_Lagarias_2002_Elementary_Problem_Equivalent_to_RH.pdf",
+    "archivo": "357_Lagarias_2002_Elementary_Problem_Equivalent_to_RH.pdf",
     "sha256": "926d8343e6b729d3731e02772eb87706cf3ae6aed461ec6ddaa30bda77f30d4b",
     "autor": "Lagarias",
     "año": "2002",
@@ -308,7 +308,7 @@
     "páginas": 11
   },
   {
-    "archivo": "345_Lang_1987_Elliptic_Functions_2nd_ed.pdf",
+    "archivo": "363_Lang_1987_Elliptic_Functions_2nd_ed.pdf",
     "sha256": "c9220d56b90e657308380ef6f882f8036fdf370a2f2c0992613d154e4af297ff",
     "autor": "Lang",
     "año": "1987",
@@ -319,7 +319,7 @@
     "páginas": 319
   },
   {
-    "archivo": "356_Li_1997_Positivity_of_a_Sequence_and_the_Riemann_Hypothesis.pdf",
+    "archivo": "375_Li_1997_Positivity_of_a_Sequence_and_the_Riemann_Hypothesis.pdf",
     "sha256": "b069e4791ed6cc155e462face6541dd7d5f35999ceb897da4b1cf623871ad883",
     "autor": "Li",
     "año": "1997",
@@ -330,7 +330,7 @@
     "páginas": 9
   },
   {
-    "archivo": "359_Lim_2012_Poitou_Tate_Duality.pdf",
+    "archivo": "378_Lim_2012_Poitou_Tate_Duality.pdf",
     "sha256": "8aee1b60b0764954a0f3b3cbacacac607c0f0e3514929713a32053f3ea6a009f",
     "autor": "Lim",
     "año": "2012",
@@ -341,7 +341,7 @@
     "páginas": 37
   },
   {
-    "archivo": "372_Massart_1990_Tight_Constant_in_DKW_Inequality.pdf",
+    "archivo": "390_Massart_1990_Tight_Constant_in_DKW_Inequality.pdf",
     "sha256": "7a86415817e9a0977bd7e85de9231c92be8e809b8ac3de2faf2ad1c5e8078e94",
     "autor": "Massart",
     "año": "1990",
@@ -352,7 +352,18 @@
     "páginas": 15
   },
   {
-    "archivo": "406_Murota_2019_Survey_Operations_on_Discrete_Convex_Functions.pdf",
+    "archivo": "409_Mertens_1874.pdf",
+    "sha256": "768f101ba30d048d4d6863f38c9c63581a09c5d46be4d57929b16f49886dc163",
+    "autor": "Franz Mertens",
+    "año": "1874",
+    "título": "Ueber einige asymptotische Gesetze der Zahlentheorie",
+    "fuente": "https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0077/LOG_0018.pdf",
+    "grupo": "TP v14",
+    "nota": "J. Reine Angew. Math. 77, pp. 289–338. Copia completa de GDZ que sustituye el PDF ilegible conservando número y nombre.",
+    "páginas": 51
+  },
+  {
+    "archivo": "427_Murota_2019_Survey_Operations_on_Discrete_Convex_Functions.pdf",
     "sha256": "f91a492c25844126a524cbbcc464337e660f27073d54709fda78216c6b952b6d",
     "autor": "Murota",
     "año": "2019",
@@ -363,7 +374,7 @@
     "páginas": 47
   },
   {
-    "archivo": "409_Newman_1976_Fourier_Transforms_with_Only_Real_Zeros.pdf",
+    "archivo": "430_Newman_1976_Fourier_Transforms_with_Only_Real_Zeros.pdf",
     "sha256": "be79d9c1b0bc0920f474142593df969578b403e5feba9607427c8867a6e58679",
     "autor": "Newman",
     "año": "1976",
@@ -374,7 +385,7 @@
     "páginas": 7
   },
   {
-    "archivo": "415_Oberhettinger_1974_Tables_of_Mellin_Transforms.pdf",
+    "archivo": "436_Oberhettinger_1974_Tables_of_Mellin_Transforms.pdf",
     "sha256": "3a641897cd0cf3ce19077b4c4a9323a5edbac39ede88130ff16fd139f331fc08",
     "autor": "Oberhettinger",
     "año": "1974",
@@ -385,7 +396,7 @@
     "páginas": 284
   },
   {
-    "archivo": "447_Radziwill-Soundararajan_2015_Selberg_Central_Limit_Theorem_arXiv_v1.pdf",
+    "archivo": "472_Radziwill-Soundararajan_2015_Selberg_Central_Limit_Theorem_arXiv_v1.pdf",
     "sha256": "9b09e596dbf6f624eb645820d47b7e06f3f5cc8490e3ebfaa7ecd1add6515917",
     "autor": "Radziwiłł y Soundararajan",
     "año": "2015",
@@ -396,7 +407,7 @@
     "páginas": 12
   },
   {
-    "archivo": "459_Rodgers-Tao_2020_de_Bruijn_Newman_Constant_Non_Negative.pdf",
+    "archivo": "484_Rodgers-Tao_2020_de_Bruijn_Newman_Constant_Non_Negative.pdf",
     "sha256": "3fd968f06fc32bb9c06bd60b4009da7ee57f966ab05292179cd0819799ee2de0",
     "autor": "Rodgers y Tao",
     "año": "2020",
@@ -407,7 +418,7 @@
     "páginas": 62
   },
   {
-    "archivo": "469_Schatte_1988_On_Strong_Versions_of_the_Central_Limit_Theorem.pdf",
+    "archivo": "498_Schatte_1988_On_Strong_Versions_of_the_Central_Limit_Theorem.pdf",
     "sha256": "f32fdfa26d0d2f649a8ca9a6cd1e3fc1ffac3cf82b6f5c77d8e11d93f829121f",
     "autor": "Schatte",
     "año": "1988",
@@ -418,7 +429,7 @@
     "páginas": 8
   },
   {
-    "archivo": "476_Sen_1995_Hajek_Asymptotics.pdf",
+    "archivo": "505_Sen_1995_Hajek_Asymptotics.pdf",
     "sha256": "f6b55109297f1eb434e0884c21bc2fbbe1290a84c2a8d0894f91f6b956f63222",
     "autor": "Sen",
     "año": "1995",
@@ -429,7 +440,7 @@
     "páginas": 18
   },
   {
-    "archivo": "477_Serfling_1974_Probability_Inequalities_for_Sampling_without_Replacement.pdf",
+    "archivo": "506_Serfling_1974_Probability_Inequalities_for_Sampling_without_Replacement.pdf",
     "sha256": "12bfdb526b5259806065c284dac0973fe632ff005a344a640f79b98756988e87",
     "autor": "Serfling",
     "año": "1974",
@@ -440,7 +451,7 @@
     "páginas": 10
   },
   {
-    "archivo": "478_Serre_1979_Local_Fields.pdf",
+    "archivo": "507_Serre_1979_Local_Fields.pdf",
     "sha256": "109b461d42915da70771c70c4b551a363fc1f33412331ae2671c5c85be433112",
     "autor": "Serre",
     "año": "1979",
@@ -451,7 +462,7 @@
     "páginas": 248
   },
   {
-    "archivo": "485_Silagadze_2015_Sums_of_Generalized_Harmonic_Series.pdf",
+    "archivo": "514_Silagadze_2015_Sums_of_Generalized_Harmonic_Series.pdf",
     "sha256": "6cd44919cf4c89179f722c64e0dd4eb637b3aaf8c1785b0f0993dff46677a6d3",
     "autor": "Silagadze",
     "año": "2015",
@@ -462,7 +473,7 @@
     "páginas": 22
   },
   {
-    "archivo": "486_Silverman_2009_Arithmetic_of_Elliptic_Curves_2nd_ed.pdf",
+    "archivo": "515_Silverman_2009_Arithmetic_of_Elliptic_Curves_2nd_ed.pdf",
     "sha256": "212bac978a348d7aa61ee781b433a2dcb7eb8303d5fd9d0b122880a382823fa1",
     "autor": "Silverman",
     "año": "2009",
@@ -473,7 +484,7 @@
     "páginas": 522
   },
   {
-    "archivo": "489_Soshnikov_2002_Gaussian_Limit_for_Determinantal_Random_Point_Fields.pdf",
+    "archivo": "518_Soshnikov_2002_Gaussian_Limit_for_Determinantal_Random_Point_Fields.pdf",
     "sha256": "ee5065ad0ead23e27216f6389206cdbd50f28a9a128c84439b15fc663ad7262e",
     "autor": "Soshnikov",
     "año": "2002",
@@ -484,7 +495,7 @@
     "páginas": 17
   },
   {
-    "archivo": "497_Suriajaya_2015_Zeros_of_the_kth_Derivative_of_Zeta_arXiv_v7.pdf",
+    "archivo": "526_Suriajaya_2015_Zeros_of_the_kth_Derivative_of_Zeta_arXiv_v7.pdf",
     "sha256": "3eb7179875cee574cde63db36a5498657243379b8e8a16271ad91ac002605f80",
     "autor": "Suriajaya",
     "año": "2015",
@@ -495,7 +506,7 @@
     "páginas": 24
   },
   {
-    "archivo": "502_Tao-Teravainen_2025_Quantitative_Correlations_Prime_Factors_arXiv_v2.pdf",
+    "archivo": "531_Tao-Teravainen_2025_Quantitative_Correlations_Prime_Factors_arXiv_v2.pdf",
     "sha256": "ce10e83b10c6544e1dbff037a5e4efa0e387892e0fc596ae09dce76025d7b41e",
     "autor": "Tao y Teräväinen",
     "año": "2025",
@@ -506,7 +517,7 @@
     "páginas": 61
   },
   {
-    "archivo": "506_Tao_2023_Convergence_Alternating_Series_of_Erdos_arXiv_v2.pdf",
+    "archivo": "535_Tao_2023_Convergence_Alternating_Series_of_Erdos_arXiv_v2.pdf",
     "sha256": "e276573fc3acb1e5f8939a366c583501863dd846ff481cdd328533d7d7055396",
     "autor": "Tao",
     "año": "2023",
@@ -517,7 +528,7 @@
     "páginas": 14
   },
   {
-    "archivo": "511_Thorner-Zaman_2024_Refinements_to_PNT_for_Arithmetic_Progressions.pdf",
+    "archivo": "540_Thorner-Zaman_2024_Refinements_to_PNT_for_Arithmetic_Progressions.pdf",
     "sha256": "dccc1a0c3057863e369344d7b2f260f680dbc60744d6442b2007468ff119c95c",
     "autor": "Thorner y Zaman",
     "año": "2024",
@@ -526,5 +537,368 @@
     "grupo": "TP",
     "nota": "El PDF de revista indica 2024, vol. 306, artículo 54.",
     "páginas": 14
+  },
+  {
+    "archivo": "023_Arpaia_2026_Alpoge_Claude_Riemann_Hypothesis_Overview.pdf",
+    "sha256": "9d1ecc277b2c68f8cb5eb10a8e22b4a77989818cb3022430a67eff943bd39cb0",
+    "autor": "Mike Arpaia",
+    "año": "2026",
+    "título": "Levent Alpöge & Claude’s Proof of the Riemann Hypothesis",
+    "fuente": "https://www.arpaia.io/files/mathematics/riemann-hypothesis.pdf",
+    "grupo": "TP v14",
+    "nota": "Exposición de apoyo. Idea 9, pp. 18–19, describe el criterio de ventanas.",
+    "páginas": 36
+  },
+  {
+    "archivo": "083_Borda_2023_Reciprocals_Fractional_Parts_arXiv_v1.pdf",
+    "sha256": "b2120ab4d4d4247b7b6df1657583a65d9360eb2c2c4be13f3ea216092175a455",
+    "autor": "Bence Borda",
+    "año": "2023",
+    "título": "Remarks on sums of reciprocals of fractional parts",
+    "fuente": "https://arxiv.org/abs/2305.07394v1",
+    "grupo": "TP v14",
+    "nota": "p. 7, aplicación de los teoremas 3 y 4 al número e. Ficha L0182.",
+    "páginas": 13
+  },
+  {
+    "archivo": "136_Cohn_2006_Simple_Continued_Fraction_Expansion_e_arXiv_v3.pdf",
+    "sha256": "0e73acb119d8e686ced1c3e30ab6f61da1559cbe573fd56cb4738c8a41d732c9",
+    "autor": "Henry Cohn",
+    "año": "2006",
+    "título": "A Short Proof of the Simple Continued Fraction Expansion of e",
+    "fuente": "https://arxiv.org/abs/math/0601660v3",
+    "grupo": "TP v14",
+    "nota": "Fórmula (1). Fracción continua de e, para la ficha L0182.",
+    "páginas": 6
+  },
+  {
+    "archivo": "170_Dupuy_2026_Notes_Alpoge_Riemann_Hypothesis.pdf",
+    "sha256": "bb8bdcd21cb30865a6bfacaf762392795d8b286eb4747527dd80ba151f6ec130",
+    "autor": "Taylor Dupuy",
+    "año": "2026",
+    "título": "Notes on Alpöge’s Proof of The Riemann Hypothesis",
+    "fuente": "https://tdupu.github.io/riemann-public/riemann-book.pdf",
+    "grupo": "TP v14",
+    "nota": "Notas de exposición identificadas en portada como generadas con IA. Teorema 7.4.2, p. 175, para contrastar las hipótesis del marco. Ficha L0181.",
+    "páginas": 277
+  },
+  {
+    "archivo": "175_ElAbdalaoui-Nerurkar_2020_Sarnak_Mobius_Disjointness_Singular_Spectrum.pdf",
+    "sha256": "edcc3e6959eef86367735844ee7cef0fe93ff11330c0166ca14d4c0adce67128",
+    "autor": "El Houcein el Abdalaoui y Ajay Nerurkar",
+    "año": "2020",
+    "título": "Sarnak’s Möbius disjointness for dynamical systems with singular spectrum and dissection of Möbius flow",
+    "fuente": "https://arxiv.org/abs/2006.07646",
+    "grupo": "TP v14",
+    "nota": "Teorema 3.2 y Corolario 3.3, resultados relacionados con U00371.",
+    "páginas": 30
+  },
+  {
+    "archivo": "200_Frobenius-Stickelberger_1877_Elliptic_Functions_English_Translation_2026.pdf",
+    "sha256": "826fc64dda350cec8678f47013bdc2ebd4df247af28ff8710a9145c2c5ed1639",
+    "autor": "Ferdinand Georg Frobenius y Ludwig Stickelberger",
+    "año": "1877",
+    "título": "On the theory of elliptic functions",
+    "fuente": "https://arxiv.org/abs/2603.27466",
+    "grupo": "TP v14",
+    "nota": "Traducción inglesa de 2026 del artículo de J. Reine Angew. Math. 83, pp. 175–179. Fórmula determinantal.",
+    "páginas": 5
+  },
+  {
+    "archivo": "281_Hyde_2022_Cyclotomic_Factors_Necklace_Polynomials.pdf",
+    "sha256": "cf61b9a7bdd2a2f1a4997270543f5dd7590d7e0e2e6b5190598ca67714acfba7",
+    "autor": "Trevor Hyde",
+    "año": "2022",
+    "título": "Cyclotomic factors of necklace polynomials",
+    "fuente": "https://pages.vassar.edu/thyde/files/2023/08/Hyde-Cyclotomic-factors-of-necklace-polynomials.pdf",
+    "grupo": "TP v14",
+    "nota": "Acta Arithmetica 204.4. La introducción da la fórmula de Witt y su interpretación.",
+    "páginas": 30
+  },
+  {
+    "archivo": "283_Illies_2002_Cramer_Functions_Guinand_Equations.pdf",
+    "sha256": "d39e23ba86bad998fe6ec3d077f25b9361ec5d03e7213f2a2983646cfe628f2f",
+    "autor": "Georg Illies",
+    "año": "2002",
+    "título": "Cramér functions and Guinand equations",
+    "fuente": "https://www.impan.pl/shop/en/publication/transaction/download/product/82943",
+    "grupo": "TP v14",
+    "nota": "Acta Arithmetica 105.2. §1, antecedentes y continuación de la función de Cramér.",
+    "páginas": 16
+  },
+  {
+    "archivo": "329_Kobayashi_2002_Iwasawa_Theory_Elliptic_Curves_Supersingular.pdf",
+    "sha256": "c035ea744daec3d168cdb54be6432e5ef1d1f35bdbaab652a14c1a867a852420",
+    "autor": "Shin-ichi Kobayashi",
+    "año": "2002",
+    "título": "Iwasawa theory for elliptic curves at supersingular primes",
+    "fuente": "https://www.ms.u-tokyo.ac.jp/preprint/pdf/2002-4.pdf",
+    "grupo": "TP v14",
+    "nota": "Preprint UTMS 2002–4. Artículo publicado en Invent. Math. 152 (2003), 1–36.",
+    "páginas": 56
+  },
+  {
+    "archivo": "388_Manin_1995_Lectures_Zeta_Functions_Motives.pdf",
+    "sha256": "1e7c8c5065ba923c91491a542f9d0d8c5dc7d8c577a1433f8e27581788c67593",
+    "autor": "Yuri Manin",
+    "año": "1995",
+    "título": "Lectures on zeta functions and motives (according to Deninger and Kurokawa)",
+    "fuente": "https://www.numdam.org/item/AST_1995__228__121_0.pdf",
+    "grupo": "TP v14",
+    "nota": "Astérisque 228, pp. 121–163. Teorema 5.2.1, p. 159, equivalente al 8.2.1 de la versión de Johns Hopkins.",
+    "páginas": 44
+  },
+  {
+    "archivo": "394_Matomaki-Radziwill-Shao-Tao-Teravainen_2024_Higher_Uniformity_II_arXiv_v2.pdf",
+    "sha256": "3d37e2a093b2fc0f76f82c3acdd09a5315b1089a70e77cd3375e5278fdd93610",
+    "autor": "Kaisa Matomäki, Maksym Radziwiłł, Xuancheng Shao, Terence Tao y Joni Teräväinen",
+    "año": "2024",
+    "título": "Higher uniformity of arithmetic functions in short intervals II. Almost all intervals",
+    "fuente": "https://arxiv.org/abs/2411.05770v2",
+    "grupo": "TP v14",
+    "nota": "Teorema 1.1, cotejo de dominios y rangos en L0042.",
+    "páginas": 105
+  },
+  {
+    "archivo": "410_Mertens_1874_Ein_Beitrag_zur_analytischen_Zahlentheorie.pdf",
+    "sha256": "4f7d6ef6f7ccfa531b140d84bec130df6f38fa9da5e0b030b9d8d8fadf916953",
+    "autor": "Franz Mertens",
+    "año": "1874",
+    "título": "Ein Beitrag zur analytischen Zahlentheorie",
+    "fuente": "https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0078/LOG_0005.pdf",
+    "grupo": "TP v14",
+    "nota": "J. Reine Angew. Math. 78, pp. 46–62. DOI 10.1515/crll.1874.78.46. El escaneo incluye portada.",
+    "páginas": 18
+  },
+  {
+    "archivo": "446_OpenAI_2026_Ordinary_Two_Point_Correlations_Full_Preprint.pdf",
+    "sha256": "ccb6f339a7505db7ab158dae4b739164ed8dda32be4012b0310198dd32f5c70a",
+    "autor": "OpenAI",
+    "año": "2026",
+    "título": "Ordinary two-point correlations of multiplicative functions",
+    "fuente": "https://mathcommunity.github.io/oai-math-revised/papers/Ordinary-two-point-correlations-of-multiplicative-functions-September-24-2026/final.pdf",
+    "grupo": "TP v14",
+    "nota": "Preprint íntegro de 24 de septiembre, consultado para L0036 y el grafo binario. El PDF previo 424 tiene el árbol de páginas ilegible.",
+    "páginas": 87
+  },
+  {
+    "archivo": "454_Pei_2026_Roadmap_Alpoge_Lean_RH_Dirichlet_GRH.pdf",
+    "sha256": "115571f7519dc0a24d6414091fe07a0f1f090112708b5a2100e83a8e05c749bb",
+    "autor": "Yan Ru Pei",
+    "año": "2026",
+    "título": "A roadmap of the claimed Lean proof of the Riemann hypothesis and GRH for Dirichlet L-functions",
+    "fuente": "https://doi.org/10.5281/zenodo.24405360",
+    "grupo": "TP v14",
+    "nota": "Teorema 2.1 y §2.7. Guía de enunciados, con enlace a la versión de la autora o autor en https://peabrane.github.io/files/pei-2026-claimed-lean-proof-rh-roadmap.pdf.",
+    "páginas": 23
+  },
+  {
+    "archivo": "465_Pollack_2003_pAdic_L_Function_Supersingular_Prime.pdf",
+    "sha256": "23d0975b7d641d7d6dba7832e3cc45efb9fccf506dbedac2b78e1f8a95dcd581",
+    "autor": "Robert Pollack",
+    "año": "2003",
+    "título": "On the p-adic L-function of a modular form at a supersingular prime",
+    "fuente": "https://math.bu.edu/people/rpollack/Papers/On_the_padic_Lfunction_of_a_modular_form_at_a_ss_prime.pdf",
+    "grupo": "TP v14",
+    "nota": "§4.2 y Teorema 5.6. Artículo de Duke Math. J. 118, 523–558.",
+    "páginas": 36
+  },
+  {
+    "archivo": "491_Rubinstein_2026_Outline_Shortened_Proof_RH_v1_5_15.pdf",
+    "sha256": "c08021f3f1b783434a44d60baae8232a83a571992ac28e9ea47b2723479fd7d6",
+    "autor": "Michael O. Rubinstein",
+    "año": "2026",
+    "título": "An outline of the shortened proof of the Riemann hypothesis",
+    "fuente": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/rh-outline.pdf",
+    "grupo": "TP v14",
+    "nota": "Versión 1.5.15, 11 de diciembre de 2026. Exposición de la prueba abreviada.",
+    "páginas": 61
+  },
+  {
+    "archivo": "495_Saffari-Vaughan_1976_Fractional_Parts_X_Over_N_I.pdf",
+    "sha256": "500dd83112929a9ff7b79e74fcc39ba1f6f7270de3d52de8a3cbd0fc70102e46",
+    "autor": "Bahman Saffari y R. C. Vaughan",
+    "año": "1976",
+    "título": "On the fractional parts of x/n and related sequences. I",
+    "fuente": "https://doi.org/10.5802/aif.634",
+    "grupo": "TP v14",
+    "nota": "Ann. Inst. Fourier 26(4), 115–131. (1.9), p. 116, define la función de conteo usada en L0082.",
+    "páginas": 18
+  },
+  {
+    "archivo": "550_Ulam_2026_Dirichlet_L_Functions_Critical_Line_Expanded_Companion.pdf",
+    "sha256": "295153115a035f909faee55ea26e2fbdd9471e4f1d89439a16480bbd74011dfb",
+    "autor": "Compendio alojado por Ulam",
+    "año": "2026",
+    "título": "Dirichlet L-functions and the critical line",
+    "fuente": "https://www.ulam.ai/research/rh-long.pdf",
+    "grupo": "TP v14",
+    "nota": "Versión extensa. Teorema 2.2, Proposición 3.3 y Teorema 3.5, fichas L0180–L0181.",
+    "páginas": 93
+  },
+  {
+    "archivo": "561_Yoshida_2008_Local_Class_Field_Theory_Lubin_Tate_arXiv_v2.pdf",
+    "sha256": "923d4ef6ca1ca6baff3f195be8c54c098fba0a716ca713a89c4063c27e332ffe",
+    "autor": "Teruyoshi Yoshida",
+    "año": "2008",
+    "título": "Local class field theory via Lubin–Tate theory",
+    "fuente": "https://arxiv.org/abs/math/0606108v2",
+    "grupo": "TP v14",
+    "nota": "Lema 3.4 y Proposición 3.5, comparación de modelos para U01331.",
+    "páginas": 21
+  },
+  {
+    "archivo": "015_Andreev-Agam-Simons-Altshuler_1996_Quantum_Chaos_Irreversible_Classical_Dynamics_RMT.pdf",
+    "sha256": "d5a014707e15b6e6faabceb87e29bb0f493fa48ed693880ef3b422c20382a8ff",
+    "autor": "A. V. Andreev, O. Agam, B. D. Simons, B. L. Altshuler",
+    "año": "1996",
+    "título": "Quantum chaos, irreversible classical dynamics and random matrix theory",
+    "fuente": "https://arxiv.org/abs/cond-mat/9601001",
+    "grupo": "GOE en matrices deterministas (2026-12-20)",
+    "nota": "Derivación (física, modelo sigma) de estadística RMT para sistemas caóticos deterministas con hueco de Perron–Frobenius.",
+    "páginas": 4
+  },
+  {
+    "archivo": "070_Bogomolny_2003_Quantum_and_Arithmetical_Chaos.pdf",
+    "sha256": "030adc71bc55b35a2ebe8773f08f5932f7fa4c24a3d09e7b4e9da32401ddf750",
+    "autor": "E. Bogomolny",
+    "año": "2003",
+    "título": "Quantum and arithmetical chaos",
+    "fuente": "https://arxiv.org/abs/nlin/0312061",
+    "grupo": "GOE en matrices deterministas (2026-12-20)",
+    "nota": "Lecciones: fórmula de trazas de Selberg, correlaciones de dos puntos de ceros de zeta y del grupo modular (caos aritmético).",
+    "páginas": 103
+  },
+  {
+    "archivo": "084_Bordenave-Lelarge-Salez_2011_Rank_of_Diluted_Random_Graphs.pdf",
+    "sha256": "bd77e716d0f8ac8b9aa6e7bd2168daa8d045b133a6ff8094d977e129821816fa",
+    "autor": "C. Bordenave, M. Lelarge, J. Salez",
+    "año": "2011",
+    "título": "The rank of diluted random graphs",
+    "fuente": "https://arxiv.org/abs/0907.4244",
+    "grupo": "GOE en matrices deterministas (2026-12-20)",
+    "nota": "Ann. Probab. 39, 1097–1121, doi:10.1214/10-AOP567. Masa en 0 de la medida espectral límite de grafos dispersos.",
+    "páginas": 27
+  },
+  {
+    "archivo": "085_Bordenave-Lelarge_2010_Resolvent_of_Large_Random_Graphs.pdf",
+    "sha256": "54d77fb8cacf384703211c0244ebde068772729588fb016e5cc866378ad49725",
+    "autor": "C. Bordenave, M. Lelarge",
+    "año": "2010",
+    "título": "Resolvent of large random graphs",
+    "fuente": "https://arxiv.org/abs/0801.0155",
+    "grupo": "GOE en matrices deterministas (2026-12-20)",
+    "nota": "La convergencia local débil implica la convergencia de la medida espectral.",
+    "páginas": 25
+  },
+  {
+    "archivo": "086_Bordenave-Sen-Virag_2017_Mean_Quantum_Percolation.pdf",
+    "sha256": "9610a4c393ff571ae4305df8236df1e73830eecc5a4f2fcb67381221d0336994",
+    "autor": "C. Bordenave, A. Sen, B. Virág",
+    "año": "2017",
+    "título": "Mean quantum percolation",
+    "fuente": "https://arxiv.org/abs/1308.3755",
+    "grupo": "GOE en matrices deterministas (2026-12-20)",
+    "nota": "Parte continua y átomos de la medida espectral de grafos aleatorios unimodulares.",
+    "páginas": 32
+  },
+  {
+    "archivo": "091_Bourgade_2018_Random_Band_Matrices.pdf",
+    "sha256": "b8b15c02ac7b675471097e9c499a6d588cfd7b0c591c49b0135f2a42eaedddb0",
+    "autor": "P. Bourgade",
+    "año": "2018",
+    "título": "Random band matrices",
+    "fuente": "https://arxiv.org/abs/1807.03031",
+    "grupo": "GOE en matrices deterministas (2026-12-20)",
+    "nota": "Panorámica (ICM 2018) de universalidad y matrices de banda.",
+    "páginas": 16
+  },
+  {
+    "archivo": "129_Clement-Steinerberger_2025_Largest_Singular_Vector_Redheffer_Matrix.pdf",
+    "sha256": "ad2c45f32e0e7ddfe33d636af843a59a6506ff977faaac7965715d1b949ca105",
+    "autor": "F. Clément, S. Steinerberger",
+    "año": "2025",
+    "título": "On the largest singular vector of the Redheffer matrix",
+    "fuente": "https://arxiv.org/abs/2502.09489",
+    "grupo": "GOE en matrices deterministas (2026-12-20)",
+    "nota": "Vector singular dominante de la matriz de Redheffer.",
+    "páginas": 14
+  },
+  {
+    "archivo": "178_Erdos-Yau_2012_Universality_Local_Spectral_Statistics_Random_Matrices.pdf",
+    "sha256": "6f446600ebd7d26cbde7ead598a1de02ac61113f40966d098a6233722c8c094e",
+    "autor": "L. Erdős, H.-T. Yau",
+    "año": "2012",
+    "título": "Universality of local spectral statistics of random matrices",
+    "fuente": "https://arxiv.org/abs/1106.4986",
+    "grupo": "GOE en matrices deterministas (2026-12-20)",
+    "nota": "Panorámica del método de tres pasos (ley local, movimiento browniano de Dyson, comparación).",
+    "páginas": 37
+  },
+  {
+    "archivo": "292_Jakobson-Miller-Rivin-Rudnick_1999_Eigenvalue_Spacings_Regular_Graphs.pdf",
+    "sha256": "958b41e4f15d5595dcb8df6c15c1390a67150c5b75cb8e205644f324e70e73a5",
+    "autor": "D. Jakobson, S. D. Miller, I. Rivin, Z. Rudnick",
+    "año": "1999",
+    "título": "Eigenvalue spacings for regular graphs",
+    "fuente": "https://arxiv.org/abs/hep-th/0310002",
+    "grupo": "GOE en matrices deterministas (2026-12-20)",
+    "nota": "Estudio numérico: espaciados GOE en grafos regulares genéricos.",
+    "páginas": 21
+  },
+  {
+    "archivo": "362_Landon-Sosoe-Yau_2019_Fixed_Energy_Universality_Dyson_Brownian_Motion.pdf",
+    "sha256": "b39835b9d5b37e0337f718aea430be6a6f299105cce2b76446b538e57192fb1c",
+    "autor": "B. Landon, P. Sosoe, H.-T. Yau",
+    "año": "2019",
+    "título": "Fixed energy universality of Dyson Brownian motion",
+    "fuente": "https://arxiv.org/abs/1609.09011",
+    "grupo": "GOE en matrices deterministas (2026-12-20)",
+    "nota": "Universalidad a energía fija para dato inicial determinista más componente gaussiana.",
+    "páginas": 133
+  },
+  {
+    "archivo": "424_Muller-Heusler-Altland-Braun-Haake_2009_Periodic_Orbit_Theory_Universal_Level_Correlations.pdf",
+    "sha256": "092335077feba87225d46685378c6195ff616d52f9d8fc57cd799a493f2d13c0",
+    "autor": "S. Müller, S. Heusler, A. Altland, P. Braun, F. Haake",
+    "año": "2009",
+    "título": "Periodic-orbit theory of universal level correlations in quantum chaos",
+    "fuente": "https://arxiv.org/abs/0906.1960",
+    "grupo": "GOE en matrices deterministas (2026-12-20)",
+    "nota": "Correlador de dos puntos completo por órbitas periódicas (física), clases ortogonal y unitaria.",
+    "páginas": 44
+  },
+  {
+    "archivo": "464_Pluhar-Weidenmuller_2014_Universal_Quantum_Graphs.pdf",
+    "sha256": "6514f620ee45214637d7fbee6a73ee1a51a064b5f97f631eb6ce9a7dde10e864",
+    "autor": "Z. Pluhař, H. A. Weidenmüller",
+    "año": "2014",
+    "título": "Universal quantum graphs",
+    "fuente": "https://arxiv.org/abs/1312.2349",
+    "grupo": "GOE en matrices deterministas (2026-12-20)",
+    "nota": "Conjetura BGS para grafos cuánticos mezclantes (supersimetría, nivel de física).",
+    "páginas": 5
+  },
+  {
+    "archivo": "493_Rudnick-Sarnak-Zaharescu_2001_Spacings_Fractional_Parts_n2_alpha.pdf",
+    "sha256": "ffce24a0c7b6b8cc4005b0f831c5f535b15150feb520b375520c9e2e32a6217b",
+    "autor": "Z. Rudnick, P. Sarnak, A. Zaharescu",
+    "año": "2001",
+    "título": "The distribution of spacings between the fractional parts of n²α",
+    "fuente": "https://arxiv.org/abs/math/0002139",
+    "grupo": "GOE en matrices deterministas (2026-12-20)",
+    "nota": "Espaciados de {n²α}: conjetura de Poisson y resultados parciales.",
+    "páginas": 22
+  },
+  {
+    "archivo": "494_Rudnick_2005_Central_Limit_Theorem_Spectrum_Modular_Domain.pdf",
+    "sha256": "ba13ba1d803a618edc5d908156fd4e05bae6ea3132eb1a5ce27a71e9b89426bb",
+    "autor": "Z. Rudnick",
+    "año": "2005",
+    "título": "A central limit theorem for the spectrum of the modular domain",
+    "fuente": "https://arxiv.org/abs/math-ph/0406015",
+    "grupo": "GOE en matrices deterministas (2026-12-20)",
+    "nota": "Fluctuaciones gaussianas de recuentos suaves en el espectro del dominio modular.",
+    "páginas": 22
   }
 ]
