@@ -1,6 +1,6 @@
 # LIBRARY TOTAL
 
-**21 de diciembre de 2026.** 573 PDF numerados del 001 al 573 en orden alfabético ASCII del nombre sin número. La carpeta se renumeró entera el 20-12-2026 al incorporar 14 referencias sobre universalidad local (GOE) y matrices deterministas; todos los nombres de este índice, de `REFERENCIAS_TP-v13.md` y de `FUENTES.json` son los nuevos. La tabla nombre anterior → nombre actual está en [CAMBIOS_2026-12-20.md](CAMBIOS_2026-12-20.md).
+**22 de diciembre de 2026.** 574 PDF numerados del 001 al 574 en orden alfabético ASCII del nombre sin número. La carpeta se renumeró entera el 20-12-2026 al incorporar 14 referencias sobre universalidad local (GOE) y matrices deterministas; todos los nombres de este índice, de `REFERENCIAS_TP-v13.md` y de `FUENTES.json` son los nuevos. La tabla nombre anterior → nombre actual está en [CAMBIOS_2026-12-20.md](CAMBIOS_2026-12-20.md). Las incorporaciones posteriores de un solo PDF, con sus desplazamientos, están en [CAMBIOS_2026-12-21.md](CAMBIOS_2026-12-21.md) y [CAMBIOS_2026-12-22.md](CAMBIOS_2026-12-22.md).
 
 - [Referencias cotejadas para TP v13, incidencias y fuentes de apoyo](REFERENCIAS_TP-v13.md)
 - [Referencias adicionales pendientes de TP v13](PENDIENTES_DOI_TP-v13.txt)
@@ -28,10 +28,10 @@
 - [447_OpenAI_2026_Ordinary_Two_Point_Correlations_Full_Preprint.pdf](447_OpenAI_2026_Ordinary_Two_Point_Correlations_Full_Preprint.pdf) — Preprint íntegro de 24 de septiembre, consultado para L0036 y el grafo binario. El PDF previo 424 tiene el árbol de páginas ilegible. [Fuente](https://mathcommunity.github.io/oai-math-revised/papers/Ordinary-two-point-correlations-of-multiplicative-functions-September-24-2026/final.pdf).
 - [455_Pei_2026_Roadmap_Alpoge_Lean_RH_Dirichlet_GRH.pdf](455_Pei_2026_Roadmap_Alpoge_Lean_RH_Dirichlet_GRH.pdf) — Teorema 2.1 y §2.7. Guía de enunciados, con enlace a la versión de la autora o autor en https://peabrane.github.io/files/pei-2026-claimed-lean-proof-rh-roadmap.pdf. [Fuente](https://doi.org/10.5281/zenodo.24405360).
 - [466_Pollack_2003_pAdic_L_Function_Supersingular_Prime.pdf](466_Pollack_2003_pAdic_L_Function_Supersingular_Prime.pdf) — §4.2 y Teorema 5.6. Artículo de Duke Math. J. 118, 523–558. [Fuente](https://math.bu.edu/people/rpollack/Papers/On_the_padic_Lfunction_of_a_modular_form_at_a_ss_prime.pdf).
-- [492_Rubinstein_2026_Outline_Shortened_Proof_RH_v1_5_15.pdf](492_Rubinstein_2026_Outline_Shortened_Proof_RH_v1_5_15.pdf) — Versión 1.5.15, 11 de diciembre de 2026. Exposición de la prueba abreviada. [Fuente](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/rh-outline.pdf).
-- [496_Saffari-Vaughan_1976_Fractional_Parts_X_Over_N_I.pdf](496_Saffari-Vaughan_1976_Fractional_Parts_X_Over_N_I.pdf) — Ann. Inst. Fourier 26(4), 115–131. (1.9), p. 116, define la función de conteo usada en L0082. [Fuente](https://doi.org/10.5802/aif.634).
-- [551_Ulam_2026_Dirichlet_L_Functions_Critical_Line_Expanded_Companion.pdf](551_Ulam_2026_Dirichlet_L_Functions_Critical_Line_Expanded_Companion.pdf) — Versión extensa. Teorema 2.2, Proposición 3.3 y Teorema 3.5, fichas L0180–L0181. [Fuente](https://www.ulam.ai/research/rh-long.pdf).
-- [562_Yoshida_2008_Local_Class_Field_Theory_Lubin_Tate_arXiv_v2.pdf](562_Yoshida_2008_Local_Class_Field_Theory_Lubin_Tate_arXiv_v2.pdf) — Lema 3.4 y Proposición 3.5, comparación de modelos para U01331. [Fuente](https://arxiv.org/abs/math/0606108v2).
+- [493_Rubinstein_2026_Outline_Shortened_Proof_RH_v1_5_15.pdf](493_Rubinstein_2026_Outline_Shortened_Proof_RH_v1_5_15.pdf) — Versión 1.5.15, 11 de diciembre de 2026. Exposición de la prueba abreviada. [Fuente](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/rh-outline.pdf).
+- [497_Saffari-Vaughan_1976_Fractional_Parts_X_Over_N_I.pdf](497_Saffari-Vaughan_1976_Fractional_Parts_X_Over_N_I.pdf) — Ann. Inst. Fourier 26(4), 115–131. (1.9), p. 116, define la función de conteo usada en L0082. [Fuente](https://doi.org/10.5802/aif.634).
+- [552_Ulam_2026_Dirichlet_L_Functions_Critical_Line_Expanded_Companion.pdf](552_Ulam_2026_Dirichlet_L_Functions_Critical_Line_Expanded_Companion.pdf) — Versión extensa. Teorema 2.2, Proposición 3.3 y Teorema 3.5, fichas L0180–L0181. [Fuente](https://www.ulam.ai/research/rh-long.pdf).
+- [563_Yoshida_2008_Local_Class_Field_Theory_Lubin_Tate_arXiv_v2.pdf](563_Yoshida_2008_Local_Class_Field_Theory_Lubin_Tate_arXiv_v2.pdf) — Lema 3.4 y Proposición 3.5, comparación de modelos para U01331. [Fuente](https://arxiv.org/abs/math/0606108v2).
 
 ## Referencias de TP v13 (incorporadas a la raíz el 2026-12-08)
 
@@ -90,21 +90,21 @@ Cassels está repartido en tres archivos consecutivos (páginas del PDF 1–119,
 - [449_Pandey_2024.pdf](449_Pandey_2024.pdf)
 - [450_Pandey_2026.pdf](450_Pandey_2026.pdf)
 - [467_Pollack_2023.pdf](467_Pollack_2023.pdf)
-- [470_Rademacher_1922.pdf](470_Rademacher_1922.pdf)
-- [482_Rigetti_2012.pdf](482_Rigetti_2012.pdf)
-- [501_Sears_2012.pdf](501_Sears_2012.pdf)
-- [514_Siegel_1935.pdf](514_Siegel_1935.pdf)
-- [517_Sondow_2010.pdf](517_Sondow_2010.pdf)
-- [526_Stickelberger_1890.pdf](526_Stickelberger_1890.pdf)
-- [535_Tao_2017.pdf](535_Tao_2017.pdf)
-- [540_Teravainen_2025.pdf](540_Teravainen_2025.pdf)
-- [544_Tolev_2006.pdf](544_Tolev_2006.pdf)
-- [549_Tsang_1986.pdf](549_Tsang_1986.pdf)
-- [555_Verjovsky_2026.pdf](555_Verjovsky_2026.pdf)
-- [560_Yan_2018.pdf](560_Yan_2018.pdf)
+- [471_Rademacher_1922.pdf](471_Rademacher_1922.pdf)
+- [483_Rigetti_2012.pdf](483_Rigetti_2012.pdf)
+- [502_Sears_2012.pdf](502_Sears_2012.pdf)
+- [515_Siegel_1935.pdf](515_Siegel_1935.pdf)
+- [518_Sondow_2010.pdf](518_Sondow_2010.pdf)
+- [527_Stickelberger_1890.pdf](527_Stickelberger_1890.pdf)
+- [536_Tao_2017.pdf](536_Tao_2017.pdf)
+- [541_Teravainen_2025.pdf](541_Teravainen_2025.pdf)
+- [545_Tolev_2006.pdf](545_Tolev_2006.pdf)
+- [550_Tsang_1986.pdf](550_Tsang_1986.pdf)
+- [556_Verjovsky_2026.pdf](556_Verjovsky_2026.pdf)
+- [561_Yan_2018.pdf](561_Yan_2018.pdf)
 - [Blok-Gremmen_2016_Ecological_Innovation_Biomimicry.pdf](066_Blok-Gremmen_2016_Ecological_Innovation_Biomimicry.pdf)
 - [Matomaki-Shao-Tao-Teravainen_2023_Higher_uniformity_I_All_intervals.pdf](400_Matomaki-Shao-Tao-Teravainen_2023_Higher_uniformity_I_All_intervals.pdf) — K. Matomäki, X. Shao, T. Tao, J. Teräväinen, *Higher uniformity of arithmetic functions in short intervals I. All intervals*, Forum Math. Pi 11 (2023), e29, doi:10.1017/fmp.2023.28 (acceso abierto; añadido el 2026-12-08).
-- [Resena_Cochran_Sampling_Techniques_1965.pdf](476_Resena_Cochran_Sampling_Techniques_1965.pdf)
+- [Resena_Cochran_Sampling_Techniques_1965.pdf](477_Resena_Cochran_Sampling_Techniques_1965.pdf)
 
 ---
 
@@ -112,15 +112,15 @@ Cassels está repartido en tres archivos consecutivos (páginas del PDF 1–119,
 
 - El archivo `446_OpenAI_2026.pdf` tiene el árbol de páginas dañado. La versión íntegra que se cotejó para TP v14 se enlaza en las altas de esta edición.
 
-- PDF sin capa de texto: `098_Brent_1979_Zeros_Riemann_Zeta_Critical_Strip.pdf`, `220_Gonek_1985_Formula_Landau_Mean_Values_Zeta_INCOMPLETE_pp92-96.pdf`, `556_Volchkov_1995_Equality_Equivalent_Riemann_Hypothesis_Russian.pdf`.
-- OCR delicado en fórmulas: `030_Backlund_1916_Nullstellen_Riemannschen_Zetafunktion.pdf` y `573_vonMangoldt_1905_Verteilung_Nullstellen_Riemannschen_Funktion_Xi.pdf`.
+- PDF sin capa de texto: `098_Brent_1979_Zeros_Riemann_Zeta_Critical_Strip.pdf`, `220_Gonek_1985_Formula_Landau_Mean_Values_Zeta_INCOMPLETE_pp92-96.pdf`, `557_Volchkov_1995_Equality_Equivalent_Riemann_Hypothesis_Russian.pdf`.
+- OCR delicado en fórmulas: `030_Backlund_1916_Nullstellen_Riemannschen_Zetafunktion.pdf` y `574_vonMangoldt_1905_Verteilung_Nullstellen_Riemannschen_Funktion_Xi.pdf`.
 - PDF incompleto: `174_Edwards_1974_Riemanns_Zeta_Function.pdf` (escaneo solo de pp. impresas 1–122/311); `220_Gonek_1985_Formula_Landau_Mean_Values_Zeta_INCOMPLETE_pp92-96.pdf` (solo pp. 92–96).
-- PDF a doble página: `301_Jutila_1977_Zero_Density_Estimates_L_Functions.pdf`, `306_Kaczorowski_1991_k_Functions_Multiplicative_Number_Theory_V.pdf`, `475_Ramachandra_1976_Problems_Analytic_Number_Theory.pdf`. Comprobar página impresa y página del PDF.
+- PDF a doble página: `301_Jutila_1977_Zero_Density_Estimates_L_Functions.pdf`, `306_Kaczorowski_1991_k_Functions_Multiplicative_Number_Theory_V.pdf`, `476_Ramachandra_1976_Problems_Analytic_Number_Theory.pdf`. Comprobar página impresa y página del PDF.
 - `288_Ivic_1985_Riemann_Zeta_Theory_Applications.pdf` y `290_Ivic_2003_Riemann_Zeta_Dover_Reprint.pdf` son ediciones del mismo libro; se conservan las dos ediciones para el cotejo.
-- El preprint `016_Anonymous_2026_Unexpected_Phase_Summation_Patterns_Riemann_Zeros.pdf` es anónimo y no es un artículo de Riemann. La fuente de Riemann se encuentra en `480_Riemann-Wilkins_1859_Prime_Counting_English_Translation.pdf` (transcripción en alemán).
+- El preprint `016_Anonymous_2026_Unexpected_Phase_Summation_Patterns_Riemann_Zeros.pdf` es anónimo y no es un artículo de Riemann. La fuente de Riemann se encuentra en `481_Riemann-Wilkins_1859_Prime_Counting_English_Translation.pdf` (transcripción en alemán).
 - `128_Claude_2026_More_Than_Two_Thirds_Zeros_Zeta_Critical_Line.pdf` no es la versión arXiv firmada por L. Alpöge y R. Furman (arXiv:2608.13637v2).
-- Verificar antes de citar: `155_Dannon_2008_Riemann_Zeta_Function.pdf`, `554_Vega_2023_Simple_Proof_Riemann_Hypothesis.pdf`, `564_Youvan_2024_Phase_Winding_Riemann_Zeta.pdf` y `016_Anonymous_2026_Unexpected_Phase_Summation_Patterns_Riemann_Zeros.pdf` (sin revisión por pares acreditada).
-- PDF sin capa de texto (solo consulta visual): también `360_Landau_1905_Uber_Einen_Satz_Von_Tschebyschef.pdf` y `478_Ribet_1976_Modular_Construction_Unramified_p_Extensions.pdf`.
+- Verificar antes de citar: `155_Dannon_2008_Riemann_Zeta_Function.pdf`, `555_Vega_2023_Simple_Proof_Riemann_Hypothesis.pdf`, `565_Youvan_2024_Phase_Winding_Riemann_Zeta.pdf` y `016_Anonymous_2026_Unexpected_Phase_Summation_Patterns_Riemann_Zeros.pdf` (sin revisión por pares acreditada).
+- PDF sin capa de texto (solo consulta visual): también `360_Landau_1905_Uber_Einen_Satz_Von_Tschebyschef.pdf` y `479_Ribet_1976_Modular_Construction_Unramified_p_Extensions.pdf`.
 - Bibliografía de Alpöge (§21): la referencia [3] Behrend (PNAS 32, 1946, 331–332) figura en la biblioteca. Consultar el catálogo por autor y título. Las referencias [9] Davenport–Montgomery (3.ª ed.) y [15] Howe 1979 no se incorporaron porque ya las tienes; en la biblioteca figura la 2.ª ed. de Davenport (1980) y, como sustituto abierto de Howe, `212_Gan-Takeda_2016_Proof_Howe_Duality_Conjecture_arXiv_v4.pdf`. [1] (código Lean, commit 7cbf7a0c…) y [28] (página de verificación de Sutherland) no son PDF y permanecen en Descargas, fuera de la carpeta plana.
 - Incorporación del 2026-11-23: sin capa de texto (solo consulta visual) `077_Bombieri_1978_On_Exponential_Sums_in_Finite_Fields_II.pdf`, `209_Gallagher_1971_A_Larger_Sieve.pdf`, `276_Hurwitz_1899_Lemniscatische_Functionen.pdf` y `321_Katz_1981_Divisibilities_Congruences_Cartier_Duality.pdf`; solo la portada tiene texto y el resto es escaneo en `316_Katz_1975_Congruences_Bernoulli_Hurwitz.pdf`, `320_Katz_1978_pAdic_L_Functions_for_CM_Fields.pdf` y `233_Gross-Zagier_1985_On_Singular_Moduli.pdf`. `075_Bombieri_1966_On_Exponential_Sums_in_Finite_Fields_Russian_1968.pdf` es la traducción rusa de 1968 del artículo de Bombieri de 1966 (el original inglés, Amer. J. Math. 88, falta). `209_Gallagher_1971_A_Larger_Sieve.pdf` es un escaneo a doble página (pp. 77–81, con la p. 76 del artículo anterior). `276_Hurwitz_1899_Lemniscatische_Functionen.pdf` está extraído del volumen 51 digitalizado (el DOI de la reimpresión citado en v4 corresponde a otro capítulo). Los dos PDF sueltos de Gross–Zagier se incorporaron una sola vez.
 
@@ -165,11 +165,11 @@ Esta lista recoge ausencias detectadas por coincidencia de título/autor en el i
 - `289_Ivic_2001_Sums_Over_Ordinates_Zeta_Zeros.pdf` — G(s) = Σ_{γ>0} γ^{-s}; evaluación de sumas sobre γ e integrales de S(T). **Referencia base.**
 - `427_Murahara-Onozuka_2025_Equidistribution_A_Points_Zeta_Derivatives.pdf` — sumas exponenciales sobre a-puntos de derivadas de ζ, siguiendo a Fujii. arXiv:2510.07710
 - `016_Anonymous_2026_Unexpected_Phase_Summation_Patterns_Riemann_Zeros.pdf` **(preprint anónimo; revisar procedencia)** — sumas parciales S(N)=Σ e^{iγ_n}, banda estrecha de |S(N)|, picos y espaciados multimodales. Directamente sobre tu problema.
-- `564_Youvan_2024_Phase_Winding_Riemann_Zeta.pdf` — dinámica de bobinado de fase de ζ, heatmaps y estadística. Sin arbitraje.
+- `565_Youvan_2024_Phase_Winding_Riemann_Zeta.pdf` — dinámica de bobinado de fase de ζ, heatmaps y estadística. Sin arbitraje.
 - `188_Ford-Meng-Zaharescu_2017_Simultaneous_Fractional_Parts.pdf` — distribución simultánea de {α_1γ,…,α_nγ}. arXiv:1511.06814
 - `189_Ford-Soundararajan-Zaharescu_2009_Imaginary_Parts_II.pdf` — partes fraccionarias de αγ, continuación. arXiv:0805.2745
 - `190_Ford-Zaharescu_2005_Imaginary_Parts_Zeta_Zeros.pdf` — partes fraccionarias de αγ, primer trabajo de la serie.
-- `497_Saffari-Vaughan_1977_Fractional_Parts_X_Over_N_II.pdf` — partes fraccionarias de x/n y sucesiones relacionadas.
+- `498_Saffari-Vaughan_1977_Fractional_Parts_X_Over_N_II.pdf` — partes fraccionarias de x/n y sucesiones relacionadas.
 - `025_Aryan_2022_Extension_Landau_Gonek_Formula_Published.pdf` — versión publicada de la extensión de la fórmula de Landau–Gonek. J. Number Theory 233 (2022) 389–404
 - `220_Gonek_1985_Formula_Landau_Mean_Values_Zeta_INCOMPLETE_pp92-96.pdf` — Gonek, fórmula de Landau y valores medios de ζ; **incompleto (solo pp. 92–96) y sin capa de texto**
 - `236_Guillera_2013_Sums_Nontrivial_Zeros_Riemann_Zeta.pdf` — identidades con sumas sobre los ceros no triviales; desarrollos asintóticos en la línea de Cramér. arXiv:1307.5723
@@ -196,9 +196,9 @@ Esta lista recoge ausencias detectadas por coincidencia de título/autor en el i
 
 ## 3. Gaps entre ceros y arg ζ
 
-- `573_vonMangoldt_1905_Verteilung_Nullstellen_Riemannschen_Funktion_Xi.pdf` — H. von Mangoldt, *Zur Verteilung der Nullstellen der Riemannschen Funktion ξ(t)*, Math. Ann. 60 (1905) 1–19, doi:10.1007/BF01447494. p. 1: |N(T) − (T/2π)log(T/2πe)| < 0.43200 log T + 1.91662 log log T + 13.07873 para T > 28.558 (primera fila de la tabla de récords).
+- `574_vonMangoldt_1905_Verteilung_Nullstellen_Riemannschen_Funktion_Xi.pdf` — H. von Mangoldt, *Zur Verteilung der Nullstellen der Riemannschen Funktion ξ(t)*, Math. Ann. 60 (1905) 1–19, doi:10.1007/BF01447494. p. 1: |N(T) − (T/2π)log(T/2πe)| < 0.43200 log T + 1.91662 log log T + 13.07873 para T > 28.558 (primera fila de la tabla de récords).
 - `030_Backlund_1916_Nullstellen_Riemannschen_Zetafunktion.pdf` — R. J. Backlund, *Über die Nullstellen der Riemannschen Zetafunktion*, Acta Math. 41 (1916) 345–375, doi:10.1007/BF02422950. Q(T) = N(T) − (T/2π log T/2π − T/2π + 7/8) (p. 354); (39): |Q(T)| < 0.137 log T + 0.443 log log T + 4.350, válida para todo T ≥ 2 (pp. 355, 375). En p. 355 cita a von Mangoldt (0.43200, 1.91662, 12.20375; T > 28.558) y Grossmann (0.29062, 1.7862, 6.13695; T > 50), y su propia cota de 1914 (T > 200).
-- `547_Trudgian_2012_Improved_Upper_Bound_Argument_Zeta.pdf` — T. S. Trudgian, *An improved upper bound for the argument of the Riemann zeta-function on the critical line*, Math. Comp. 81 (2012) 1053–1061, doi:10.1090/S0025-5718-2011-02537-8. Thm. 1: |S(t)| ≤ 1.998 + 0.17 log t para t > t₀ > e.
+- `548_Trudgian_2012_Improved_Upper_Bound_Argument_Zeta.pdf` — T. S. Trudgian, *An improved upper bound for the argument of the Riemann zeta-function on the critical line*, Math. Comp. 81 (2012) 1053–1061, doi:10.1090/S0025-5718-2011-02537-8. Thm. 1: |S(t)| ≤ 1.998 + 0.17 log t para t > t₀ > e.
 - `203_Fujii_1974_Zeros_Dirichlet_L_Functions_I.pdf` — momentos de S(t+h)−S(t) (y de L(s,χ)) en intervalos cortos, con prueba; incondicional. Trans. AMS 196 (1974), DOI 10.1090/S0002-9947-1974-0349603-2
 - `206_Fujii_1981_Zeros_Dirichlet_L_Functions_II_Corrections.pdf` — pruebas completas de consecuencias del teorema principal de Fujii 1974 (momentos de S(t+h)−S(t)), con correcciones a la parte I y a los artículos siguientes. Trans. AMS 267 (1981).
 - `205_Fujii_1975_Distribution_Zeros_Zeta_Short_Intervals.pdf` — momentos de S(t+h)−S(t) en intervalos cortos (anuncio, sin pruebas). Bull. AMS 81 (1975), DOI 10.1090/S0002-9904-1975-13674-3
@@ -210,14 +210,14 @@ Esta lista recoge ausencias detectadas por coincidencia de título/autor en el i
 - `287_Ivic-Korolev_2018_Distribution_Values_Argument_Zeta.pdf` — distribución del signo de S(t): medida de {t∈[T,T+H]: S(t)>0} para T^{27/82+ε} ≤ H ≤ T.
 - `340_Korolev_2016_Extreme_Values_S_Short_Intervals_Indian_J.pdf` — máximo y mínimo de S(t) en segmentos muy cortos de la recta crítica, bajo RH. Indian J. Pure Appl. Math. 47 (2016) 603–615, DOI 10.1007/s13226-016-0205-4
 - `286_Inoue_2024_Note_On_r_Gaps_Between_Zeros_Zeta.pdf` — prueba del resultado anunciado por Selberg sobre r-gaps. arXiv:2303.06613
-- `569_Zhao_2026_Density_Results_r_Gaps_Between_Zeros_Zeta.pdf` — resultados de densidad para r-gaps. arXiv:2603.17334
+- `570_Zhao_2026_Density_Results_r_Gaps_Between_Zeros_Zeta.pdf` — resultados de densidad para r-gaps. arXiv:2603.17334
 - `338_Korolev_2012_Gram_Law_Argument_Riemann_Zeta_Publ_Inst_Math.pdf` — ley de Gram y S(t) en los puntos de Gram; fórmulas de Selberg para momentos de Δ_n en intervalos cortos (Teorema 4.2). Publ. Inst. Math. 92(106) (2012), DOI 10.2298/PIM1206053K
 - `339_Korolev_2012_Gram_Law_Riemann_Zeta.pdf` — ley de Gram, fórmulas de Selberg. arXiv:1011.3997
 - `336_Korolev_2010_Gram_Law_Selberg_Conjecture_Zeros_Izv_Math.pdf` — ley de Gram y conjetura de Selberg sobre la distribución de los ceros. Izv. Math. 74 (2010) 743, DOI 10.1070/IM2010v074n04ABEH002506
 - `337_Korolev_2011_Gram_Law_Argument_Riemann_Zeta_arXiv.pdf` — S(t) en los puntos de Gram; panorámica de los sentidos de "ley de Gram"; fórmulas de Selberg. arXiv:1106.0516
 - `341_Korolev_2016_Gram_Law_Theory_Zeta_Part1_Proc_Steklov.pdf` — monografía (146 pág.) sobre la ley de Gram en la teoría de ζ, parte 1. Proc. Steklov Inst. Math. 292, suppl. 2 (2016) S1–S146, DOI 10.1134/S0081543816030019
 - `294_Jerby_2023_New_Discriminant_Hardy_Z_Function_Corrected_Gram_Law.pdf` — discriminante Δ_n(a) de Z(t), ley de Gram corregida. arXiv:2310.14415
-- `546_Trudgian_2008_Gram_Law_Fails_Positive_Proportion_Of_The_Time.pdf` — proporción positiva de fallos de la ley de Gram y de éxitos débiles. arXiv:0811.0883
+- `547_Trudgian_2008_Gram_Law_Fails_Positive_Proportion_Of_The_Time.pdf` — proporción positiva de fallos de la ley de Gram y de éxitos débiles. arXiv:0811.0883
 - `194_Franca-LeClair_2014_Statistical_Properties_Riemann_Zeros_Explicit_Equation_nth_Zero.pdf` — ecuación para el n-ésimo cero con Lambert W (ỹ_n, sin puntos de Gram ni ley de Gram) y término arg ζ; reconstruye π(x) con ceros sintéticos. arXiv:1307.8395
 - `195_Franca-LeClair_2014_Theory_Zeros_Riemann_Zeta_And_Other_L_Functions.pdf` — notas de curso: ceros de la línea crítica ↔ ceros del coseno, ecuación del n-ésimo cero, L-funciones. arXiv:1407.4358
 - `197_Franca-LeClair_2015_Transcendental_Equations_Individual_Zeros_L_Functions_CNTP_Published.pdf` — versión publicada de la ecuación trascendente del n-ésimo cero (CNTP 9 (2015) 1–50).
@@ -226,7 +226,7 @@ Esta lista recoge ausencias detectadas por coincidencia de título/autor en el i
 - `145_Conrey_1989_More_Than_Two_Fifths_Zeros_Critical_Line.pdf` — Conrey, más de dos quintos de los ceros en la recta crítica. J. reine angew. Math. 399 (1989)
 - `196_Franca-LeClair_2015_Transcendental_Equations_Individual_Zeros_L_Functions.pdf` — versión arXiv de las ecuaciones trascendentes para ceros individuales (publicada: `197_Franca-LeClair_2015_Transcendental_Equations_Individual_Zeros_L_Functions_CNTP_Published.pdf`). arXiv:1502.06003
 - `248_Hasanalizade-Shen-Wong_2022_Counting_Zeros_Riemann_Zeta.pdf` — cota explícita |N(T) − (T/2π)log(T/2πe)| ≤ 0.1038 log T + 0.2573 log log T + 9.3675. arXiv:2107.06506
-- `548_Trudgian_2014_Improved_Upper_Bound_Argument_Zeta_II.pdf` — cota superior mejorada para S(T) en la recta crítica, II. arXiv:1208.5846v2 (el PDF lleva la plantilla de Math. Comp.); publicado en J. Number Theory 134 (2014) 280–292, doi:10.1016/j.jnt.2013.07.017. Lema 3: Phragmén–Lindelöf con logaritmos; con potencias distintas del logaritmo su prueba tiene un hueco, corregido por Fiori (§7).
+- `549_Trudgian_2014_Improved_Upper_Bound_Argument_Zeta_II.pdf` — cota superior mejorada para S(T) en la recta crítica, II. arXiv:1208.5846v2 (el PDF lleva la plantilla de Math. Comp.); publicado en J. Number Theory 134 (2014) 280–292, doi:10.1016/j.jnt.2013.07.017. Lema 3: Phragmén–Lindelöf con logaritmos; con potencias distintas del logaritmo su prueba tiene un hueco, corregido por Fiori (§7).
 - `052_Bennett-Martin-OBryant-Rechnitzer_2021_Counting_Zeros_Dirichlet_L_Functions.pdf` — M. A. Bennett, G. Martin, K. O'Bryant, A. Rechnitzer, *Counting zeros of Dirichlet L-functions*, arXiv:2005.02989v1 (2020); publicado en Math. Comp. 90 (2021) 1455–1482, doi:10.1090/mcom/3599. Cotas explícitas de N(T,χ) para conductor q > 1 y T ≥ 5/7; nueva cota de |L(s,χ)| para σ < −1/2. Fuente de la función 𝓔(T,d) del método de Backlund que usan Bellotti–Wong y `rvm_clock_envelope` (Teorema 3.5).
 
 ## 4. RMT, GUE/CUE y estadística de espaciados
@@ -237,7 +237,7 @@ Esta lista recoge ausencias detectadas por coincidencia de título/autor en el i
 - `087_Bornemann-Forrester-Mays_2017_Finite_Size_Effects_Spacing_Distributions.pdf` — efectos de tamaño finito en distribuciones de espaciado. arXiv:1608.04638
 - `433_Nishigaki_2024_Consecutive_Level_Spacings_GUE_Ratio.pdf` — espaciados consecutivos GUE y su ratio, derivación ab initio. doi:10.1093/ptep/ptae120
 - `434_Nishigaki_2025_Consecutive_Level_Spacings_CUE_Finite_Size_Zeta.pdf` — lo mismo para CUE, con correcciones finitas y ceros de ζ.
-- `511_Shir-MartinezAzcona-Chenu_2025_Surmise_Level_Spacing_Beyond_Nearest.pdf` — surmise más allá del vecino inmediato. arXiv:2504.20134
+- `512_Shir-MartinezAzcona-Chenu_2025_Surmise_Level_Spacing_Beyond_Nearest.pdf` — surmise más allá del vecino inmediato. arXiv:2504.20134
 - `071_Bohigas-Leboeuf-Sanchez_2001_Spectral_Spacing_Correlations.pdf` — autocovarianzas de espaciados como función de correlación discretizada.
 - `192_Forrester-Lebowitz_2013_Local_CLT_Determinantal_Point_Processes.pdf` — TCL local para procesos determinantales. arXiv:1311.7126
 - `295_Johansson_2001_Discrete_Orthogonal_Polynomial_Ensembles_Plancherel.pdf` — ensembles discretos de polinomios ortogonales.
@@ -255,8 +255,8 @@ Esta lista recoge ausencias detectadas por coincidencia de título/autor en el i
 ## 5. Criterio de Li–Weil y positividad
 
 - `133_Coffey_2005_Polygamma_Theory_Li_Keiper_Constants_Riemann_Hypothesis.pdf` — constantes λ_k y c_n, teoría poligamma.
-- `503_Sekatskii_2013_Generalized_Bombieri_Lagarias_Li_Criterion.pdf` — teorema de Bombieri–Lagarias generalizado y criterio de Li generalizado.
-- `504_Sekatskii_2014_Generalized_Li_Criterion_Zeroes_Location.pdf` — primeras aplicaciones a la localización de ceros. arXiv:1304.7895
+- `504_Sekatskii_2013_Generalized_Bombieri_Lagarias_Li_Criterion.pdf` — teorema de Bombieri–Lagarias generalizado y criterio de Li generalizado.
+- `505_Sekatskii_2014_Generalized_Li_Criterion_Zeroes_Location.pdf` — primeras aplicaciones a la localización de ceros. arXiv:1304.7895
 - (ver también `134_Coffey_2009_Certain_Sums_Over_Nontrivial_Zeta_Zeros.pdf`)
 - `022_AriasdeReyna_2024_Explicit_Formula_Quasicrystal_Definition.pdf` — RH ⇔ cierta medida con Λ(n) y cosh(x/2) es una distribución temperada; definición de cuasicristal de Fourier. arXiv:2402.10604
 - `032_BaezDuarte-Balazard-Landreau-Saias_2000_Notes_sur_la_fonction_zeta_de_Riemann_3.pdf` — Báez-Duarte–Balazard–Landreau–Saias, criterio de Nyman–Beurling (distancias). Adv. Math. 149 (2000), DOI 10.1006/aima.1999.1861
@@ -264,20 +264,20 @@ Esta lista recoge ausencias detectadas por coincidencia de título/autor en el i
 - `036_Balazard-Saias-Yor_1999_Notes_Fonction_Zeta_Riemann_2_Transcription_VellaChemla.pdf` — ∫ log|ζ| sobre la recta crítica en términos de los ceros con Re ρ > 1/2. Adv. Math. 143 (1999); transcripción
 - `138_Connes1998_1998_Connes1998.pdf` — Connes, fórmula de traza en geometría no conmutativa y ceros de ζ (espectro de absorción). arXiv:math/9811068
 - `356_Lagarias2007_2007_Li_coefficients_for_automorphic_functions.pdf` — Lagarias, coeficientes de Li para L-funciones automorfas. Ann. Inst. Fourier 57 (2007)
-- `486_RodgersTao2018_2018_RodgersTao2018.pdf` — Rodgers–Tao, la constante de de Bruijn–Newman es no negativa. arXiv:1801.05914
-- `502_Sekatskii-Beltraminelli-Merlini_2012_Integrals_Logarithm_Zeta_RH.pdf` — igualdades con integrales de log ζ equivalentes a RH (teorema de Littlewood generalizado)
-- `528_Suzuki2025Hilbert_2025_On_the_Hilbert_space_derived_from_the_Weil_distribution.pdf` — Suzuki, espacio de Hilbert derivado de la distribución de Weil. Canad. J. Math. (2025), DOI 10.4153/S0008414X25101739
-- `556_Volchkov_1995_Equality_Equivalent_Riemann_Hypothesis_Russian.pdf` — Volchkov, igualdad equivalente a RH (en ruso; **sin capa de texto**)
-- `557_Weil_1952_Formules_Explicites_Nombres_Premiers_Transcription_VellaChemla.pdf` — Weil, *Sur les « formules explicites »* (1952); transcripción
-- `570_deBruijn1950_1950_The_roots_of_trigonometric_integrals.pdf` — de Bruijn, raíces de integrales trigonométricas (origen de la constante de de Bruijn–Newman). Duke Math. J. 17 (1950) 197–226, DOI 10.1215/S0012-7094-50-01720-0
+- `487_RodgersTao2018_2018_RodgersTao2018.pdf` — Rodgers–Tao, la constante de de Bruijn–Newman es no negativa. arXiv:1801.05914
+- `503_Sekatskii-Beltraminelli-Merlini_2012_Integrals_Logarithm_Zeta_RH.pdf` — igualdades con integrales de log ζ equivalentes a RH (teorema de Littlewood generalizado)
+- `529_Suzuki2025Hilbert_2025_On_the_Hilbert_space_derived_from_the_Weil_distribution.pdf` — Suzuki, espacio de Hilbert derivado de la distribución de Weil. Canad. J. Math. (2025), DOI 10.4153/S0008414X25101739
+- `557_Volchkov_1995_Equality_Equivalent_Riemann_Hypothesis_Russian.pdf` — Volchkov, igualdad equivalente a RH (en ruso; **sin capa de texto**)
+- `558_Weil_1952_Formules_Explicites_Nombres_Premiers_Transcription_VellaChemla.pdf` — Weil, *Sur les « formules explicites »* (1952); transcripción
+- `571_deBruijn1950_1950_The_roots_of_trigonometric_integrals.pdf` — de Bruijn, raíces de integrales trigonométricas (origen de la constante de de Bruijn–Newman). Duke Math. J. 17 (1950) 197–226, DOI 10.1215/S0012-7094-50-01720-0
 
 ## 6. Matrices aritméticas: Redheffer, Toeplitz multiplicativas, GCD, Hilbert
 
 - `044_Barrett-Jarvis_1992_Spectral_Properties_Redheffer_Matrix.pdf` — det A_n = M(n); propiedades espectrales.
-- `553_Vaughan_1996_Eigenvalues_Redheffer_Matrix_II.pdf` — estimaciones precisas de autovalores. doi:10.1017/S1446788700037654
-- `558_Wilf_2004_Redheffer_Matrix_Partially_Ordered_Set.pdf` — permutaciones que contribuyen al determinante; permanente.
-- `487_Roesler_1986_Riemann_Hypothesis_Eigenvalue_Problem.pdf` — RH como problema de autovalores de una matriz entera.
-- `488_Roesler_1987_Riemann_Hypothesis_Eigenvalue_Problem_II.pdf` — continuación; distribución de autovalores.
+- `554_Vaughan_1996_Eigenvalues_Redheffer_Matrix_II.pdf` — estimaciones precisas de autovalores. doi:10.1017/S1446788700037654
+- `559_Wilf_2004_Redheffer_Matrix_Partially_Ordered_Set.pdf` — permutaciones que contribuyen al determinante; permanente.
+- `488_Roesler_1986_Riemann_Hypothesis_Eigenvalue_Problem.pdf` — RH como problema de autovalores de una matriz entera.
+- `489_Roesler_1987_Riemann_Hypothesis_Eigenvalue_Problem_II.pdf` — continuación; distribución de autovalores.
 - `264_Hilberdink_2006_Determinants_Multiplicative_Toeplitz_Matrices.pdf` — a_ij = f(i/j) con f multiplicativa; determinantes truncados.
 - `266_Hilberdink_2015_Multiplicative_Toeplitz_Matrices_Riemann_Zeta.pdf` — conexión directa con ζ.
 - `267_Hilberdink_2017_Singular_Values_Multiplicative_Toeplitz_Matrices.pdf` — valores singulares. doi:10.1080/03081087.2016.1204978
@@ -288,7 +288,7 @@ Esta lista recoge ausencias detectadas por coincidencia de título/autor en el i
 - `438_Odlyzko-TeRiele_1985_Disproof_Mertens_Conjecture.pdf` — refutación de la conjetura de Mertens.
 - `311_Kannan-Bachem_1979_Polynomial_Algorithms_Smith_Hermite_Normal_Forms.pdf` — algoritmos polinómicos para formas normales.
 - `353_Labahn-Neiger-Zhou_2018_Hermite_Normal_Form_Polynomial_Matrix.pdf` — forma normal de Hermite para matrices polinómicas. arXiv:1607.04176
-- `491_Rota_1964_Foundations_Combinatorial_Theory_Mobius_Functions.pdf` — funciones de Möbius sobre posets.
+- `492_Rota_1964_Foundations_Combinatorial_Theory_Mobius_Functions.pdf` — funciones de Möbius sobre posets.
 - `391_Matiyasevich2007a_1983_Hidden_Life_of_Riemann_s_Zeta_Function_1_Arrow_Bow_and_Targets.pdf` — Matiyasevich, RH reformulada como enunciados sobre autovalores de matrices (1). arXiv:0707.1983
 - `392_Matiyasevich2007b_2007_Hidden_Life_of_Riemann_s_Zeta_Function_2_Electrons_and_Trains.pdf` — Matiyasevich, ídem (2). arXiv:0709.0028
 - `414_Montgomery-Vaughan_1973_The_Large_Sieve.pdf` — Montgomery–Vaughan, *The large sieve* (1973): gran criba con constante N+δ⁻¹ y Brun–Titchmarsh π(x+y;k,l)−π(x;k,l) < 2y/(φ(k)log(y/k)) para y>k (Teorema 2, p. 121)
@@ -299,16 +299,16 @@ Esta lista recoge ausencias detectadas por coincidencia de título/autor en el i
 - `227_Graham-Kolesnik_1991_Computing_Optimal_Exponent_Pairs.pdf` — cálculo de pares de exponentes óptimos (cap. 5).
 - `228_Graham-Kolesnik_1991_Simplest_Van_Der_Corput_Estimates.pdf` — estimaciones vdC de primera y segunda derivada (cap. 2).
 - `092_Bourgain_2017_Decoupling_Exponential_Sums_Riemann_Zeta.pdf` — desacoplamiento; ζ(1/2+it) ≪ t^{13/84+ε}; par de exponentes (13/84, 55/84). arXiv:1408.5794v2, J. Amer. Math. Soc. 30 (2017)
-- `477_Revers_2026_Improved_Explicit_Estimate_Zeta_Critical_Line.pdf` — M. Revers, *A new improved explicit estimate for ζ(1/2+it)*, arXiv:2602.05614v1 (2026), 40 pág.; preprint, sin arbitrar. |ζ(1/2+it)| ≤ 0.611 t^{1/6} log t para t ≥ 3 y ≤ 0.566 t^{1/6} log t para t ≥ 8.97·10^17 (Thm. 1.1), por van der Corput explícito más cálculo con aritmética de intervalos (Lema 2.1, §3.4). Mejora el 0.618 de Hiary–Patel–Yang 2024 y completa detalles que, según el autor, faltan en su prueba; recuerda (p. 3) que el error del lema de Cheng–Graham (1/π en vez de 2/π) afecta a Hiary 2016 y a Platt–Trudgian 2015. Fuente alternativa del dato en σ = 1/2 de `rvm_clock_envelope` (Teorema 3.3(a)).
+- `478_Revers_2026_Improved_Explicit_Estimate_Zeta_Critical_Line.pdf` — M. Revers, *A new improved explicit estimate for ζ(1/2+it)*, arXiv:2602.05614v1 (2026), 40 pág.; preprint, sin arbitrar. |ζ(1/2+it)| ≤ 0.611 t^{1/6} log t para t ≥ 3 y ≤ 0.566 t^{1/6} log t para t ≥ 8.97·10^17 (Thm. 1.1), por van der Corput explícito más cálculo con aritmética de intervalos (Lema 2.1, §3.4). Mejora el 0.618 de Hiary–Patel–Yang 2024 y completa detalles que, según el autor, faltan en su prueba; recuerda (p. 3) que el error del lema de Cheng–Graham (1/π en vez de 2/π) afecta a Hiary 2016 y a Platt–Trudgian 2015. Fuente alternativa del dato en σ = 1/2 de `rvm_clock_envelope` (Teorema 3.3(a)).
 - `260_Hiary-Patel-Yang_2024_Improved_Explicit_Estimate_Zeta_Critical_Line.pdf` — G. A. Hiary, D. Patel, A. Yang, *An improved explicit estimate for ζ(1/2+it)*, J. Number Theory 256 (2024) 195–217, doi:10.1016/j.jnt.2023.09.003. |ζ(1/2+it)| ≤ 0.618 t^{1/6} log t para t ≥ 3 (Thm. 1.1), con una versión nueva del lema de Kusmin–Landau; recupera y mejora el 0.63 de Hiary 2016, afectado por el error del lema de Cheng–Graham. Dato en σ = 1/2 de `rvm_clock_envelope` (Teorema 3.3(a)).
 - `451_Patel-Yang_2024_Explicit_Sub_Weyl_Bound_Zeta_Critical_Line.pdf` — D. Patel, A. Yang, *An explicit sub-Weyl bound for ζ(1/2+it)*, J. Number Theory 262 (2024) 301–334, doi:10.1016/j.jnt.2024.03.011. |ζ(1/2+it)| ≤ 66.7 t^{27/164} para t ≥ 3; según el resumen, con sus otros resultados son las cotas más finas conocidas en σ = 1/2 para t ≥ exp(61).
-- `561_Yang_2024_Explicit_Bounds_Zeta_Critical_Strip_Zero_Free_Region.pdf` — A. Yang, *Explicit bounds on ζ(s) in the critical strip and a zero-free region*, J. Math. Anal. Appl. 534 (2024) 128124, doi:10.1016/j.jmaa.2024.128124. |ζ(σ_k+it)| ≤ 1.546 t^{1/(2^k−2)} log t con σ_k = 1 − k/(2^k−2), k ≥ 4, t ≥ 3 (Thm. 1.1), por un test explícito de la k-ésima derivada (proceso A^{k−2}B de van der Corput); región libre de ceros de tipo Littlewood σ > 1 − log log|t|/(21.233 log|t|), |t| ≥ 3. **Aviso:** en §3.1 (3 ≤ t ≤ T_k) el Lema 3.1 cita el de Trudgian con log|Q+s| donde va |Log(Q+s)|, y con (3.12) tal como está impresa A(3) = 1.5638, no ≤ 1.4747. Rehecho con aritmética de intervalos para 4 ≤ k ≤ 9, la constante en ese tramo es ≤ 1.878 (`rvm_clock_envelope` v10, Obs. 4.5(ii)). El tramo t ≥ T_k (§3.2) no se ve afectado.
+- `562_Yang_2024_Explicit_Bounds_Zeta_Critical_Strip_Zero_Free_Region.pdf` — A. Yang, *Explicit bounds on ζ(s) in the critical strip and a zero-free region*, J. Math. Anal. Appl. 534 (2024) 128124, doi:10.1016/j.jmaa.2024.128124. |ζ(σ_k+it)| ≤ 1.546 t^{1/(2^k−2)} log t con σ_k = 1 − k/(2^k−2), k ≥ 4, t ≥ 3 (Thm. 1.1), por un test explícito de la k-ésima derivada (proceso A^{k−2}B de van der Corput); región libre de ceros de tipo Littlewood σ > 1 − log log|t|/(21.233 log|t|), |t| ≥ 3. **Aviso:** en §3.1 (3 ≤ t ≤ T_k) el Lema 3.1 cita el de Trudgian con log|Q+s| donde va |Log(Q+s)|, y con (3.12) tal como está impresa A(3) = 1.5638, no ≤ 1.4747. Rehecho con aritmética de intervalos para 4 ≤ k ≤ 9, la constante en ese tramo es ≤ 1.878 (`rvm_clock_envelope` v10, Obs. 4.5(ii)). El tramo t ≥ T_k (§3.2) no se ve afectado.
 - `452_Patel_2022_Explicit_Upper_Bound_Zeta_1_Line.pdf` — D. Patel, *An explicit upper bound for |ζ(1+it)|*, arXiv:2009.00769v1 (2020); publicado en Indag. Math. 33 (2022) 1012–1032, doi:10.1016/j.indag.2022.04.007. |ζ(1+it)| ≤ min(log t, ½ log t + 1.93, ⅕ log t + 44.02) para t ≥ 3 (Thm. 1.1). La introducción es un buen repaso de la lista histórica de cotas de ζ. Dato en σ = 1 de `rvm_clock_envelope` (Teorema 3.3(c)).
 - `259_Hiary-Leong-Yang_2025_Explicit_Bounds_Zeta_1_Line.pdf` — G. A. Hiary, N. Leong, A. Yang, *Explicit bounds for the Riemann zeta-function on the 1-line*, arXiv:2306.13289v2 (2024); publicado en Funct. Approx. Comment. Math. 73 (2025) 53–89, doi:10.7169/facm/240711-13-8. |ζ(1+it)| ≤ 1.731 log t/log log t (Thm. 1) y 1/|ζ(1+it)| ≤ 431.7 log t/log log t (Thm. 2), ambos para t ≥ 3; en §2, de pasada, |ζ(1+it)| ≤ log t − 0.45 para t ≥ 3.
 - `049_Bellotti_2024_Explicit_Bounds_Zeta_New_Zero_Free_Region.pdf` — C. Bellotti, *Explicit bounds for the Riemann zeta function and a new zero-free region*, J. Math. Anal. Appl. 536 (2024) 128249, doi:10.1016/j.jmaa.2024.128249. |ζ(σ+it)| ≤ 70.6995 |t|^{4.43795(1−σ)^{3/2}} log^{2/3}|t| para 1/2 ≤ σ ≤ 1, |t| ≥ 3 (Thm. 1.1); región libre de ceros de Korobov–Vinogradov con constante 53.989 (Thm. 1.2). El 58.096 que citan Bellotti–Wong y Fiori para |ζ(1+it)| no aparece aquí (Thm. 1.1 da 70.6995 en σ = 1): es el Lema 5 de Leong, `370_Leong_2024_Explicit_Estimates_Log_Derivative_Reciprocal_Zeta.pdf`.
 - `419_Mossinghoff-Trudgian-Yang_2022_Explicit_Zero_Free_Regions_Riemann_Zeta.pdf` — M. J. Mossinghoff, T. S. Trudgian, A. Yang, *Explicit zero-free regions for the Riemann zeta-function*, arXiv:2212.06867v1 (13-12-2022), 27 pág.; versión publicada no comprobada. No hay ceros en σ ≥ 1 − 1/(55.241 (log|t|)^{2/3} (log log|t|)^{1/3}) para |t| ≥ 3, ni en σ ≥ 1 − 1/(5.558691 log|t|) para |t| ≥ 2 (resumen); mejora la región de Ford 2000 (57.54, 49.13). Polinomios trigonométricos no negativos.
 - `370_Leong_2024_Explicit_Estimates_Log_Derivative_Reciprocal_Zeta.pdf` — N. Leong, *Explicit estimates for the logarithmic derivative and the reciprocal of the Riemann zeta function*, arXiv:2405.04869v5 (30-1-2026; v1 de 8-5-2024), 31 pág. Lema 5 (p. 8): |ζ(1+it)| ≤ 58.096 (log|t|)^{2/3} para |t| ≥ 3, con el argumento de Bellotti 2024 y otros parámetros (la cota que Bellotti–Wong (2.1) atribuyen a Bellotti). Cotas explícitas de |ζ'/ζ| y |1/ζ| cerca de σ = 1.
-- `471_Rademacher_1959_Phragmen_Lindelof_Theorem_Applications.pdf` — H. Rademacher, *On the Phragmén–Lindelöf theorem and some applications*, Math. Z. 72 (1959) 192–204, doi:10.1007/BF01162949. Principio de Phragmén–Lindelöf en una banda con cotas A|Q+s|^α y B|Q+s|^β en las dos rectas (Teorema 2): la versión que usan las cotas explícitas de ζ y de las funciones L.
+- `472_Rademacher_1959_Phragmen_Lindelof_Theorem_Applications.pdf` — H. Rademacher, *On the Phragmén–Lindelöf theorem and some applications*, Math. Z. 72 (1959) 192–204, doi:10.1007/BF01162949. Principio de Phragmén–Lindelöf en una banda con cotas A|Q+s|^α y B|Q+s|^β en las dos rectas (Teorema 2): la versión que usan las cotas explícitas de ζ y de las funciones L.
 - `187_Fiori_2025_Note_Phragmen_Lindelof_Theorem.pdf` — A. Fiori, *A note on the Phragmén–Lindelöf theorem*, arXiv:2502.13282v3 (6-1-2026), preprint. Generaliza el teorema de Rademacher (Thm. 1) y corrige el Lema 3 de Trudgian 2014, cuya prueba falla con potencias distintas del logaritmo: según la Obs. 4, |log(Q+s)| no es monótono en σ. El Cor. 3 es la versión con la misma potencia de |log(Q+s)| en las dos rectas. En §4 aplica el resultado a ζ en [1, 2] y en [5/7, 1]. Es el Teorema 3.4 de `rvm_clock_envelope`.
 - `326_Kinnunen_1997_Hardy_Littlewood_Maximal_Function_Sobolev_Function.pdf` — análisis armónico auxiliar: maximal de Hardy–Littlewood acotado en W^{1,p}, |D Mu| ≤ M Du. Israel J. Math. 100 (1997)
 - `280_Huxley_1989_Exponential_Sums_Riemann_Zeta.pdf` — método de Bombieri–Iwaniec, trabajo Huxley–Watt en contexto.
@@ -333,7 +333,7 @@ Esta lista recoge ausencias detectadas por coincidencia de título/autor en el i
 - `115_Cassaigne-Ferenczi-Mauduit-Rivat-Sarkozy_1999_Liouville_Pseudorandom_Sequences.pdf` — λ como sucesión binaria pseudoaleatoria.
 - `150_Croot_2003_Oscillations_Multiplicative_PlusMinusOne.pdf` — oscilaciones de funciones multiplicativas ±1. [texto extraído ilegible]
 - `229_Granville-Soundararajan_2003_Decay_Of_Mean_Values.pdf` — decaimiento de valores medios. [texto extraído ilegible]
-- `498_Sawin_2022_Mobius_Cancellation_Polynomial_Sequences.pdf` — cancelación de Möbius en F_q[u], análogo de Chowla. doi:10.1007/s00222-022-01115-y
+- `499_Sawin_2022_Mobius_Cancellation_Polynomial_Sequences.pdf` — cancelación de Möbius en F_q[u], análogo de Chowla. doi:10.1007/s00222-022-01115-y
 - `169_Drmota_2009_Sum_Of_Digits_Of_Primes.pdf` — suma de dígitos de los primos (charla, con Mauduit y Rivat).
 - `001_AbercrombieBanksShparlinski2009_2009_Arithmetic_functions_on_Beatty_sequences.pdf` — funciones aritméticas sobre sucesiones de Beatty. Acta Arith. 136 (2009), DOI 10.4064/aa136-1-6
 - `028_Aymone-Sidoravicius_2017_Partial_Sums_Biased_Random_Multiplicative_Functions.pdf` — sumas parciales de funciones multiplicativas aleatorias sesgadas. arXiv:1412.1157
@@ -361,11 +361,11 @@ Esta lista recoge ausencias detectadas por coincidencia de título/autor en el i
 - `432_Ng2004_2004_Proc_London_Math_Soc.pdf` — Ng, distribución de M(x) bajo RH y otras hipótesis. arXiv:math/0310381
 - `436_Nunes2015_2015_Journal_of_Number_Theory.pdf` — libres de cuadrados en progresiones aritméticas. arXiv:1402.0684
 - `460_Pintz_2026_Oscillation_Mobius_Function_Zeta_Zeros.pdf` — Pintz, oscilación de M(x) y ceros de ζ. arXiv:2608.24878
-- `521_Soundararajan_2009_Partial_Sums_Mobius_Function.pdf` — Soundararajan, sumas parciales de μ: M(x) bajo RH. arXiv:0705.0723
-- `530_Tao-Teravainen_2018_Odd_Order_Logarithmically_Averaged_Chowla.pdf` — Tao–Teräväinen, casos de orden impar de Chowla con media logarítmica. arXiv:1710.02112
-- `531_Tao-Teravainen_2019_Structure_Logarithmically_Averaged_Correlations.pdf` — Tao–Teräväinen, estructura de las correlaciones logarítmicas; Chowla y Elliott. arXiv:1708.02610
-- `534_Tao_2016_Logarithmically_Averaged_Chowla_Elliott_Two_Point.pdf` — Tao, Chowla y Elliott logarítmicos para correlaciones de dos puntos. arXiv:1509.05422
-- `539_Tenenbaum_2017_Generalized_Mertens_Sums.pdf` — Tenenbaum, sumas de Mertens generalizadas. arXiv:1910.02781
+- `522_Soundararajan_2009_Partial_Sums_Mobius_Function.pdf` — Soundararajan, sumas parciales de μ: M(x) bajo RH. arXiv:0705.0723
+- `531_Tao-Teravainen_2018_Odd_Order_Logarithmically_Averaged_Chowla.pdf` — Tao–Teräväinen, casos de orden impar de Chowla con media logarítmica. arXiv:1710.02112
+- `532_Tao-Teravainen_2019_Structure_Logarithmically_Averaged_Correlations.pdf` — Tao–Teräväinen, estructura de las correlaciones logarítmicas; Chowla y Elliott. arXiv:1708.02610
+- `535_Tao_2016_Logarithmically_Averaged_Chowla_Elliott_Two_Point.pdf` — Tao, Chowla y Elliott logarítmicos para correlaciones de dos puntos. arXiv:1509.05422
+- `540_Tenenbaum_2017_Generalized_Mertens_Sums.pdf` — Tenenbaum, sumas de Mertens generalizadas. arXiv:1910.02781
 
 ## 9. Números smooth e intervalos cortos
 
@@ -375,17 +375,17 @@ Esta lista recoge ausencias detectadas por coincidencia de título/autor en el i
 - `151_Croot_2007_Smooth_Numbers_Short_Intervals.pdf` — exponente 3/(14√e)+ε.
 - `402_Matomaki_2010_Smooth_Numbers_Short_Intervals.pdf` — exponente 1/(5√e)+ε en [x, x+C√x].
 - `404_Matomaki_2016_Smooth_Numbers_Short_Intervals_II.pdf` — intervalo √x(log x)^{7/3+δ}.
-- `522_Soundararajan_2010_Smooth_Numbers_Short_Intervals.pdf` — bajo RH, x^ε-smooth en [x, x+C(ε)√x]. arXiv:1009.1591
+- `523_Soundararajan_2010_Smooth_Numbers_Short_Intervals.pdf` — bajo RH, x^ε-smooth en [x, x+C(ε)√x]. arXiv:1009.1591
 
 ## 10. Formas modulares, L-funciones y momentos
 
-- `559_Xylouris_2011_Nullstellen_Dirichletschen_L_Funktionen_Kleinste_Primzahl.pdf` — T. Xylouris, *Über die Nullstellen der Dirichletschen L-Funktionen und die kleinste Primzahl in einer arithmetischen Progression*, tesis, Bonn, 2011 (Bonner Math. Schriften 404). Constante de Linnik L = 5 (Kap. 6). No es la tesis de Grossmann (1913).
+- `560_Xylouris_2011_Nullstellen_Dirichletschen_L_Funktionen_Kleinste_Primzahl.pdf` — T. Xylouris, *Über die Nullstellen der Dirichletschen L-Funktionen und die kleinste Primzahl in einer arithmetischen Progression*, tesis, Bonn, 2011 (Bonner Math. Schriften 404). Constante de Linnik L = 5 (Kap. 6). No es la tesis de Grossmann (1913).
 - `245_Harper_2013_Conditional_Bounds_Zeta_Moments.pdf` — bajo RH, momentos 2k-ésimos ≪ T log^{k²}T. arXiv:1305.4618
 - `301_Jutila_1977_Zero_Density_Estimates_L_Functions.pdf` — M. Jutila, *Zero-density estimates for L-functions*, Acta Arithmetica **XXXII** (1977), pp. 55–62; completo, en 5 hojas a doble página. Método de Halász–Montgomery para mejorar Ingham en σ > 3/4; el corolario da N(α,q,χ) con A(α)=2 para α ≥ 21/26 = 0.8076…, 7/9 y 11/14 = 0.7857… según k.
 - `208_Gallagher_1970_Large_Sieve_Density_Estimate_Near_Sigma_1.pdf` — P. X. Gallagher, *A large sieve density estimate near σ = 1*, Invent. Math. **11** (1970), 329–339, doi:10.1007/BF01403187; 11 pág. Fuente del teorema de los números primos de Gallagher (Teorema 7) usado en (I6) de rh_stepwise.
 - `421_Motohashi_1977_On_Gallaghers_Prime_Number_Theorem.pdf` — Y. Motohashi, *On Gallagher's prime number theorem*, Proc. Japan Acad. **53**, Ser. A (1977), 50–52, doi:10.3792/pjaa.53.50; 3 pág. Versión con el factor min(1, δ log x) del cero excepcional; OCR defectuoso en fórmulas (mirar la página).
 - `422_Motohashi_1978_Primes_in_Arithmetic_Progressions.pdf` — Y. Motohashi, *Primes in arithmetic progressions*, Invent. Math. **44** (1978), 163–178, doi:10.1007/BF01390349; 16 pág. Demostración completa del teorema de Gallagher en el caso con carácter excepcional.
-- `472_Radziwill-Soundararajan_2015_Quadratic_Twists_Central_L_Values.pdf` — momentos y distribución de valores centrales. arXiv:1403.7067
+- `473_Radziwill-Soundararajan_2015_Quadratic_Twists_Central_L_Values.pdf` — momentos y distribución de valores centrales. arXiv:1403.7067
 - `214_Ghosh-Sarnak_2012_Real_Zeros_Hecke_Cusp_Forms.pdf` — ceros reales de formas cuspidales de Hecke. arXiv:1103.3262
 - `371_Lester-Matomaki-Radziwill_2015_Small_Scale_Zeros_Modular_Forms.pdf` — ceros y masa a escala pequeña. arXiv:1501.01292
 - `397_Matomaki-Radziwill_2015_Sign_Changes_Hecke_Eigenvalues.pdf` — cambios de signo de λ_f(n). arXiv:1405.7671
@@ -395,7 +395,7 @@ Esta lista recoge ausencias detectadas por coincidencia de título/autor en el i
 - `216_Goldfeld_1982_Produits_Partiels_Euleriens_Courbes_Elliptiques.pdf` — Goldfeld, productos parciales eulerianos de curvas elípticas. C. R. Acad. Sci. Paris 294 (1982)
 - `222_Gonek_2012_Finite_Euler_Products_Riemann_Hypothesis.pdf` — Gonek, productos de Euler finitos y RH; modelo ζ_X = P_X + χP_X(1−s). Trans. AMS 364 (2012) 2157–2191, DOI 10.1090/S0002-9947-2011-05546-7
 - `215_Ghosh_2022_Statistics_Approximations_Zeros_Truncated_Symmetrized_Euler_Products.pdf` — A. Ghosh, *Report: Statistics of approximations to zeroes of ζ-function via truncated symmetrized Euler products*, arXiv:2211.11042v2 (2022), 24 pág.; informe, sin arbitrar. Ceros de la ζ_X de Gonek 2012: distancia entre ceros aproximados y ceros reales con X fijo (§1) y con X ≈ t/2π (§3.1); heurística vía F_X y sus pendientes casi constantes cerca de las ordenadas γ (§3.2).
-- `510_Sheth_2025_Euler_Products_Centre_Chebyshev_Bias.pdf` — Sheth, productos de Euler en el centro y sesgo de Chebyshev. Math. Proc. Camb. Phil. Soc. 179 (2025), DOI 10.1017/S0305004125000234
+- `511_Sheth_2025_Euler_Products_Centre_Chebyshev_Bias.pdf` — Sheth, productos de Euler en el centro y sesgo de Chebyshev. Math. Proc. Camb. Phil. Soc. 179 (2025), DOI 10.1017/S0305004125000234
 - `019_Arguin-Bourgade-Radziwill_2020_Fyodorov_Hiary_Keating_Conjecture_I.pdf` — L.-P. Arguin, P. Bourgade, M. Radziwiłł, *The Fyodorov–Hiary–Keating Conjecture. I*, arXiv:2007.00988v2 (2020), 49 pág. Incondicional: cota superior del máximo de |ζ| en intervalos cortos, medida ≪ y e^{-2y}. Esquema iterativo multiescala con barreras; §7 *Decoupling and second moment* (aproximación de indicadores por polinomios de Dirichlet, comparación con modelo aleatorio), §8 *Decoupling and twisted fourth moment*, Apéndice A sumas sobre primos. Fuente del desacoplo de escalas de primos.
 - `020_Arguin-Bourgade-Radziwill_2023_Fyodorov_Hiary_Keating_Conjecture_II.pdf` — mismos autores, *The Fyodorov–Hiary–Keating Conjecture. II*, arXiv:2307.00982v1 (2023), 41 pág. Incondicional: cota inferior; tensión de max log|ζ| − (log log T − ¾ log log log T); §3 *Approximations by Gaussian random walks*; Lema 5: aproximación integral de ζ por producto de Euler finito directamente en la recta crítica.
 
@@ -404,12 +404,12 @@ Esta lista recoge ausencias detectadas por coincidencia de título/autor en el i
 - `250_Haynes-Zudilin_2015_Hankel_Determinants_Zeta_Values.pdf` — asintótica de Hankel con ζ(an+b); aplicación diofántica. arXiv:1510.01901
 - `413_Monien_2009_Hankel_Determinants_Dirichlet_Series.pdf` — determinantes de Hankel de series de Dirichlet. arXiv:0901.1883
 - `183_FazziGuglielmiMarkovsky2021_2021_A_gradient_system_approach_for_Hankel_structured_low_rank_approximation.pdf` — enfoque de sistema gradiente para aproximación de bajo rango con estructura de Hankel. arXiv:2002.06621
-- `523_StampachStovicek2020_2020_On_Hankel_matrices_commuting_with_Jacobi_matrices_from_the_Askey_scheme.pdf` — matrices de Hankel que conmutan con matrices de Jacobi del esquema de Askey. arXiv:1911.07059
+- `524_StampachStovicek2020_2020_On_Hankel_matrices_commuting_with_Jacobi_matrices_from_the_Askey_scheme.pdf` — matrices de Hankel que conmutan con matrices de Jacobi del esquema de Askey. arXiv:1911.07059
 
 ## 12. Verificación numérica y cálculo
 
 - `463_Platt-Trudgian_2021_RH_True_Up_To_3e12.pdf` — RH verificada rigurosamente (aritmética de intervalos) hasta altura 3·10^12. arXiv:2004.09765
-- `512_Sidi_2003_Riemann_And_Generalized_Zeta_Extrapolation.pdf` — extrapolación numérica de ζ (apéndice E).
+- `513_Sidi_2003_Riemann_And_Generalized_Zeta_Extrapolation.pdf` — extrapolación numérica de ζ (apéndice E).
 - (ver también `439_Odlyzko_1987_Distribution_Spacings_Between_Zeros_Zeta.pdf` y `438_Odlyzko-TeRiele_1985_Disproof_Mertens_Conjecture.pdf`)
 - `097_Brent2018_2019_On_asymptotic_approximations_to_the_log_Gamma_and_Riemann_Siegel_theta_functions.pdf` — Brent, cotas del error en las aproximaciones asintóticas de log Γ y de la θ de Riemann–Siegel (reloj RvM). arXiv:1609.03682
 - `098_Brent_1979_Zeros_Riemann_Zeta_Critical_Strip.pdf` — Brent, ceros de ζ en la banda crítica (verificación, 1979); **sin capa de texto**
@@ -427,22 +427,22 @@ Esta lista recoge ausencias detectadas por coincidencia de título/autor en el i
 
 - `242_Hardy-Littlewood-Polya_1934_Inequalities.pdf` — G. H. Hardy, J. E. Littlewood, G. Pólya, *Inequalities*, Cambridge University Press, **1.ª edición, 1934**. Cap. X, Rearrangements; §10.12 (pp. 276–278) define el reordenamiento en orden decreciente como inversa de la función de distribución.
 - `377_Lieb-Loss_2001_Analysis_Second_Edition.pdf` — E. H. Lieb, M. Loss, *Analysis*, 2.ª ed., Grad. Stud. Math. 14, AMS, 2001, doi:10.1090/gsm/014. Thm. 1.14, principio de la bañera (p. 28).
-- `500_Schechter_2002_Principles_Functional_Analysis_Second_Edition.pdf` — M. Schechter, *Principles of Functional Analysis*, 2.ª ed., Grad. Stud. Math. 36, AMS, 2002.
+- `501_Schechter_2002_Principles_Functional_Analysis_Second_Edition.pdf` — M. Schechter, *Principles of Functional Analysis*, 2.ª ed., Grad. Stud. Math. 36, AMS, 2002.
 - `352_LMS_2015_Atle_Selberg_Obituary.pdf` — necrológica de Atle Selberg (London Mathematical Society; el PDF no lleva autor y es de 7-4-2015), con su lista de publicaciones; [15] es *Contributions to the theory of the Riemann zeta-function*, Arch. Math. Naturvid. 48 (1946) no. 5, 89–155. No enuncia los momentos de S(t).
-- `489_Rosser-Schoenfeld_1962_Approximate_Formulas_Functions_Prime_Numbers.pdf` — J. B. Rosser, L. Schoenfeld, *Approximate formulas for some functions of prime numbers*, Illinois J. Math. 6 (1962) 64–94, doi:10.1215/ijm/1255631807. Cotas explícitas de θ, ψ, π(x), p_n. No contiene la cota de N(T) de Rosser 1941.
-- `480_Riemann-Wilkins_1859_Prime_Counting_English_Translation.pdf` — **el texto de Riemann**, en alemán (original de 1859 transcrito por D. R. Wilkins, 10 páginas; no es una traducción al inglés pese al nombre del fichero). La inversión de Möbius para π y la serie Li(x) − ½Li(x^{1/2}) − ⅓Li(x^{1/3}) − ⅕Li(x^{1/5}) + ⅙Li(x^{1/6}) − … están en las págs. 8–9.
-- `542_Titchmarsh-HeathBrown_1986_Theory_Riemann_Zeta_Function.pdf` — el tratado estándar. 2ª edición revisada por D. R. Heath-Brown, Clarendon Press. 418 hojas que llegan hasta la página impresa 412; las *Further references* de Heath-Brown terminan en Weil, así que el escaneo está completo.
+- `490_Rosser-Schoenfeld_1962_Approximate_Formulas_Functions_Prime_Numbers.pdf` — J. B. Rosser, L. Schoenfeld, *Approximate formulas for some functions of prime numbers*, Illinois J. Math. 6 (1962) 64–94, doi:10.1215/ijm/1255631807. Cotas explícitas de θ, ψ, π(x), p_n. No contiene la cota de N(T) de Rosser 1941.
+- `481_Riemann-Wilkins_1859_Prime_Counting_English_Translation.pdf` — **el texto de Riemann**, en alemán (original de 1859 transcrito por D. R. Wilkins, 10 páginas; no es una traducción al inglés pese al nombre del fichero). La inversión de Möbius para π y la serie Li(x) − ½Li(x^{1/2}) − ⅓Li(x^{1/3}) − ⅕Li(x^{1/5}) + ⅙Li(x^{1/6}) − … están en las págs. 8–9.
+- `543_Titchmarsh-HeathBrown_1986_Theory_Riemann_Zeta_Function.pdf` — el tratado estándar. 2ª edición revisada por D. R. Heath-Brown, Clarendon Press. 418 hojas que llegan hasta la página impresa 412; las *Further references* de Heath-Brown terminan en Weil, así que el escaneo está completo.
 - `288_Ivic_1985_Riemann_Zeta_Theory_Applications.pdf` — Wiley 1985, edición original. 538 pág. escaneadas; **con capa OCR desde 2026-08-19**, ya es grepeable. Completo (el índice de materias llega hasta las entradas en Z). No incluye erratas: usar `ERRATA_Ivic.md`.
 - `290_Ivic_2003_Riemann_Zeta_Dover_Reprint.pdf` — **mismo libro que `288_Ivic_1985_Riemann_Zeta_Theory_Applications.pdf`**. Dover 2003, *unabridged republication* de Wiley 1985: cuerpo y paginación idénticos, no es una edición revisada. Lo único que añade es la lista de erratas en pág. xvii–xix (PDF 15–17), transcrita en `ERRATA_Ivic.md`. Completo; con capa OCR desde 2026-08-19.
 - `174_Edwards_1974_Riemanns_Zeta_Function.pdf` — **ESCANEO INCOMPLETO**. Reimpresión Dover 2001 del original de Academic Press 1974. El PDF tiene 135 hojas que cubren las páginas impresas **1–122 de 311** (desfase: hoja PDF ≈ página impresa + 13).
   - **Sí está**: cap. 1 el paper de Riemann (p. 1), cap. 2 fórmula del producto para ξ (39), cap. 3 fórmula principal de Riemann (48), cap. 4 teorema de los números primos (68), cap. 5 De la Vallée Poussin (88), cap. 6 análisis numérico de las raíces por Euler–Maclaurin (96) — hasta ~p. 122.
   - **No está**: cap. 7 fórmula de Riemann–Siegel (136), cap. 8 cálculos a gran escala / Turing / fenómeno de Lehmer (171), cap. 9 crecimiento de zeta y Lindelöf (182), cap. 10 análisis de Fourier (203), cap. 11 ceros en la línea / teorema de Hardy (226), cap. 12 miscelánea (260), apéndice con el paper de Riemann (299), referencias (306) e índice (311).
-  - Consecuencia práctica: para Riemann–Siegel, Turing o Hardy **no sirve este fichero**; usar `542_Titchmarsh-HeathBrown_1986_Theory_Riemann_Zeta_Function.pdf` o los Ivić de la biblioteca.
+  - Consecuencia práctica: para Riemann–Siegel, Turing o Hardy **no sirve este fichero**; usar `543_Titchmarsh-HeathBrown_1986_Theory_Riemann_Zeta_Function.pdf` o los Ivić de la biblioteca.
 - `453_Patterson_1988_Introduction_Riemann_Zeta_Function.pdf` — S. J. Patterson, *An Introduction to the Theory of the Riemann Zeta-Function*, Cambridge Studies in Advanced Mathematics **14**. 172 hojas, completo (bibliografía p. 153, índice p. 156).
 - `454_Patterson_1988_Zeros_Zeta_And_Prime_Number_Theorem.pdf` — cap. 4, ceros y TNP. doi:10.1017/CBO9780511623707.006
 - `423_Motohashi_1997_Spectral_Theory_Riemann_Zeta.pdf` — teoría espectral, Cambridge Tracts 127.
-- `538_Tenenbaum_2015_Analytic_Probabilistic_Number_Theory.pdf` — GSM 163, 3ª edición.
-- `475_Ramachandra_1976_Problems_Analytic_Number_Theory.pdf` — K. Ramachandra, *Some problems of analytic number theory*, Acta Arithmetica **XXXI** (1976), pp. 313–324; completo, en 7 hojas a doble página. Dedicado a la memoria de Turán. Primos en intervalos cortos, resultado de Selberg para N₀(x), método de Heilbronn y aproximación diofántica simultánea.
+- `539_Tenenbaum_2015_Analytic_Probabilistic_Number_Theory.pdf` — GSM 163, 3ª edición.
+- `476_Ramachandra_1976_Problems_Analytic_Number_Theory.pdf` — K. Ramachandra, *Some problems of analytic number theory*, Acta Arithmetica **XXXI** (1976), pp. 313–324; completo, en 7 hojas a doble página. Dedicado a la memoria de Turán. Primos en intervalos cortos, resultado de Selberg para N₀(x), método de Heilbronn y aproximación diofántica simultánea.
 - `078_Bombieri_2010_Classical_Theory_Zeta_And_L_Functions.pdf` — panorámica histórica. doi:10.1007/s00032-010-0121-8
 - `146_Conrey_2003_Riemann_Hypothesis.pdf` — el survey del Notices.
 - `144_Conrey_1986_Review_Ivic_Riemann_Zeta_Function.pdf` — reseña de una página (American Scientist).
@@ -453,8 +453,8 @@ Esta lista recoge ausencias detectadas por coincidencia de título/autor en el i
 - `240_Hadamard_1896_Distribution_Zeros_Zeta_Consequences_Arithmetiques.pdf` — Hadamard, distribución de los ceros de ζ y consecuencias aritméticas. Bull. SMF 24 (1896)
 - `361_Landau_1912_Nullstellen_Zetafunktion.pdf` — Landau, sobre los ceros de la función zeta. Math. Ann. 71 (1912)
 - `380_Littlewood_1924_Zeros_Riemann_Zeta_Function.pdf` — Littlewood, sobre los ceros de ζ. Proc. Camb. Phil. Soc. (1924), DOI 10.1017/S0305004100014225
-- `571_deLaValleePoussin_1896_Recherches_Analytiques_Nombres_Premiers_I.pdf` — de la Vallée Poussin, *Recherches analytiques…* I (1896): teorema de los números primos
-- `572_vonMangoldt_1895_Zu_Riemanns_Abhandlung_Anzahl_Primzahlen.pdf` — von Mangoldt, sobre la memoria de Riemann (1895)
+- `572_deLaValleePoussin_1896_Recherches_Analytiques_Nombres_Premiers_I.pdf` — de la Vallée Poussin, *Recherches analytiques…* I (1896): teorema de los números primos
+- `573_vonMangoldt_1895_Zu_Riemanns_Abhandlung_Anzahl_Primzahlen.pdf` — von Mangoldt, sobre la memoria de Riemann (1895)
 
 ## 14. Otras funciones zeta y contextos adyacentes
 
@@ -464,7 +464,7 @@ Esta lista recoge ausencias detectadas por coincidencia de título/autor en el i
 - `282_Igusa_2000_Introduction_Local_Zeta_Functions.pdf` — zetas locales.
 - `334_Komori-Matsumoto-Tsumura_2023_Zeta_Functions_Root_Systems.pdf` — zetas de sistemas de raíces.
 - `376_Li_2019_Zeta_L_Functions_Number_Theory_Combinatorics.pdf` — CBMS 129. doi:10.1090/cbms/129
-- `568_Zhao_2016_Multiple_Zeta_Polylogarithms_Special_Values.pdf` — zetas múltiples y polilogaritmos.
+- `569_Zhao_2016_Multiple_Zeta_Polylogarithms_Special_Values.pdf` — zetas múltiples y polilogaritmos.
 - `364_Lapidus-VanFrankenhuysen_2000_Fractal_Geometry_Number_Theory.pdf` — dimensiones complejas de cuerdas fractales.
 - `308_Kanemitsu-Tsukada_2015_Hecke_Type_Zeta_Functions.pdf` — cap. 8 de *Contributions to the Theory of Zeta-Functions*.
 - `309_Kanemitsu-Tsukada_2015_Modular_Relation_Supremacy.pdf` — *Contributions to the Theory of Zeta-Functions: The Modular Relation Supremacy*, World Scientific, Series on Number Theory and Its Applications vol. 9. 316 hojas, completo (índice hasta p. 303). Fórmulas de Voronoĭ, funciones de Bessel generalizadas de Wilton, transformación theta.
@@ -485,17 +485,17 @@ Esta lista recoge ausencias detectadas por coincidencia de título/autor en el i
 - `328_Knopp_1994_Dirichlet_Series_Riemann_Functional_Equation.pdf` — Knopp, series de Dirichlet con la ecuación funcional de Riemann (Hamburger). Invent. Math. 117 (1994)
 - `430_Nakamura_2020_Dirichlet_Series_Periodic_Coefficients_Functional_Equation.pdf` — series de Dirichlet de coeficientes periódicos con la ecuación funcional de Riemann; ceros reales de L(s,χ). arXiv:2008.02570
 - `457_Perelli_2016_Converse_Theorems_Zeta_Selberg_Class.pdf` — Perelli, teoremas recíprocos: de ζ a la clase de Selberg. arXiv:1605.02354
-- `513_Siegel_1922_Satz_Hamburger_Funktionalgleichung_Zetafunktion.pdf` — Siegel, sobre el teorema de Hamburger. Math. Ann. 86 (1922)
+- `514_Siegel_1922_Satz_Hamburger_Funktionalgleichung_Zetafunktion.pdf` — Siegel, sobre el teorema de Hamburger. Math. Ann. 86 (1922)
 
 ## 15. Material no arbitrado — contrastar antes de usar
 
 - `155_Dannon_2008_Riemann_Zeta_Function.pdf` — Gauge Institute Journal.
-- `554_Vega_2023_Simple_Proof_Riemann_Hypothesis.pdf` — vía función Ψ de Dedekind. doi:10.33774/coe-2023-5flmk
+- `555_Vega_2023_Simple_Proof_Riemann_Hypothesis.pdf` — vía función Ψ de Dedekind. doi:10.33774/coe-2023-5flmk
 - `215_Ghosh_2022_Statistics_Approximations_Zeros_Truncated_Symmetrized_Euler_Products.pdf` — informe de 2022 sobre los ceros de ζ_X de Gonek; ver §10.
-- `477_Revers_2026_Improved_Explicit_Estimate_Zeta_Critical_Line.pdf` — preprint v1 de 2026 (cota explícita de ζ(1/2+it)); ver §7. Afirma completar una prueba publicada; contrastar antes de usarlo como única fuente.
+- `478_Revers_2026_Improved_Explicit_Estimate_Zeta_Critical_Line.pdf` — preprint v1 de 2026 (cota explícita de ζ(1/2+it)); ver §7. Afirma completar una prueba publicada; contrastar antes de usarlo como única fuente.
 - `187_Fiori_2025_Note_Phragmen_Lindelof_Theorem.pdf` — preprint (arXiv v3, 2026) sobre Phragmén–Lindelöf; ver §7. Corrige un lema publicado (Trudgian 2014, Lema 3).
 - `016_Anonymous_2026_Unexpected_Phase_Summation_Patterns_Riemann_Zeros.pdf` — preprint anónimo de 2026 sobre S(N)=Σ e^{iγ_n}, citas rotas.
-- `564_Youvan_2024_Phase_Winding_Riemann_Zeta.pdf` — ver §1.
+- `565_Youvan_2024_Phase_Winding_Riemann_Zeta.pdf` — ver §1.
 
 ## 16. Primos generalizados de Beurling
 
@@ -507,7 +507,7 @@ Esta lista recoge ausencias detectadas por coincidencia de título/autor en el i
 - `166_Diamond-Montgomery-Vorhauer_2006_Beurling_Primes_Large_Oscillation.pdf` — Diamond–Montgomery–Vorhauer, primos de Beurling con oscilación grande. Math. Ann. 334 (2006), DOI 10.1007/s00208-005-0638-2
 - `167_Diamond_1970_Asymptotic_Distribution_Beurling_Generalized_Integers.pdf` — Diamond, distribución asintótica de los enteros generalizados de Beurling (1970)
 - `262_Hilberdink-Lapidus_2006_Beurling_Zeta_Generalised_Primes_Fractal_Membranes.pdf` — Hilberdink–Lapidus, zetas de Beurling, primos generalizados y membranas fractales. arXiv:math/0410270
-- `567_Zhang_2013_Normalization_Beurling_Generalized_Primes_RH.pdf` — Zhang, normalización de primos generalizados de Beurling con RH. Ann. Univ. Sci. Budapest. Sect. Comp. 39 (2013)
+- `568_Zhang_2013_Normalization_Beurling_Generalized_Primes_RH.pdf` — Zhang, normalización de primos generalizados de Beurling con RH. Ann. Univ. Sci. Budapest. Sect. Comp. 39 (2013)
 
 ## 17. Paseos aleatorios, excursiones y caminos de Dyck
 
@@ -525,7 +525,7 @@ Esta lista recoge ausencias detectadas por coincidencia de título/autor en el i
 - `344_Kousha2012_2012_Asymptotic_behavior_and_the_moderate_deviation_principle_for_the_maximum_of_a_Dyck_path.pdf` — comportamiento asintótico y desviaciones moderadas del máximo de un camino de Dyck. arXiv:1008.0606
 - `448_OwczarekPrellberg2014_2014_Pressure_exerted_by_a_vesicle_on_a_surface.pdf` — presión de una vesícula sobre una superficie (caminos de Dyck). arXiv:1311.2174
 - `456_PeligradUtev2005_2005_A_new_maximal_inequality_and_invariance_principle_for_stationary_sequences.pdf` — desigualdad maximal y principio de invariancia para sucesiones estacionarias. Ann. Probab. 33 (2005). arXiv:math/0406606
-- `479_Richard_2005_Q_Functional_Equations_Excursion_Moments.pdf` — ecuaciones q-funcionales y momentos de excursiones. arXiv:math/0503198
+- `480_Richard_2005_Q_Functional_Equations_Excursion_Moments.pdf` — ecuaciones q-funcionales y momentos de excursiones. arXiv:math/0503198
 
 ## 18. Cuasicristales, bases de Riesz e interpolación de Fourier
 
@@ -540,8 +540,8 @@ Esta lista recoge ausencias detectadas por coincidencia de título/autor en el i
 - `372_Lev-Olevskii_2015_Quasicrystals_Poisson_Summation_Formula.pdf` — Lev–Olevskii, cuasicristales y fórmula de sumación de Poisson. arXiv:1312.6884
 - `373_Lev_2012_Riesz_Bases_Exponentials_Multiband_Spectra_Preprint.pdf` — Lev, bases de Riesz de exponenciales sobre espectros multibanda. arXiv:1101.3894
 - `442_Olevskii-Ulanovskii_2020_Fourier_Quasicrystals_Unit_Masses.pdf` — Olevskii–Ulanovskii, cuasicristales de Fourier con masas unidad. C. R. Math. 358 (2020), DOI 10.5802/crmath.142
-- `529_Szekelyhidi1982_1982_Note_on_exponential_polynomials.pdf` — Székelyhidi, nota sobre polinomios exponenciales. Pacific J. Math. 103 (1982)
-- `563_Young_1974_Inequalities_Perturbation_Theorem_Paley_Wiener.pdf` — Young, desigualdades para el teorema de perturbación de Paley–Wiener. Proc. AMS 43 (1974)
+- `530_Szekelyhidi1982_1982_Note_on_exponential_polynomials.pdf` — Székelyhidi, nota sobre polinomios exponenciales. Pacific J. Math. 103 (1982)
+- `564_Young_1974_Inequalities_Perturbation_Theorem_Paley_Wiener.pdf` — Young, desigualdades para el teorema de perturbación de Paley–Wiener. Proc. AMS 43 (1974)
 
 ## 19. Positividad total y funciones absolutamente monótonas
 
@@ -565,7 +565,8 @@ Esta lista recoge ausencias detectadas por coincidencia de título/autor en el i
 - `237_Gunturk-Thao_2003_Ergodic_Dynamics_Sigma_Delta_Quantization.pdf` — dinámica ergódica en la cuantización Sigma-Delta. arXiv:math/0308223
 - `387_LyubarskiiVershynin2010_2010_Uncertainty_principles_and_vector_quantization.pdf` — Lyubarskii–Vershynin, principios de incertidumbre y cuantización vectorial. arXiv:math/0611343
 - `440_OganesyanHuse2007_2007_Localization_of_interacting_fermions_at_high_temperature.pdf` — Oganesyan–Huse, localización de fermiones interactuantes a alta temperatura. arXiv:cond-mat/0610854
-- `481_RigalZadunaisky2015_2015_Twisted_semigroup_algebras.pdf` — álgebras de semigrupo torcidas. arXiv:1406.2985
+- `470_Poveda_2026_Failure_of_the_Ultimate_L_Conjecture.pdf` — Poveda, *The failure of the Ultimate-L conjecture*. Preprint del autor, 18 páginas, sin fecha impresa (PDF creado el 21-12-2026); sin DOI ni arXiv a 22-12-2026. Teorema 2.1 (Π₂-maximalidad de las torres estacionarias bajo un supercompacto), Teorema 3.4 (Tower Sealing), Teorema 3.7 y Corolarios 3.8–3.9. Fuente: https://alejandropovedaruzafa.com/wp-content/uploads/2026/12/Arxiv.pdf
+- `482_RigalZadunaisky2015_2015_Twisted_semigroup_algebras.pdf` — álgebras de semigrupo torcidas. arXiv:1406.2985
 
 ## 21. Bibliografía de Alpöge — «Dirichlet L-functions and the Critical Line»
 
@@ -595,12 +596,12 @@ Referencias de las pp. 54–55 de *Dirichlet L-functions and the Critical Line* 
 - `382_Lubin-Tate_1965_Formal_Complex_Multiplication_Local_Fields.pdf` — J. Lubin y J. Tate, *Formal complex multiplication in local fields*, Ann. of Math. (2) 81 (1965), 380–387. doi:10.2307/1970622. Papel en la bibliografía: DIVISIBILIDAD LOCAL.
 - `418_Moriwaki_2009_Continuity_Volumes_Arithmetic_Varieties_arXiv_v2.pdf` — A. Moriwaki, *Continuity of volumes on arithmetic varieties*, J. Algebraic Geom. 18 (2009), 407–457. arXiv:math/0612269v2; doi:10.1090/S1056-3911-08-00500-6. Papel en la bibliografía: VOLUMEN ARITMÉTICO.
 - `441_Ohsawa-Takegoshi_1987_Extension_L2_Holomorphic_Functions.pdf` — T. Ohsawa y K. Takegoshi, *On the extension of L² holomorphic functions*, Math. Z. 195 (1987), 197–204. doi:10.1007/BF01166457. Papel en la bibliografía: INTERPOLACIÓN L².
-- `474_Rallis_1984_Injectivity_Properties_Liftings_Weil_Representations.pdf` — S. Rallis, *Injectivity properties of liftings associated to Weil representations*, Compositio Math. 52 (1984), 139–169. numdam CM_1984__52_2_139_0. Papel en la bibliografía: TORRES THETA.
-- `478_Ribet_1976_Modular_Construction_Unramified_p_Extensions.pdf` — K. A. Ribet, *A modular construction of unramified p-extensions of Q(μ_p)*, Invent. Math. 34 (1976), 151–162. doi:10.1007/BF01403065. **Sin capa de texto** (escaneo). Papel en la bibliografía: IWASAWA / GALOIS.
-- `505_Selberg-Chowla_1967_On_Epstein_Zeta_Function.pdf` — A. Selberg y S. Chowla, *On Epstein’s zeta-function*, J. reine angew. Math. 227 (1967), 86–110. doi:10.1515/crll.1967.227.86. Papel en la bibliografía: PERÍODOS CM.
-- `518_Sorensen_2020_A_Patching_Lemma.pdf` — C. M. Sorensen, *A patching lemma*, en *Shimura Varieties*, Cambridge Univ. Press (2020), 297–305. doi:10.1017/9781108649711.012. Las dos copias de Descargas eran idénticas (SHA-256 c4f6061e…cb4fd); entra una. Papel en la bibliografía: PATCHING.
-- `520_Soule_2003_Bound_Torsion_K_Theory_Algebraic_Integers.pdf` — C. Soulé, *A bound for the torsion in the K-theory of algebraic integers*, Doc. Math., Extra Vol. Kato (2003), 761–788. doi:10.4171/DMS/3/21. Papel en la bibliografía: COHOMOLOGÍA / K-TEORÍA.
-- `537_Taylor-Wiles_1995_Ring_Theoretic_Properties_Certain_Hecke_Algebras.pdf` — R. Taylor y A. Wiles, *Ring-theoretic properties of certain Hecke algebras*, Ann. of Math. (2) 141 (1995), 553–572. doi:10.2307/2118560. Papel en la bibliografía: CONGRUENCIAS / HECKE.
+- `475_Rallis_1984_Injectivity_Properties_Liftings_Weil_Representations.pdf` — S. Rallis, *Injectivity properties of liftings associated to Weil representations*, Compositio Math. 52 (1984), 139–169. numdam CM_1984__52_2_139_0. Papel en la bibliografía: TORRES THETA.
+- `479_Ribet_1976_Modular_Construction_Unramified_p_Extensions.pdf` — K. A. Ribet, *A modular construction of unramified p-extensions of Q(μ_p)*, Invent. Math. 34 (1976), 151–162. doi:10.1007/BF01403065. **Sin capa de texto** (escaneo). Papel en la bibliografía: IWASAWA / GALOIS.
+- `506_Selberg-Chowla_1967_On_Epstein_Zeta_Function.pdf` — A. Selberg y S. Chowla, *On Epstein’s zeta-function*, J. reine angew. Math. 227 (1967), 86–110. doi:10.1515/crll.1967.227.86. Papel en la bibliografía: PERÍODOS CM.
+- `519_Sorensen_2020_A_Patching_Lemma.pdf` — C. M. Sorensen, *A patching lemma*, en *Shimura Varieties*, Cambridge Univ. Press (2020), 297–305. doi:10.1017/9781108649711.012. Las dos copias de Descargas eran idénticas (SHA-256 c4f6061e…cb4fd); entra una. Papel en la bibliografía: PATCHING.
+- `521_Soule_2003_Bound_Torsion_K_Theory_Algebraic_Integers.pdf` — C. Soulé, *A bound for the torsion in the K-theory of algebraic integers*, Doc. Math., Extra Vol. Kato (2003), 761–788. doi:10.4171/DMS/3/21. Papel en la bibliografía: COHOMOLOGÍA / K-TEORÍA.
+- `538_Taylor-Wiles_1995_Ring_Theoretic_Properties_Certain_Hecke_Algebras.pdf` — R. Taylor y A. Wiles, *Ring-theoretic properties of certain Hecke algebras*, Ann. of Math. (2) 141 (1995), 553–572. doi:10.2307/2118560. Papel en la bibliografía: CONGRUENCIAS / HECKE.
 
 ### 21.3 Anuncio
 
@@ -610,9 +611,9 @@ Referencias de las pp. 54–55 de *Dirichlet L-functions and the Critical Line* 
 
 ### 22.1 Método de Stepanov–Bombieri, sumas exponenciales en cuerpos finitos y cribas
 
-- `524_Stepanov_1969_On_the_Number_of_Points_of_a_Hyperelliptic_Curve.pdf` — Stepanov (1969), On the number of points of a hyperelliptic curve over a finite prime field. Traducción inglesa, pp. 1103–1114. Fuente citada en la sección sobre el método. Ficha: https://doi.org/10.1070/IM1969v003n05ABEH000834
+- `525_Stepanov_1969_On_the_Number_of_Points_of_a_Hyperelliptic_Curve.pdf` — Stepanov (1969), On the number of points of a hyperelliptic curve over a finite prime field. Traducción inglesa, pp. 1103–1114. Fuente citada en la sección sobre el método. Ficha: https://doi.org/10.1070/IM1969v003n05ABEH000834
 - `076_Bombieri_1974_Counting_Points_on_Curves_Over_Finite_Fields.pdf` — Bombieri (1973/1974), Counting points on curves over finite fields (d’après S. A. Stepanov). Exposé 430, junio de 1973, publicado en 1974, pp. 234–241 más portada de Numdam. Construcción de una función auxiliar y comparación entre multiplicidad y polos. Ficha: https://www.numdam.org/item/SB_1972-1973__15__234_0/
-- `525_Stepanov_1972_Congruences_in_Two_Unknowns.pdf` — Stepanov (1972), Congruences in two unknowns. Traducción inglesa, pp. 677–704. Desarrollo del método para congruencias en dos variables. Ficha: https://doi.org/10.1070/IM1972v006n04ABEH001895
+- `526_Stepanov_1972_Congruences_in_Two_Unknowns.pdf` — Stepanov (1972), Congruences in two unknowns. Traducción inglesa, pp. 677–704. Desarrollo del método para congruencias en dos variables. Ficha: https://doi.org/10.1070/IM1972v006n04ABEH001895
 - `075_Bombieri_1966_On_Exponential_Sums_in_Finite_Fields_Russian_1968.pdf` — Bombieri (1966), On exponential sums in finite fields. Traducción rusa publicada en 1968, pp. 58–87. Original inglés en Amer. J. Math. 88, pp. 71–105, DOI 10.2307/2373048. Ficha: https://www.mathnet.ru/eng/mat462
 - `077_Bombieri_1978_On_Exponential_Sums_in_Finite_Fields_II.pdf` — Bombieri (1978), On exponential sums in finite fields, II. Artículo completo, pp. 29–39, extraído de las hojas 36–46 del volumen 47 digitalizado. Trata el número de raíces características de las sumas. Ficha: https://gdz.sub.uni-goettingen.de/id/PPN356556735_0047
 - `209_Gallagher_1971_A_Larger_Sieve.pdf` — Gallagher (1971), A larger sieve. Escaneo a doble página, pp. 77–81 completas. La primera hoja incluye también la p. 76 del artículo anterior. Ficha: https://doi.org/10.4064/aa-18-1-77-81
@@ -626,8 +627,8 @@ Referencias de las pp. 54–55 de *Dirichlet L-functions and the Critical Line* 
 
 - `276_Hurwitz_1899_Lemniscatische_Functionen.pdf` — Hurwitz (1899 en el volumen), Ueber die Entwickelungscoefficienten der lemniskatischen Functionen. Artículo original, pp. 196–226, extraído de las hojas 207–237 del volumen 51 de Göttingen. Springer fecha el artículo en diciembre de 1898. El DOI de la reimpresión citado en v4 corresponde a otro capítulo. Ficha: https://doi.org/10.1007/BF01453637
 - `165_Deuring_1941_Typen_Multiplikatorenringe.pdf` — Deuring (1941), Die Typen der Multiplikatorenringe elliptischer Funktionenkörper. Escaneo de la Universidad de Maguncia, pp. 197–272. Fuente primaria para reducción de curvas CM. Ficha: https://doi.org/10.1007/BF02940746
-- `483_Robert_1975_Regularite_Ideaux_Premiers_CM.pdf` — Robert (1975), Régularité des idéaux premiers d’un corps quadratique imaginaire de nombre de classes un. Artículo para el caso de número de clases uno y sus antecedentes sobre Hurwitz. Ficha: https://www.numdam.org/item/AST_1975__24-25__75_0/
-- `484_Robert_1978_Nombres_de_Hurwitz_et_Unites_Elliptiques.pdf` — Robert (1978), Nombres de Hurwitz et unités elliptiques. Edición de revista más portada, pp. 297–389. Unidades elípticas y cuerpos cuadráticos imaginarios. Ficha: https://www.numdam.org/item/ASENS_1978_4_11_3_297_0/
+- `484_Robert_1975_Regularite_Ideaux_Premiers_CM.pdf` — Robert (1975), Régularité des idéaux premiers d’un corps quadratique imaginaire de nombre de classes un. Artículo para el caso de número de clases uno y sus antecedentes sobre Hurwitz. Ficha: https://www.numdam.org/item/AST_1975__24-25__75_0/
+- `485_Robert_1978_Nombres_de_Hurwitz_et_Unites_Elliptiques.pdf` — Robert (1978), Nombres de Hurwitz et unités elliptiques. Edición de revista más portada, pp. 297–389. Unidades elípticas y cuerpos cuadráticos imaginarios. Ficha: https://www.numdam.org/item/ASENS_1978_4_11_3_297_0/
 - `316_Katz_1975_Congruences_Bernoulli_Hurwitz.pdf` — Katz (1975), The congruences of Clausen–von Staudt and Kummer for Bernoulli–Hurwitz numbers. Escaneo autoral de la edición, pp. 1–4 más portada bibliotecaria. Ficha: https://doi.org/10.1007/BF02547966
 - `317_Katz_1976_pAdic_Interpolation_Real_Analytic_Eisenstein_Series.pdf` — Katz (1976), p-adic interpolation of real analytic Eisenstein series. Escaneo autoral, pp. 459–571 más portada. Ficha: https://annals.math.princeton.edu/1976/104-3/p06
 - `319_Katz_1977_Formal_Groups_and_pAdic_Interpolation.pdf` — Katz (1977), Formal groups and p-adic interpolation. Artículo citado por Katz en el estudio supersingular posterior. Ficha: https://www.numdam.org/item/AST_1977__41-42__55_0/
@@ -650,11 +651,11 @@ Referencias de las pp. 54–55 de *Dirichlet L-functions and the Critical Line* 
 - `006_Alkan_2013_Harmonic_Zeta_Log_Sine_Integrals.pdf` — Alkan (2013), Approximation by special values of harmonic zeta function and log-sine integrals. Edición de revista, pp. 515–550. Ficha: https://intlpress.com/api/bgcloud-front/resource/pdf/volume/1805799893224603650-1805799893224603650-68bba1c69bbe72ba8dae7b9eeef33c68.pdf
 - `089_Borwein-Straub_2012_Log_Sine_Evaluations_Mahler_Measures_Preprint.pdf` — Borwein–Straub (2012), Log-sine evaluations of Mahler measures. Preprint autoral de marzo de 2011. Ficha: https://doi.org/10.1017/S1446788712000067
 - `126_Choi-Cho-Srivastava_2009_Log_Sine_Integrals.pdf` — Choi–Cho–Srivastava (2009), Log-sine integrals involving series associated with the zeta function and polylogarithms. Edición de revista, pp. 199–217. Ficha: https://doi.org/10.7146/math.scand.a-15115
-- `509_Shalev_2025_Log_Sine_Integrals_Apery_Like_Sums.pdf` — Shalev, Closed-form evaluations of log-sine integrals and Apéry-like sums in terms of polylogarithms. Versión de arXiv citada por el manuscrito. Ficha: https://arxiv.org/abs/2508.05770
-- `552_Umezawa_2019_Multiple_Zeta_Values_Iterated_Log_Sine_arXiv_v1.pdf` — Umezawa (2019), Multiple zeta values and iterated log-sine integrals. arXiv v1. Ficha: https://arxiv.org/abs/1904.09717v1
-- `566_Zhang-Williams_1995_Values_Riemann_Zeta_Integrals.pdf` — Zhang–Williams (1995), Values of the Riemann zeta function and integrals involving log(2 sinh(θ/2)) and log(2 sin(θ/2)). Edición de revista, pp. 271–289, con portadas y páginas de cierre. Ficha: https://doi.org/10.2140/pjm.1995.168.271
+- `510_Shalev_2025_Log_Sine_Integrals_Apery_Like_Sums.pdf` — Shalev, Closed-form evaluations of log-sine integrals and Apéry-like sums in terms of polylogarithms. Versión de arXiv citada por el manuscrito. Ficha: https://arxiv.org/abs/2508.05770
+- `553_Umezawa_2019_Multiple_Zeta_Values_Iterated_Log_Sine_arXiv_v1.pdf` — Umezawa (2019), Multiple zeta values and iterated log-sine integrals. arXiv v1. Ficha: https://arxiv.org/abs/1904.09717v1
+- `567_Zhang-Williams_1995_Values_Riemann_Zeta_Integrals.pdf` — Zhang–Williams (1995), Values of the Riemann zeta function and integrals involving log(2 sinh(θ/2)) and log(2 sin(θ/2)). Edición de revista, pp. 271–289, con portadas y páginas de cierre. Ficha: https://doi.org/10.2140/pjm.1995.168.271
 - `323_Kellerhals_1995_Volumes_in_Hyperbolic_5_Space_Author.pdf` — Kellerhals (1995), Volumes in hyperbolic 5-space. Versión de autora con paginación interna. Ficha: https://doi.org/10.1007/BF01902056
-- `565_Zagier_2006_The_Mellin_Transform_and_Related_Analytic_Techniques.pdf` — Zagier (2006), The Mellin transform and related analytic techniques. Versión autoral del apéndice. Ficha: https://people.mpim-bonn.mpg.de/zagier/files/tex/MellinTransform/fulltext.pdf
+- `566_Zagier_2006_The_Mellin_Transform_and_Related_Analytic_Techniques.pdf` — Zagier (2006), The Mellin transform and related analytic techniques. Versión autoral del apéndice. Ficha: https://people.mpim-bonn.mpg.de/zagier/files/tex/MellinTransform/fulltext.pdf
 - `265_Hilberdink_2011_Flows_of_Mellin_Transforms.pdf` — Hilberdink (2011), Flows of Mellin transforms with periodic integrator. Edición de revista, pp. 455–469, más portada. Ficha: https://doi.org/10.5802/jtnb.771
 - `355_Lagarias-Li_2016_Lerch_Zeta_IV_Hecke_Operators_arXiv_v3.pdf` — Lagarias–Li (2016), The Lerch zeta function IV. Hecke operators. arXiv v3. Ficha: https://arxiv.org/abs/1511.08116v3
 - `053_Bensimhoun_2024_Asymptotic_Limit_Problems_arXiv_v2.pdf` — Bensimhoun (2024), A framework for asymptotic limit problems of probabilistic nature. arXiv v2, como en el manuscrito. Ficha: https://arxiv.org/abs/2404.03513v2
@@ -676,8 +677,8 @@ Motivo: U02314–U02315 de TP (matriz de Gram de Möbius). Descargados de arXiv;
 - `362_Landon-Sosoe-Yau_2019_Fixed_Energy_Universality_Dyson_Brownian_Motion.pdf` — B. Landon, P. Sosoe, H.-T. Yau, *Fixed energy universality of Dyson Brownian motion* (2019), 133 pág. Universalidad a energía fija para dato inicial determinista más componente gaussiana. Ficha: https://arxiv.org/abs/1609.09011
 - `425_Muller-Heusler-Altland-Braun-Haake_2009_Periodic_Orbit_Theory_Universal_Level_Correlations.pdf` — S. Müller, S. Heusler, A. Altland, P. Braun, F. Haake, *Periodic-orbit theory of universal level correlations in quantum chaos* (2009), 44 pág. Correlador de dos puntos completo por órbitas periódicas (física), clases ortogonal y unitaria. Ficha: https://arxiv.org/abs/0906.1960
 - `465_Pluhar-Weidenmuller_2014_Universal_Quantum_Graphs.pdf` — Z. Pluhař, H. A. Weidenmüller, *Universal quantum graphs* (2014), 5 pág. Conjetura BGS para grafos cuánticos mezclantes (supersimetría, nivel de física). Ficha: https://arxiv.org/abs/1312.2349
-- `494_Rudnick-Sarnak-Zaharescu_2001_Spacings_Fractional_Parts_n2_alpha.pdf` — Z. Rudnick, P. Sarnak, A. Zaharescu, *The distribution of spacings between the fractional parts of n²α* (2001), 22 pág. Espaciados de {n²α}: conjetura de Poisson y resultados parciales. Ficha: https://arxiv.org/abs/math/0002139
-- `495_Rudnick_2005_Central_Limit_Theorem_Spectrum_Modular_Domain.pdf` — Z. Rudnick, *A central limit theorem for the spectrum of the modular domain* (2005), 22 pág. Fluctuaciones gaussianas de recuentos suaves en el espectro del dominio modular. Ficha: https://arxiv.org/abs/math-ph/0406015
+- `495_Rudnick-Sarnak-Zaharescu_2001_Spacings_Fractional_Parts_n2_alpha.pdf` — Z. Rudnick, P. Sarnak, A. Zaharescu, *The distribution of spacings between the fractional parts of n²α* (2001), 22 pág. Espaciados de {n²α}: conjetura de Poisson y resultados parciales. Ficha: https://arxiv.org/abs/math/0002139
+- `496_Rudnick_2005_Central_Limit_Theorem_Spectrum_Modular_Domain.pdf` — Z. Rudnick, *A central limit theorem for the spectrum of the modular domain* (2005), 22 pág. Fluctuaciones gaussianas de recuentos suaves en el espectro del dominio modular. Ficha: https://arxiv.org/abs/math-ph/0406015
 
 No descargados (servidor no accesible desde la sesión): Luo–Sarnak, *Number variance for arithmetic hyperbolic surfaces*, Comm. Math. Phys. 161 (1994) 419–432; Marklof, *Arithmetic quantum chaos*; Bolte, arXiv:chao-dyn/9305005.
 
@@ -717,15 +718,15 @@ No descargados (servidor no accesible desde la sesión): Luo–Sarnak, *Number v
 | 330 | `330_Koblitz_1983_pAdic_Eigen_Functions_Kubert_Distributions.pdf` | 13 | Edición de revista, pp. 674–686. |
 | 355 | `355_Lagarias-Li_2016_Lerch_Zeta_IV_Hecke_Operators_arXiv_v3.pdf` | 42 | arXiv v3. |
 | 366 | `366_Lazard_1955_Groupes_de_Lie_Formels.pdf` | 25 | Artículo clásico sobre grupos formales, pp. 251–274 más portada. |
-| 468 | `469_Porubsky_2000_Covering_Systems_Kubert_Identities.pdf` | 34 | Edición de revista más portada, pp. 381–413. |
-| 482 | `483_Robert_1975_Regularite_Ideaux_Premiers_CM.pdf` | 7 | Artículo para el caso de número de clases uno y sus antecedentes sobre Hurwitz. |
-| 483 | `484_Robert_1978_Nombres_de_Hurwitz_et_Unites_Elliptiques.pdf` | 94 | Edición de revista más portada, pp. 297–389. Unidades elípticas y cuerpos cuadráticos imaginarios. |
-| 508 | `509_Shalev_2025_Log_Sine_Integrals_Apery_Like_Sums.pdf` | 19 | Versión de arXiv citada por el manuscrito. |
-| 523 | `524_Stepanov_1969_On_the_Number_of_Points_of_a_Hyperelliptic_Curve.pdf` | 12 | Traducción inglesa, pp. 1103–1114. Fuente citada en la sección sobre el método. |
-| 524 | `525_Stepanov_1972_Congruences_in_Two_Unknowns.pdf` | 28 | Traducción inglesa, pp. 677–704. Desarrollo del método para congruencias en dos variables. |
-| 551 | `552_Umezawa_2019_Multiple_Zeta_Values_Iterated_Log_Sine_arXiv_v1.pdf` | 18 | arXiv v1. |
-| 564 | `565_Zagier_2006_The_Mellin_Transform_and_Related_Analytic_Techniques.pdf` | 16 | Versión autoral del apéndice. |
-| 565 | `566_Zhang-Williams_1995_Values_Riemann_Zeta_Integrals.pdf` | 23 | Edición de revista, pp. 271–289, con portadas y páginas de cierre. |
+| 469 | `469_Porubsky_2000_Covering_Systems_Kubert_Identities.pdf` | 34 | Edición de revista más portada, pp. 381–413. |
+| 484 | `484_Robert_1975_Regularite_Ideaux_Premiers_CM.pdf` | 7 | Artículo para el caso de número de clases uno y sus antecedentes sobre Hurwitz. |
+| 485 | `485_Robert_1978_Nombres_de_Hurwitz_et_Unites_Elliptiques.pdf` | 94 | Edición de revista más portada, pp. 297–389. Unidades elípticas y cuerpos cuadráticos imaginarios. |
+| 510 | `510_Shalev_2025_Log_Sine_Integrals_Apery_Like_Sums.pdf` | 19 | Versión de arXiv citada por el manuscrito. |
+| 525 | `525_Stepanov_1969_On_the_Number_of_Points_of_a_Hyperelliptic_Curve.pdf` | 12 | Traducción inglesa, pp. 1103–1114. Fuente citada en la sección sobre el método. |
+| 526 | `526_Stepanov_1972_Congruences_in_Two_Unknowns.pdf` | 28 | Traducción inglesa, pp. 677–704. Desarrollo del método para congruencias en dos variables. |
+| 553 | `553_Umezawa_2019_Multiple_Zeta_Values_Iterated_Log_Sine_arXiv_v1.pdf` | 18 | arXiv v1. |
+| 566 | `566_Zagier_2006_The_Mellin_Transform_and_Related_Analytic_Techniques.pdf` | 16 | Versión autoral del apéndice. |
+| 567 | `567_Zhang-Williams_1995_Values_Riemann_Zeta_Integrals.pdf` | 23 | Edición de revista, pp. 271–289, con portadas y páginas de cierre. |
 
 ## Incorporación del 22 de noviembre de 2026 (segunda)
 
@@ -733,8 +734,8 @@ No descargados (servidor no accesible desde la sesión): Luo–Sarnak, *Number v
 | Número | Documento | Páginas PDF | Tipo |
 |---|---|---:|---|
 | 208 | `208_Gallagher_1970_Large_Sieve_Density_Estimate_Near_Sigma_1.pdf` | 11 | art |
-| 420 | `421_Motohashi_1977_On_Gallaghers_Prime_Number_Theorem.pdf` | 3 | art |
-| 421 | `422_Motohashi_1978_Primes_in_Arithmetic_Progressions.pdf` | 16 | art |
+| 421 | `421_Motohashi_1977_On_Gallaghers_Prime_Number_Theorem.pdf` | 3 | art |
+| 422 | `422_Motohashi_1978_Primes_in_Arithmetic_Progressions.pdf` | 16 | art |
 
 ## Incorporación del 22 de noviembre de 2026
 
@@ -761,14 +762,14 @@ Origen: `~/Downloads/Bibliografia_Alpoge_20261122_sin_Howe_Davenport.zip` (524 M
 | 333 | `333_Kolyvagin_1990_Euler_Systems.pdf` | 49 | art |
 | 360 | `360_Landau_1905_Uber_Einen_Satz_Von_Tschebyschef.pdf` | 25 | art |
 | 382 | `382_Lubin-Tate_1965_Formal_Complex_Multiplication_Local_Fields.pdf` | 9 | art |
-| 417 | `418_Moriwaki_2009_Continuity_Volumes_Arithmetic_Varieties_arXiv_v2.pdf` | 43 | art |
-| 440 | `441_Ohsawa-Takegoshi_1987_Extension_L2_Holomorphic_Functions.pdf` | 8 | art |
-| 473 | `474_Rallis_1984_Injectivity_Properties_Liftings_Weil_Representations.pdf` | 32 | art |
-| 477 | `478_Ribet_1976_Modular_Construction_Unramified_p_Extensions.pdf` | 13 | art |
-| 504 | `505_Selberg-Chowla_1967_On_Epstein_Zeta_Function.pdf` | 25 | art |
-| 517 | `518_Sorensen_2020_A_Patching_Lemma.pdf` | 9 | art |
-| 519 | `520_Soule_2003_Bound_Torsion_K_Theory_Algebraic_Integers.pdf` | 28 | art |
-| 536 | `537_Taylor-Wiles_1995_Ring_Theoretic_Properties_Certain_Hecke_Algebras.pdf` | 22 | art |
+| 418 | `418_Moriwaki_2009_Continuity_Volumes_Arithmetic_Varieties_arXiv_v2.pdf` | 43 | art |
+| 441 | `441_Ohsawa-Takegoshi_1987_Extension_L2_Holomorphic_Functions.pdf` | 8 | art |
+| 475 | `475_Rallis_1984_Injectivity_Properties_Liftings_Weil_Representations.pdf` | 32 | art |
+| 479 | `479_Ribet_1976_Modular_Construction_Unramified_p_Extensions.pdf` | 13 | art |
+| 506 | `506_Selberg-Chowla_1967_On_Epstein_Zeta_Function.pdf` | 25 | art |
+| 519 | `519_Sorensen_2020_A_Patching_Lemma.pdf` | 9 | art |
+| 521 | `521_Soule_2003_Bound_Torsion_K_Theory_Algebraic_Integers.pdf` | 28 | art |
+| 538 | `538_Taylor-Wiles_1995_Ring_Theoretic_Properties_Certain_Hecke_Algebras.pdf` | 22 | art |
 
 ## Incorporación del 1 de noviembre de 2026
 
@@ -789,16 +790,16 @@ Comprobación de apertura y páginas con pypdf, interpretación de todas las pá
 | 159 | `159_Davenport_1980_Multiplicative_Number_Theory_Second_Edition.pdf` | 188 | Segunda edición de 1980, revisada por H. L. Montgomery; no es la tercera edición de 2000. |
 | 251 | `251_HeathBrown_2016_New_kth_Derivative_Estimate_Exponential_Sums_Vinogradov_arXiv_v3.pdf` | 17 | Preprint v3 de 2016, correspondiente al trabajo publicado en 2017. |
 | 258 | `258_Hiary-Leong-Yang_2024_Explicit_Bounds_Zeta_1_Line_arXiv_v3.pdf` | 31 | Versión v3; se mantiene intacta la v2 existente en el nº 228. |
-| 442 | `443_Olver_1974_Introduction_Asymptotics_Special_Functions.pdf` | 324 | Libro independiente de 1974, formado por los siete primeros capítulos de Asymptotics and Special Functions; ISBN 0-12-525856-9. |
-| 443 | `444_Olver_1997_Asymptotics_Special_Functions_AK_Peters_Reprint.pdf` | 591 | Reimpresión A K Peters de 1997 de la obra de 1974; portada y datos editoriales verificados en el PDF local. |
-| 460 | `461_Platt-Trudgian_2014_Improved_Explicit_Bound_Zeta_Critical_Line_arXiv_v2.pdf` | 9 | Preprint v2 de 2014, publicado en J. Number Theory 147 (2015) 842–851. |
-| 461 | `462_Platt-Trudgian_2015_Zeroes_Partial_Sums_Zeta_Function_arXiv_v2.pdf` | 5 | Trabajo diferente de An improved explicit bound; no es una copia de ese artículo. |
-| 489 | `490_Rosser_1941_Explicit_Bounds_Functions_Prime_Numbers.pdf` | 23 | Incluye portada JSTOR y artículo de pp. 211–232. |
-| 492 | `493_Rudin_1987_Real_Complex_Analysis_Third_Edition.pdf` | 430 | Tercera edición internacional de 1987, McGraw-Hill; ISBN 0-07-054234-1. |
-| 532 | `533_Tao-Trudgian-Yang_2025_New_Exponent_Pairs_Zero_Density_Additive_Energy_arXiv_v1.pdf` | 44 | Preprint v1. |
-| 542 | `543_Titchmarsh_1939_Theory_Functions_Second_Edition.pdf` | 452 | Segunda edición de 1939; el escaneo corresponde a una reimpresión posterior. |
-| 544 | `545_Trudgian-Yang_2024_Toward_Optimal_Exponent_Pairs_arXiv_v3.pdf` | 38 | Preprint v3. |
-| 549 | `550_Turing_1953_Some_Calculations_Riemann_Zeta_Function.pdf` | 19 | Artículo de pp. 99–117. |
+| 443 | `443_Olver_1974_Introduction_Asymptotics_Special_Functions.pdf` | 324 | Libro independiente de 1974, formado por los siete primeros capítulos de Asymptotics and Special Functions; ISBN 0-12-525856-9. |
+| 444 | `444_Olver_1997_Asymptotics_Special_Functions_AK_Peters_Reprint.pdf` | 591 | Reimpresión A K Peters de 1997 de la obra de 1974; portada y datos editoriales verificados en el PDF local. |
+| 461 | `461_Platt-Trudgian_2014_Improved_Explicit_Bound_Zeta_Critical_Line_arXiv_v2.pdf` | 9 | Preprint v2 de 2014, publicado en J. Number Theory 147 (2015) 842–851. |
+| 462 | `462_Platt-Trudgian_2015_Zeroes_Partial_Sums_Zeta_Function_arXiv_v2.pdf` | 5 | Trabajo diferente de An improved explicit bound; no es una copia de ese artículo. |
+| 491 | `491_Rosser_1941_Explicit_Bounds_Functions_Prime_Numbers.pdf` | 23 | Incluye portada JSTOR y artículo de pp. 211–232. |
+| 494 | `494_Rudin_1987_Real_Complex_Analysis_Third_Edition.pdf` | 430 | Tercera edición internacional de 1987, McGraw-Hill; ISBN 0-07-054234-1. |
+| 534 | `534_Tao-Trudgian-Yang_2025_New_Exponent_Pairs_Zero_Density_Additive_Energy_arXiv_v1.pdf` | 44 | Preprint v1. |
+| 544 | `544_Titchmarsh_1939_Theory_Functions_Second_Edition.pdf` | 452 | Segunda edición de 1939; el escaneo corresponde a una reimpresión posterior. |
+| 546 | `546_Trudgian-Yang_2024_Toward_Optimal_Exponent_Pairs_arXiv_v3.pdf` | 38 | Preprint v3. |
+| 551 | `551_Turing_1953_Some_Calculations_Riemann_Zeta_Function.pdf` | 19 | Artículo de pp. 99–117. |
 
 ### Documento parcial (en la raíz con su número)
 
@@ -1275,107 +1276,108 @@ Comprobación de apertura y páginas con pypdf, interpretación de todas las pá
 - [467_Pollack_2023.pdf](467_Pollack_2023.pdf)
 - [468_Popov_1985_Transfer_Functions_Riemann_Zeta.pdf](468_Popov_1985_Transfer_Functions_Riemann_Zeta.pdf)
 - [469_Porubsky_2000_Covering_Systems_Kubert_Identities.pdf](469_Porubsky_2000_Covering_Systems_Kubert_Identities.pdf)
-- [470_Rademacher_1922.pdf](470_Rademacher_1922.pdf)
-- [471_Rademacher_1959_Phragmen_Lindelof_Theorem_Applications.pdf](471_Rademacher_1959_Phragmen_Lindelof_Theorem_Applications.pdf)
-- [472_Radziwill-Soundararajan_2015_Quadratic_Twists_Central_L_Values.pdf](472_Radziwill-Soundararajan_2015_Quadratic_Twists_Central_L_Values.pdf)
-- [473_Radziwill-Soundararajan_2015_Selberg_Central_Limit_Theorem_arXiv_v1.pdf](473_Radziwill-Soundararajan_2015_Selberg_Central_Limit_Theorem_arXiv_v1.pdf)
-- [474_Rallis_1984_Injectivity_Properties_Liftings_Weil_Representations.pdf](474_Rallis_1984_Injectivity_Properties_Liftings_Weil_Representations.pdf)
-- [475_Ramachandra_1976_Problems_Analytic_Number_Theory.pdf](475_Ramachandra_1976_Problems_Analytic_Number_Theory.pdf)
-- [476_Resena_Cochran_Sampling_Techniques_1965.pdf](476_Resena_Cochran_Sampling_Techniques_1965.pdf)
-- [477_Revers_2026_Improved_Explicit_Estimate_Zeta_Critical_Line.pdf](477_Revers_2026_Improved_Explicit_Estimate_Zeta_Critical_Line.pdf)
-- [478_Ribet_1976_Modular_Construction_Unramified_p_Extensions.pdf](478_Ribet_1976_Modular_Construction_Unramified_p_Extensions.pdf)
-- [479_Richard_2005_Q_Functional_Equations_Excursion_Moments.pdf](479_Richard_2005_Q_Functional_Equations_Excursion_Moments.pdf)
-- [480_Riemann-Wilkins_1859_Prime_Counting_English_Translation.pdf](480_Riemann-Wilkins_1859_Prime_Counting_English_Translation.pdf)
-- [481_RigalZadunaisky2015_2015_Twisted_semigroup_algebras.pdf](481_RigalZadunaisky2015_2015_Twisted_semigroup_algebras.pdf)
-- [482_Rigetti_2012.pdf](482_Rigetti_2012.pdf)
-- [483_Robert_1975_Regularite_Ideaux_Premiers_CM.pdf](483_Robert_1975_Regularite_Ideaux_Premiers_CM.pdf)
-- [484_Robert_1978_Nombres_de_Hurwitz_et_Unites_Elliptiques.pdf](484_Robert_1978_Nombres_de_Hurwitz_et_Unites_Elliptiques.pdf)
-- [485_Rodgers-Tao_2020_de_Bruijn_Newman_Constant_Non_Negative.pdf](485_Rodgers-Tao_2020_de_Bruijn_Newman_Constant_Non_Negative.pdf)
-- [486_RodgersTao2018_2018_RodgersTao2018.pdf](486_RodgersTao2018_2018_RodgersTao2018.pdf)
-- [487_Roesler_1986_Riemann_Hypothesis_Eigenvalue_Problem.pdf](487_Roesler_1986_Riemann_Hypothesis_Eigenvalue_Problem.pdf)
-- [488_Roesler_1987_Riemann_Hypothesis_Eigenvalue_Problem_II.pdf](488_Roesler_1987_Riemann_Hypothesis_Eigenvalue_Problem_II.pdf)
-- [489_Rosser-Schoenfeld_1962_Approximate_Formulas_Functions_Prime_Numbers.pdf](489_Rosser-Schoenfeld_1962_Approximate_Formulas_Functions_Prime_Numbers.pdf)
-- [490_Rosser_1941_Explicit_Bounds_Functions_Prime_Numbers.pdf](490_Rosser_1941_Explicit_Bounds_Functions_Prime_Numbers.pdf)
-- [491_Rota_1964_Foundations_Combinatorial_Theory_Mobius_Functions.pdf](491_Rota_1964_Foundations_Combinatorial_Theory_Mobius_Functions.pdf)
-- [492_Rubinstein_2026_Outline_Shortened_Proof_RH_v1_5_15.pdf](492_Rubinstein_2026_Outline_Shortened_Proof_RH_v1_5_15.pdf)
-- [493_Rudin_1987_Real_Complex_Analysis_Third_Edition.pdf](493_Rudin_1987_Real_Complex_Analysis_Third_Edition.pdf)
-- [494_Rudnick-Sarnak-Zaharescu_2001_Spacings_Fractional_Parts_n2_alpha.pdf](494_Rudnick-Sarnak-Zaharescu_2001_Spacings_Fractional_Parts_n2_alpha.pdf)
-- [495_Rudnick_2005_Central_Limit_Theorem_Spectrum_Modular_Domain.pdf](495_Rudnick_2005_Central_Limit_Theorem_Spectrum_Modular_Domain.pdf)
-- [496_Saffari-Vaughan_1976_Fractional_Parts_X_Over_N_I.pdf](496_Saffari-Vaughan_1976_Fractional_Parts_X_Over_N_I.pdf)
-- [497_Saffari-Vaughan_1977_Fractional_Parts_X_Over_N_II.pdf](497_Saffari-Vaughan_1977_Fractional_Parts_X_Over_N_II.pdf)
-- [498_Sawin_2022_Mobius_Cancellation_Polynomial_Sequences.pdf](498_Sawin_2022_Mobius_Cancellation_Polynomial_Sequences.pdf)
-- [499_Schatte_1988_On_Strong_Versions_of_the_Central_Limit_Theorem.pdf](499_Schatte_1988_On_Strong_Versions_of_the_Central_Limit_Theorem.pdf)
-- [500_Schechter_2002_Principles_Functional_Analysis_Second_Edition.pdf](500_Schechter_2002_Principles_Functional_Analysis_Second_Edition.pdf)
-- [501_Sears_2012.pdf](501_Sears_2012.pdf)
-- [502_Sekatskii-Beltraminelli-Merlini_2012_Integrals_Logarithm_Zeta_RH.pdf](502_Sekatskii-Beltraminelli-Merlini_2012_Integrals_Logarithm_Zeta_RH.pdf)
-- [503_Sekatskii_2013_Generalized_Bombieri_Lagarias_Li_Criterion.pdf](503_Sekatskii_2013_Generalized_Bombieri_Lagarias_Li_Criterion.pdf)
-- [504_Sekatskii_2014_Generalized_Li_Criterion_Zeroes_Location.pdf](504_Sekatskii_2014_Generalized_Li_Criterion_Zeroes_Location.pdf)
-- [505_Selberg-Chowla_1967_On_Epstein_Zeta_Function.pdf](505_Selberg-Chowla_1967_On_Epstein_Zeta_Function.pdf)
-- [506_Sen_1995_Hajek_Asymptotics.pdf](506_Sen_1995_Hajek_Asymptotics.pdf)
-- [507_Serfling_1974_Probability_Inequalities_for_Sampling_without_Replacement.pdf](507_Serfling_1974_Probability_Inequalities_for_Sampling_without_Replacement.pdf)
-- [508_Serre_1979_Local_Fields.pdf](508_Serre_1979_Local_Fields.pdf)
-- [509_Shalev_2025_Log_Sine_Integrals_Apery_Like_Sums.pdf](509_Shalev_2025_Log_Sine_Integrals_Apery_Like_Sums.pdf)
-- [510_Sheth_2025_Euler_Products_Centre_Chebyshev_Bias.pdf](510_Sheth_2025_Euler_Products_Centre_Chebyshev_Bias.pdf)
-- [511_Shir-MartinezAzcona-Chenu_2025_Surmise_Level_Spacing_Beyond_Nearest.pdf](511_Shir-MartinezAzcona-Chenu_2025_Surmise_Level_Spacing_Beyond_Nearest.pdf)
-- [512_Sidi_2003_Riemann_And_Generalized_Zeta_Extrapolation.pdf](512_Sidi_2003_Riemann_And_Generalized_Zeta_Extrapolation.pdf)
-- [513_Siegel_1922_Satz_Hamburger_Funktionalgleichung_Zetafunktion.pdf](513_Siegel_1922_Satz_Hamburger_Funktionalgleichung_Zetafunktion.pdf)
-- [514_Siegel_1935.pdf](514_Siegel_1935.pdf)
-- [515_Silagadze_2015_Sums_of_Generalized_Harmonic_Series.pdf](515_Silagadze_2015_Sums_of_Generalized_Harmonic_Series.pdf)
-- [516_Silverman_2009_Arithmetic_of_Elliptic_Curves_2nd_ed.pdf](516_Silverman_2009_Arithmetic_of_Elliptic_Curves_2nd_ed.pdf)
-- [517_Sondow_2010.pdf](517_Sondow_2010.pdf)
-- [518_Sorensen_2020_A_Patching_Lemma.pdf](518_Sorensen_2020_A_Patching_Lemma.pdf)
-- [519_Soshnikov_2002_Gaussian_Limit_for_Determinantal_Random_Point_Fields.pdf](519_Soshnikov_2002_Gaussian_Limit_for_Determinantal_Random_Point_Fields.pdf)
-- [520_Soule_2003_Bound_Torsion_K_Theory_Algebraic_Integers.pdf](520_Soule_2003_Bound_Torsion_K_Theory_Algebraic_Integers.pdf)
-- [521_Soundararajan_2009_Partial_Sums_Mobius_Function.pdf](521_Soundararajan_2009_Partial_Sums_Mobius_Function.pdf)
-- [522_Soundararajan_2010_Smooth_Numbers_Short_Intervals.pdf](522_Soundararajan_2010_Smooth_Numbers_Short_Intervals.pdf)
-- [523_StampachStovicek2020_2020_On_Hankel_matrices_commuting_with_Jacobi_matrices_from_the_Askey_scheme.pdf](523_StampachStovicek2020_2020_On_Hankel_matrices_commuting_with_Jacobi_matrices_from_the_Askey_scheme.pdf)
-- [524_Stepanov_1969_On_the_Number_of_Points_of_a_Hyperelliptic_Curve.pdf](524_Stepanov_1969_On_the_Number_of_Points_of_a_Hyperelliptic_Curve.pdf)
-- [525_Stepanov_1972_Congruences_in_Two_Unknowns.pdf](525_Stepanov_1972_Congruences_in_Two_Unknowns.pdf)
-- [526_Stickelberger_1890.pdf](526_Stickelberger_1890.pdf)
-- [527_Suriajaya_2015_Zeros_of_the_kth_Derivative_of_Zeta_arXiv_v7.pdf](527_Suriajaya_2015_Zeros_of_the_kth_Derivative_of_Zeta_arXiv_v7.pdf)
-- [528_Suzuki2025Hilbert_2025_On_the_Hilbert_space_derived_from_the_Weil_distribution.pdf](528_Suzuki2025Hilbert_2025_On_the_Hilbert_space_derived_from_the_Weil_distribution.pdf)
-- [529_Szekelyhidi1982_1982_Note_on_exponential_polynomials.pdf](529_Szekelyhidi1982_1982_Note_on_exponential_polynomials.pdf)
-- [530_Tao-Teravainen_2018_Odd_Order_Logarithmically_Averaged_Chowla.pdf](530_Tao-Teravainen_2018_Odd_Order_Logarithmically_Averaged_Chowla.pdf)
-- [531_Tao-Teravainen_2019_Structure_Logarithmically_Averaged_Correlations.pdf](531_Tao-Teravainen_2019_Structure_Logarithmically_Averaged_Correlations.pdf)
-- [532_Tao-Teravainen_2025_Quantitative_Correlations_Prime_Factors_arXiv_v2.pdf](532_Tao-Teravainen_2025_Quantitative_Correlations_Prime_Factors_arXiv_v2.pdf)
-- [533_Tao-Trudgian-Yang_2025_New_Exponent_Pairs_Zero_Density_Additive_Energy_arXiv_v1.pdf](533_Tao-Trudgian-Yang_2025_New_Exponent_Pairs_Zero_Density_Additive_Energy_arXiv_v1.pdf)
-- [534_Tao_2016_Logarithmically_Averaged_Chowla_Elliott_Two_Point.pdf](534_Tao_2016_Logarithmically_Averaged_Chowla_Elliott_Two_Point.pdf)
-- [535_Tao_2017.pdf](535_Tao_2017.pdf)
-- [536_Tao_2023_Convergence_Alternating_Series_of_Erdos_arXiv_v2.pdf](536_Tao_2023_Convergence_Alternating_Series_of_Erdos_arXiv_v2.pdf)
-- [537_Taylor-Wiles_1995_Ring_Theoretic_Properties_Certain_Hecke_Algebras.pdf](537_Taylor-Wiles_1995_Ring_Theoretic_Properties_Certain_Hecke_Algebras.pdf)
-- [538_Tenenbaum_2015_Analytic_Probabilistic_Number_Theory.pdf](538_Tenenbaum_2015_Analytic_Probabilistic_Number_Theory.pdf)
-- [539_Tenenbaum_2017_Generalized_Mertens_Sums.pdf](539_Tenenbaum_2017_Generalized_Mertens_Sums.pdf)
-- [540_Teravainen_2025.pdf](540_Teravainen_2025.pdf)
-- [541_Thorner-Zaman_2024_Refinements_to_PNT_for_Arithmetic_Progressions.pdf](541_Thorner-Zaman_2024_Refinements_to_PNT_for_Arithmetic_Progressions.pdf)
-- [542_Titchmarsh-HeathBrown_1986_Theory_Riemann_Zeta_Function.pdf](542_Titchmarsh-HeathBrown_1986_Theory_Riemann_Zeta_Function.pdf)
-- [543_Titchmarsh_1939_Theory_Functions_Second_Edition.pdf](543_Titchmarsh_1939_Theory_Functions_Second_Edition.pdf)
-- [544_Tolev_2006.pdf](544_Tolev_2006.pdf)
-- [545_Trudgian-Yang_2024_Toward_Optimal_Exponent_Pairs_arXiv_v3.pdf](545_Trudgian-Yang_2024_Toward_Optimal_Exponent_Pairs_arXiv_v3.pdf)
-- [546_Trudgian_2008_Gram_Law_Fails_Positive_Proportion_Of_The_Time.pdf](546_Trudgian_2008_Gram_Law_Fails_Positive_Proportion_Of_The_Time.pdf)
-- [547_Trudgian_2012_Improved_Upper_Bound_Argument_Zeta.pdf](547_Trudgian_2012_Improved_Upper_Bound_Argument_Zeta.pdf)
-- [548_Trudgian_2014_Improved_Upper_Bound_Argument_Zeta_II.pdf](548_Trudgian_2014_Improved_Upper_Bound_Argument_Zeta_II.pdf)
-- [549_Tsang_1986.pdf](549_Tsang_1986.pdf)
-- [550_Turing_1953_Some_Calculations_Riemann_Zeta_Function.pdf](550_Turing_1953_Some_Calculations_Riemann_Zeta_Function.pdf)
-- [551_Ulam_2026_Dirichlet_L_Functions_Critical_Line_Expanded_Companion.pdf](551_Ulam_2026_Dirichlet_L_Functions_Critical_Line_Expanded_Companion.pdf)
-- [552_Umezawa_2019_Multiple_Zeta_Values_Iterated_Log_Sine_arXiv_v1.pdf](552_Umezawa_2019_Multiple_Zeta_Values_Iterated_Log_Sine_arXiv_v1.pdf)
-- [553_Vaughan_1996_Eigenvalues_Redheffer_Matrix_II.pdf](553_Vaughan_1996_Eigenvalues_Redheffer_Matrix_II.pdf)
-- [554_Vega_2023_Simple_Proof_Riemann_Hypothesis.pdf](554_Vega_2023_Simple_Proof_Riemann_Hypothesis.pdf)
-- [555_Verjovsky_2026.pdf](555_Verjovsky_2026.pdf)
-- [556_Volchkov_1995_Equality_Equivalent_Riemann_Hypothesis_Russian.pdf](556_Volchkov_1995_Equality_Equivalent_Riemann_Hypothesis_Russian.pdf)
-- [557_Weil_1952_Formules_Explicites_Nombres_Premiers_Transcription_VellaChemla.pdf](557_Weil_1952_Formules_Explicites_Nombres_Premiers_Transcription_VellaChemla.pdf)
-- [558_Wilf_2004_Redheffer_Matrix_Partially_Ordered_Set.pdf](558_Wilf_2004_Redheffer_Matrix_Partially_Ordered_Set.pdf)
-- [559_Xylouris_2011_Nullstellen_Dirichletschen_L_Funktionen_Kleinste_Primzahl.pdf](559_Xylouris_2011_Nullstellen_Dirichletschen_L_Funktionen_Kleinste_Primzahl.pdf)
-- [560_Yan_2018.pdf](560_Yan_2018.pdf)
-- [561_Yang_2024_Explicit_Bounds_Zeta_Critical_Strip_Zero_Free_Region.pdf](561_Yang_2024_Explicit_Bounds_Zeta_Critical_Strip_Zero_Free_Region.pdf)
-- [562_Yoshida_2008_Local_Class_Field_Theory_Lubin_Tate_arXiv_v2.pdf](562_Yoshida_2008_Local_Class_Field_Theory_Lubin_Tate_arXiv_v2.pdf)
-- [563_Young_1974_Inequalities_Perturbation_Theorem_Paley_Wiener.pdf](563_Young_1974_Inequalities_Perturbation_Theorem_Paley_Wiener.pdf)
-- [564_Youvan_2024_Phase_Winding_Riemann_Zeta.pdf](564_Youvan_2024_Phase_Winding_Riemann_Zeta.pdf)
-- [565_Zagier_2006_The_Mellin_Transform_and_Related_Analytic_Techniques.pdf](565_Zagier_2006_The_Mellin_Transform_and_Related_Analytic_Techniques.pdf)
-- [566_Zhang-Williams_1995_Values_Riemann_Zeta_Integrals.pdf](566_Zhang-Williams_1995_Values_Riemann_Zeta_Integrals.pdf)
-- [567_Zhang_2013_Normalization_Beurling_Generalized_Primes_RH.pdf](567_Zhang_2013_Normalization_Beurling_Generalized_Primes_RH.pdf)
-- [568_Zhao_2016_Multiple_Zeta_Polylogarithms_Special_Values.pdf](568_Zhao_2016_Multiple_Zeta_Polylogarithms_Special_Values.pdf)
-- [569_Zhao_2026_Density_Results_r_Gaps_Between_Zeros_Zeta.pdf](569_Zhao_2026_Density_Results_r_Gaps_Between_Zeros_Zeta.pdf)
-- [570_deBruijn1950_1950_The_roots_of_trigonometric_integrals.pdf](570_deBruijn1950_1950_The_roots_of_trigonometric_integrals.pdf)
-- [571_deLaValleePoussin_1896_Recherches_Analytiques_Nombres_Premiers_I.pdf](571_deLaValleePoussin_1896_Recherches_Analytiques_Nombres_Premiers_I.pdf)
-- [572_vonMangoldt_1895_Zu_Riemanns_Abhandlung_Anzahl_Primzahlen.pdf](572_vonMangoldt_1895_Zu_Riemanns_Abhandlung_Anzahl_Primzahlen.pdf)
-- [573_vonMangoldt_1905_Verteilung_Nullstellen_Riemannschen_Funktion_Xi.pdf](573_vonMangoldt_1905_Verteilung_Nullstellen_Riemannschen_Funktion_Xi.pdf)
+- [470_Poveda_2026_Failure_of_the_Ultimate_L_Conjecture.pdf](470_Poveda_2026_Failure_of_the_Ultimate_L_Conjecture.pdf)
+- [471_Rademacher_1922.pdf](471_Rademacher_1922.pdf)
+- [472_Rademacher_1959_Phragmen_Lindelof_Theorem_Applications.pdf](472_Rademacher_1959_Phragmen_Lindelof_Theorem_Applications.pdf)
+- [473_Radziwill-Soundararajan_2015_Quadratic_Twists_Central_L_Values.pdf](473_Radziwill-Soundararajan_2015_Quadratic_Twists_Central_L_Values.pdf)
+- [474_Radziwill-Soundararajan_2015_Selberg_Central_Limit_Theorem_arXiv_v1.pdf](474_Radziwill-Soundararajan_2015_Selberg_Central_Limit_Theorem_arXiv_v1.pdf)
+- [475_Rallis_1984_Injectivity_Properties_Liftings_Weil_Representations.pdf](475_Rallis_1984_Injectivity_Properties_Liftings_Weil_Representations.pdf)
+- [476_Ramachandra_1976_Problems_Analytic_Number_Theory.pdf](476_Ramachandra_1976_Problems_Analytic_Number_Theory.pdf)
+- [477_Resena_Cochran_Sampling_Techniques_1965.pdf](477_Resena_Cochran_Sampling_Techniques_1965.pdf)
+- [478_Revers_2026_Improved_Explicit_Estimate_Zeta_Critical_Line.pdf](478_Revers_2026_Improved_Explicit_Estimate_Zeta_Critical_Line.pdf)
+- [479_Ribet_1976_Modular_Construction_Unramified_p_Extensions.pdf](479_Ribet_1976_Modular_Construction_Unramified_p_Extensions.pdf)
+- [480_Richard_2005_Q_Functional_Equations_Excursion_Moments.pdf](480_Richard_2005_Q_Functional_Equations_Excursion_Moments.pdf)
+- [481_Riemann-Wilkins_1859_Prime_Counting_English_Translation.pdf](481_Riemann-Wilkins_1859_Prime_Counting_English_Translation.pdf)
+- [482_RigalZadunaisky2015_2015_Twisted_semigroup_algebras.pdf](482_RigalZadunaisky2015_2015_Twisted_semigroup_algebras.pdf)
+- [483_Rigetti_2012.pdf](483_Rigetti_2012.pdf)
+- [484_Robert_1975_Regularite_Ideaux_Premiers_CM.pdf](484_Robert_1975_Regularite_Ideaux_Premiers_CM.pdf)
+- [485_Robert_1978_Nombres_de_Hurwitz_et_Unites_Elliptiques.pdf](485_Robert_1978_Nombres_de_Hurwitz_et_Unites_Elliptiques.pdf)
+- [486_Rodgers-Tao_2020_de_Bruijn_Newman_Constant_Non_Negative.pdf](486_Rodgers-Tao_2020_de_Bruijn_Newman_Constant_Non_Negative.pdf)
+- [487_RodgersTao2018_2018_RodgersTao2018.pdf](487_RodgersTao2018_2018_RodgersTao2018.pdf)
+- [488_Roesler_1986_Riemann_Hypothesis_Eigenvalue_Problem.pdf](488_Roesler_1986_Riemann_Hypothesis_Eigenvalue_Problem.pdf)
+- [489_Roesler_1987_Riemann_Hypothesis_Eigenvalue_Problem_II.pdf](489_Roesler_1987_Riemann_Hypothesis_Eigenvalue_Problem_II.pdf)
+- [490_Rosser-Schoenfeld_1962_Approximate_Formulas_Functions_Prime_Numbers.pdf](490_Rosser-Schoenfeld_1962_Approximate_Formulas_Functions_Prime_Numbers.pdf)
+- [491_Rosser_1941_Explicit_Bounds_Functions_Prime_Numbers.pdf](491_Rosser_1941_Explicit_Bounds_Functions_Prime_Numbers.pdf)
+- [492_Rota_1964_Foundations_Combinatorial_Theory_Mobius_Functions.pdf](492_Rota_1964_Foundations_Combinatorial_Theory_Mobius_Functions.pdf)
+- [493_Rubinstein_2026_Outline_Shortened_Proof_RH_v1_5_15.pdf](493_Rubinstein_2026_Outline_Shortened_Proof_RH_v1_5_15.pdf)
+- [494_Rudin_1987_Real_Complex_Analysis_Third_Edition.pdf](494_Rudin_1987_Real_Complex_Analysis_Third_Edition.pdf)
+- [495_Rudnick-Sarnak-Zaharescu_2001_Spacings_Fractional_Parts_n2_alpha.pdf](495_Rudnick-Sarnak-Zaharescu_2001_Spacings_Fractional_Parts_n2_alpha.pdf)
+- [496_Rudnick_2005_Central_Limit_Theorem_Spectrum_Modular_Domain.pdf](496_Rudnick_2005_Central_Limit_Theorem_Spectrum_Modular_Domain.pdf)
+- [497_Saffari-Vaughan_1976_Fractional_Parts_X_Over_N_I.pdf](497_Saffari-Vaughan_1976_Fractional_Parts_X_Over_N_I.pdf)
+- [498_Saffari-Vaughan_1977_Fractional_Parts_X_Over_N_II.pdf](498_Saffari-Vaughan_1977_Fractional_Parts_X_Over_N_II.pdf)
+- [499_Sawin_2022_Mobius_Cancellation_Polynomial_Sequences.pdf](499_Sawin_2022_Mobius_Cancellation_Polynomial_Sequences.pdf)
+- [500_Schatte_1988_On_Strong_Versions_of_the_Central_Limit_Theorem.pdf](500_Schatte_1988_On_Strong_Versions_of_the_Central_Limit_Theorem.pdf)
+- [501_Schechter_2002_Principles_Functional_Analysis_Second_Edition.pdf](501_Schechter_2002_Principles_Functional_Analysis_Second_Edition.pdf)
+- [502_Sears_2012.pdf](502_Sears_2012.pdf)
+- [503_Sekatskii-Beltraminelli-Merlini_2012_Integrals_Logarithm_Zeta_RH.pdf](503_Sekatskii-Beltraminelli-Merlini_2012_Integrals_Logarithm_Zeta_RH.pdf)
+- [504_Sekatskii_2013_Generalized_Bombieri_Lagarias_Li_Criterion.pdf](504_Sekatskii_2013_Generalized_Bombieri_Lagarias_Li_Criterion.pdf)
+- [505_Sekatskii_2014_Generalized_Li_Criterion_Zeroes_Location.pdf](505_Sekatskii_2014_Generalized_Li_Criterion_Zeroes_Location.pdf)
+- [506_Selberg-Chowla_1967_On_Epstein_Zeta_Function.pdf](506_Selberg-Chowla_1967_On_Epstein_Zeta_Function.pdf)
+- [507_Sen_1995_Hajek_Asymptotics.pdf](507_Sen_1995_Hajek_Asymptotics.pdf)
+- [508_Serfling_1974_Probability_Inequalities_for_Sampling_without_Replacement.pdf](508_Serfling_1974_Probability_Inequalities_for_Sampling_without_Replacement.pdf)
+- [509_Serre_1979_Local_Fields.pdf](509_Serre_1979_Local_Fields.pdf)
+- [510_Shalev_2025_Log_Sine_Integrals_Apery_Like_Sums.pdf](510_Shalev_2025_Log_Sine_Integrals_Apery_Like_Sums.pdf)
+- [511_Sheth_2025_Euler_Products_Centre_Chebyshev_Bias.pdf](511_Sheth_2025_Euler_Products_Centre_Chebyshev_Bias.pdf)
+- [512_Shir-MartinezAzcona-Chenu_2025_Surmise_Level_Spacing_Beyond_Nearest.pdf](512_Shir-MartinezAzcona-Chenu_2025_Surmise_Level_Spacing_Beyond_Nearest.pdf)
+- [513_Sidi_2003_Riemann_And_Generalized_Zeta_Extrapolation.pdf](513_Sidi_2003_Riemann_And_Generalized_Zeta_Extrapolation.pdf)
+- [514_Siegel_1922_Satz_Hamburger_Funktionalgleichung_Zetafunktion.pdf](514_Siegel_1922_Satz_Hamburger_Funktionalgleichung_Zetafunktion.pdf)
+- [515_Siegel_1935.pdf](515_Siegel_1935.pdf)
+- [516_Silagadze_2015_Sums_of_Generalized_Harmonic_Series.pdf](516_Silagadze_2015_Sums_of_Generalized_Harmonic_Series.pdf)
+- [517_Silverman_2009_Arithmetic_of_Elliptic_Curves_2nd_ed.pdf](517_Silverman_2009_Arithmetic_of_Elliptic_Curves_2nd_ed.pdf)
+- [518_Sondow_2010.pdf](518_Sondow_2010.pdf)
+- [519_Sorensen_2020_A_Patching_Lemma.pdf](519_Sorensen_2020_A_Patching_Lemma.pdf)
+- [520_Soshnikov_2002_Gaussian_Limit_for_Determinantal_Random_Point_Fields.pdf](520_Soshnikov_2002_Gaussian_Limit_for_Determinantal_Random_Point_Fields.pdf)
+- [521_Soule_2003_Bound_Torsion_K_Theory_Algebraic_Integers.pdf](521_Soule_2003_Bound_Torsion_K_Theory_Algebraic_Integers.pdf)
+- [522_Soundararajan_2009_Partial_Sums_Mobius_Function.pdf](522_Soundararajan_2009_Partial_Sums_Mobius_Function.pdf)
+- [523_Soundararajan_2010_Smooth_Numbers_Short_Intervals.pdf](523_Soundararajan_2010_Smooth_Numbers_Short_Intervals.pdf)
+- [524_StampachStovicek2020_2020_On_Hankel_matrices_commuting_with_Jacobi_matrices_from_the_Askey_scheme.pdf](524_StampachStovicek2020_2020_On_Hankel_matrices_commuting_with_Jacobi_matrices_from_the_Askey_scheme.pdf)
+- [525_Stepanov_1969_On_the_Number_of_Points_of_a_Hyperelliptic_Curve.pdf](525_Stepanov_1969_On_the_Number_of_Points_of_a_Hyperelliptic_Curve.pdf)
+- [526_Stepanov_1972_Congruences_in_Two_Unknowns.pdf](526_Stepanov_1972_Congruences_in_Two_Unknowns.pdf)
+- [527_Stickelberger_1890.pdf](527_Stickelberger_1890.pdf)
+- [528_Suriajaya_2015_Zeros_of_the_kth_Derivative_of_Zeta_arXiv_v7.pdf](528_Suriajaya_2015_Zeros_of_the_kth_Derivative_of_Zeta_arXiv_v7.pdf)
+- [529_Suzuki2025Hilbert_2025_On_the_Hilbert_space_derived_from_the_Weil_distribution.pdf](529_Suzuki2025Hilbert_2025_On_the_Hilbert_space_derived_from_the_Weil_distribution.pdf)
+- [530_Szekelyhidi1982_1982_Note_on_exponential_polynomials.pdf](530_Szekelyhidi1982_1982_Note_on_exponential_polynomials.pdf)
+- [531_Tao-Teravainen_2018_Odd_Order_Logarithmically_Averaged_Chowla.pdf](531_Tao-Teravainen_2018_Odd_Order_Logarithmically_Averaged_Chowla.pdf)
+- [532_Tao-Teravainen_2019_Structure_Logarithmically_Averaged_Correlations.pdf](532_Tao-Teravainen_2019_Structure_Logarithmically_Averaged_Correlations.pdf)
+- [533_Tao-Teravainen_2025_Quantitative_Correlations_Prime_Factors_arXiv_v2.pdf](533_Tao-Teravainen_2025_Quantitative_Correlations_Prime_Factors_arXiv_v2.pdf)
+- [534_Tao-Trudgian-Yang_2025_New_Exponent_Pairs_Zero_Density_Additive_Energy_arXiv_v1.pdf](534_Tao-Trudgian-Yang_2025_New_Exponent_Pairs_Zero_Density_Additive_Energy_arXiv_v1.pdf)
+- [535_Tao_2016_Logarithmically_Averaged_Chowla_Elliott_Two_Point.pdf](535_Tao_2016_Logarithmically_Averaged_Chowla_Elliott_Two_Point.pdf)
+- [536_Tao_2017.pdf](536_Tao_2017.pdf)
+- [537_Tao_2023_Convergence_Alternating_Series_of_Erdos_arXiv_v2.pdf](537_Tao_2023_Convergence_Alternating_Series_of_Erdos_arXiv_v2.pdf)
+- [538_Taylor-Wiles_1995_Ring_Theoretic_Properties_Certain_Hecke_Algebras.pdf](538_Taylor-Wiles_1995_Ring_Theoretic_Properties_Certain_Hecke_Algebras.pdf)
+- [539_Tenenbaum_2015_Analytic_Probabilistic_Number_Theory.pdf](539_Tenenbaum_2015_Analytic_Probabilistic_Number_Theory.pdf)
+- [540_Tenenbaum_2017_Generalized_Mertens_Sums.pdf](540_Tenenbaum_2017_Generalized_Mertens_Sums.pdf)
+- [541_Teravainen_2025.pdf](541_Teravainen_2025.pdf)
+- [542_Thorner-Zaman_2024_Refinements_to_PNT_for_Arithmetic_Progressions.pdf](542_Thorner-Zaman_2024_Refinements_to_PNT_for_Arithmetic_Progressions.pdf)
+- [543_Titchmarsh-HeathBrown_1986_Theory_Riemann_Zeta_Function.pdf](543_Titchmarsh-HeathBrown_1986_Theory_Riemann_Zeta_Function.pdf)
+- [544_Titchmarsh_1939_Theory_Functions_Second_Edition.pdf](544_Titchmarsh_1939_Theory_Functions_Second_Edition.pdf)
+- [545_Tolev_2006.pdf](545_Tolev_2006.pdf)
+- [546_Trudgian-Yang_2024_Toward_Optimal_Exponent_Pairs_arXiv_v3.pdf](546_Trudgian-Yang_2024_Toward_Optimal_Exponent_Pairs_arXiv_v3.pdf)
+- [547_Trudgian_2008_Gram_Law_Fails_Positive_Proportion_Of_The_Time.pdf](547_Trudgian_2008_Gram_Law_Fails_Positive_Proportion_Of_The_Time.pdf)
+- [548_Trudgian_2012_Improved_Upper_Bound_Argument_Zeta.pdf](548_Trudgian_2012_Improved_Upper_Bound_Argument_Zeta.pdf)
+- [549_Trudgian_2014_Improved_Upper_Bound_Argument_Zeta_II.pdf](549_Trudgian_2014_Improved_Upper_Bound_Argument_Zeta_II.pdf)
+- [550_Tsang_1986.pdf](550_Tsang_1986.pdf)
+- [551_Turing_1953_Some_Calculations_Riemann_Zeta_Function.pdf](551_Turing_1953_Some_Calculations_Riemann_Zeta_Function.pdf)
+- [552_Ulam_2026_Dirichlet_L_Functions_Critical_Line_Expanded_Companion.pdf](552_Ulam_2026_Dirichlet_L_Functions_Critical_Line_Expanded_Companion.pdf)
+- [553_Umezawa_2019_Multiple_Zeta_Values_Iterated_Log_Sine_arXiv_v1.pdf](553_Umezawa_2019_Multiple_Zeta_Values_Iterated_Log_Sine_arXiv_v1.pdf)
+- [554_Vaughan_1996_Eigenvalues_Redheffer_Matrix_II.pdf](554_Vaughan_1996_Eigenvalues_Redheffer_Matrix_II.pdf)
+- [555_Vega_2023_Simple_Proof_Riemann_Hypothesis.pdf](555_Vega_2023_Simple_Proof_Riemann_Hypothesis.pdf)
+- [556_Verjovsky_2026.pdf](556_Verjovsky_2026.pdf)
+- [557_Volchkov_1995_Equality_Equivalent_Riemann_Hypothesis_Russian.pdf](557_Volchkov_1995_Equality_Equivalent_Riemann_Hypothesis_Russian.pdf)
+- [558_Weil_1952_Formules_Explicites_Nombres_Premiers_Transcription_VellaChemla.pdf](558_Weil_1952_Formules_Explicites_Nombres_Premiers_Transcription_VellaChemla.pdf)
+- [559_Wilf_2004_Redheffer_Matrix_Partially_Ordered_Set.pdf](559_Wilf_2004_Redheffer_Matrix_Partially_Ordered_Set.pdf)
+- [560_Xylouris_2011_Nullstellen_Dirichletschen_L_Funktionen_Kleinste_Primzahl.pdf](560_Xylouris_2011_Nullstellen_Dirichletschen_L_Funktionen_Kleinste_Primzahl.pdf)
+- [561_Yan_2018.pdf](561_Yan_2018.pdf)
+- [562_Yang_2024_Explicit_Bounds_Zeta_Critical_Strip_Zero_Free_Region.pdf](562_Yang_2024_Explicit_Bounds_Zeta_Critical_Strip_Zero_Free_Region.pdf)
+- [563_Yoshida_2008_Local_Class_Field_Theory_Lubin_Tate_arXiv_v2.pdf](563_Yoshida_2008_Local_Class_Field_Theory_Lubin_Tate_arXiv_v2.pdf)
+- [564_Young_1974_Inequalities_Perturbation_Theorem_Paley_Wiener.pdf](564_Young_1974_Inequalities_Perturbation_Theorem_Paley_Wiener.pdf)
+- [565_Youvan_2024_Phase_Winding_Riemann_Zeta.pdf](565_Youvan_2024_Phase_Winding_Riemann_Zeta.pdf)
+- [566_Zagier_2006_The_Mellin_Transform_and_Related_Analytic_Techniques.pdf](566_Zagier_2006_The_Mellin_Transform_and_Related_Analytic_Techniques.pdf)
+- [567_Zhang-Williams_1995_Values_Riemann_Zeta_Integrals.pdf](567_Zhang-Williams_1995_Values_Riemann_Zeta_Integrals.pdf)
+- [568_Zhang_2013_Normalization_Beurling_Generalized_Primes_RH.pdf](568_Zhang_2013_Normalization_Beurling_Generalized_Primes_RH.pdf)
+- [569_Zhao_2016_Multiple_Zeta_Polylogarithms_Special_Values.pdf](569_Zhao_2016_Multiple_Zeta_Polylogarithms_Special_Values.pdf)
+- [570_Zhao_2026_Density_Results_r_Gaps_Between_Zeros_Zeta.pdf](570_Zhao_2026_Density_Results_r_Gaps_Between_Zeros_Zeta.pdf)
+- [571_deBruijn1950_1950_The_roots_of_trigonometric_integrals.pdf](571_deBruijn1950_1950_The_roots_of_trigonometric_integrals.pdf)
+- [572_deLaValleePoussin_1896_Recherches_Analytiques_Nombres_Premiers_I.pdf](572_deLaValleePoussin_1896_Recherches_Analytiques_Nombres_Premiers_I.pdf)
+- [573_vonMangoldt_1895_Zu_Riemanns_Abhandlung_Anzahl_Primzahlen.pdf](573_vonMangoldt_1895_Zu_Riemanns_Abhandlung_Anzahl_Primzahlen.pdf)
+- [574_vonMangoldt_1905_Verteilung_Nullstellen_Riemannschen_Funktion_Xi.pdf](574_vonMangoldt_1905_Verteilung_Nullstellen_Riemannschen_Funktion_Xi.pdf)
