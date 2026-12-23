@@ -1,5 +1,5 @@
-TP v13 — OTRAS REFERENCIAS PENDIENTES DE PDF
-Véase REFERENCIAS_TP-v13.md para las ediciones y fuentes de apoyo cotejadas en diciembre.
+TP v22 — OTRAS REFERENCIAS PENDIENTES DE PDF
+Véase REFERENCIAS_TP-v22.md para las ediciones y fuentes de apoyo cotejadas en diciembre.
 
 - Cochran (1977). Sampling Techniques.
    DOI: https://doi.org/10.2307/2528108

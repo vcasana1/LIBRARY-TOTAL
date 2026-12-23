@@ -1,16 +1,16 @@
 # LIBRARY TOTAL
 
-**23 de diciembre de 2026.** 582 PDF numerados del 001 al 582 en orden alfabético ASCII del nombre sin número. La carpeta se renumeró entera el 20-12-2026 al incorporar 14 referencias sobre universalidad local (GOE) y matrices deterministas; todos los nombres de este índice, de `REFERENCIAS_TP-v13.md` y de `FUENTES.json` son los nuevos. La tabla nombre anterior → nombre actual está en [CAMBIOS_2026-12-20.md](CAMBIOS_2026-12-20.md). Las incorporaciones posteriores de un solo PDF, con sus desplazamientos, están en [CAMBIOS_2026-12-21.md](CAMBIOS_2026-12-21.md) y [CAMBIOS_2026-12-22.md](CAMBIOS_2026-12-22.md). La incorporación del 23-12-2026 (7 referencias sobre la propiedad de Nikodým y la pregunta de Valdivia), con sus desplazamientos, está en [CAMBIOS_2026-12-23.md](CAMBIOS_2026-12-23.md); en ese mismo fichero, sección «Segunda incorporación», está la de Bueno (arXiv:2602.23100v2), que desplaza 105–581 a 106–582.
+**23 de diciembre de 2026.** 582 PDF numerados del 001 al 582 en orden alfabético ASCII del nombre sin número. La carpeta se renumeró entera el 20-12-2026 al incorporar 14 referencias sobre universalidad local (GOE) y matrices deterministas; todos los nombres de este índice, de `REFERENCIAS_TP-v22.md` y de `FUENTES.json` son los nuevos. La tabla nombre anterior → nombre actual está en [CAMBIOS_2026-12-20.md](CAMBIOS_2026-12-20.md). Las incorporaciones posteriores de un solo PDF, con sus desplazamientos, están en [CAMBIOS_2026-12-21.md](CAMBIOS_2026-12-21.md) y [CAMBIOS_2026-12-22.md](CAMBIOS_2026-12-22.md). La incorporación del 23-12-2026 (7 referencias sobre la propiedad de Nikodým y la pregunta de Valdivia), con sus desplazamientos, está en [CAMBIOS_2026-12-23.md](CAMBIOS_2026-12-23.md); en ese mismo fichero, sección «Segunda incorporación», está la de Bueno (arXiv:2602.23100v2), que desplaza 105–581 a 106–582.
 
-- [Referencias cotejadas para TP v13, incidencias y fuentes de apoyo](REFERENCIAS_TP-v13.md)
-- [Referencias adicionales pendientes de TP v13](PENDIENTES_DOI_TP-v13.txt)
+- [Referencias cotejadas para TP v22, incidencias y fuentes de apoyo](REFERENCIAS_TP-v22.md)
+- [Referencias adicionales pendientes de TP v22](PENDIENTES_DOI_TP-v22.txt)
 - [Procedencia, páginas y SHA-256 de los PDF cotejados](FUENTES.json)
-- [Altas y reparación para TP v14](#fuentes-de-tp-v14-18-de-diciembre-de-2026)
+- [Altas y reparación para TP v22](#fuentes-de-tp-v22-18-de-diciembre-de-2026)
 - [Catálogo completo de PDF](#catálogo-canónico-de-archivos)
 
 [Montgomery y Vaughan (1973), The large sieve](416_Montgomery-Vaughan_1973_The_Large_Sieve.pdf) incluye la gran criba con constante N+δ⁻¹ y la desigualdad de Brun–Titchmarsh del teorema 2, p. 121. [DOI](https://doi.org/10.1112/S0025579300004708)
 
-## Fuentes de TP v14 (18 de diciembre de 2026)
+## Fuentes de TP v22 (18 de diciembre de 2026)
 
 - [411_Mertens_1874.pdf](411_Mertens_1874.pdf) — Se sustituyó el escaneo ilegible por el ejemplar completo de GDZ del volumen 77 (51 páginas de PDF, incluida portada).
 - [023_Arpaia_2026_Alpoge_Claude_Riemann_Hypothesis_Overview.pdf](023_Arpaia_2026_Alpoge_Claude_Riemann_Hypothesis_Overview.pdf) — Exposición de apoyo. Idea 9, pp. 18–19, describe el criterio de ventanas. [Fuente](https://www.arpaia.io/files/mathematics/riemann-hypothesis.pdf).
@@ -33,7 +33,7 @@
 - [559_Ulam_2026_Dirichlet_L_Functions_Critical_Line_Expanded_Companion.pdf](559_Ulam_2026_Dirichlet_L_Functions_Critical_Line_Expanded_Companion.pdf) — Versión extensa. Teorema 2.2, Proposición 3.3 y Teorema 3.5, fichas L0180–L0181. [Fuente](https://www.ulam.ai/research/rh-long.pdf).
 - [570_Yoshida_2008_Local_Class_Field_Theory_Lubin_Tate_arXiv_v2.pdf](570_Yoshida_2008_Local_Class_Field_Theory_Lubin_Tate_arXiv_v2.pdf) — Lema 3.4 y Proposición 3.5, comparación de modelos para U01331. [Fuente](https://arxiv.org/abs/math/0606108v2).
 
-## Referencias de TP v13 (incorporadas a la raíz el 2026-12-08)
+## Referencias de TP v22 (incorporadas a la raíz el 2026-12-08)
 
 Cassels está repartido en tres archivos consecutivos (páginas del PDF 1–119, 120–238 y 239–356). La reseña de Cochran de 1965 es una reseña y no el libro; Blok y Gremmen es un artículo independiente.
 
@@ -110,7 +110,7 @@ Cassels está repartido en tres archivos consecutivos (páginas del PDF 1–119,
 
 ## Incidencias vigentes
 
-- El archivo `449_OpenAI_2026.pdf` tiene el árbol de páginas dañado. La versión íntegra que se cotejó para TP v14 se enlaza en las altas de esta edición.
+- El archivo `449_OpenAI_2026.pdf` tiene el árbol de páginas dañado. La versión íntegra que se cotejó para TP v22 se enlaza en las altas de esta edición.
 
 - PDF sin capa de texto: `098_Brent_1979_Zeros_Riemann_Zeta_Critical_Strip.pdf`, `221_Gonek_1985_Formula_Landau_Mean_Values_Zeta_INCOMPLETE_pp92-96.pdf`, `564_Volchkov_1995_Equality_Equivalent_Riemann_Hypothesis_Russian.pdf`.
 - OCR delicado en fórmulas: `030_Backlund_1916_Nullstellen_Riemannschen_Zetafunktion.pdf` y `582_vonMangoldt_1905_Verteilung_Nullstellen_Riemannschen_Funktion_Xi.pdf`.

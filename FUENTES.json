@@ -358,7 +358,7 @@
     "año": "1874",
     "título": "Ueber einige asymptotische Gesetze der Zahlentheorie",
     "fuente": "https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0077/LOG_0018.pdf",
-    "grupo": "TP v14",
+    "grupo": "TP v22",
     "nota": "J. Reine Angew. Math. 77, pp. 289–338. Copia completa de GDZ que sustituye el PDF ilegible conservando número y nombre.",
     "páginas": 51
   },
@@ -545,7 +545,7 @@
     "año": "2026",
     "título": "Levent Alpöge & Claude’s Proof of the Riemann Hypothesis",
     "fuente": "https://www.arpaia.io/files/mathematics/riemann-hypothesis.pdf",
-    "grupo": "TP v14",
+    "grupo": "TP v22",
     "nota": "Exposición de apoyo. Idea 9, pp. 18–19, describe el criterio de ventanas.",
     "páginas": 36
   },
@@ -556,7 +556,7 @@
     "año": "2023",
     "título": "Remarks on sums of reciprocals of fractional parts",
     "fuente": "https://arxiv.org/abs/2305.07394v1",
-    "grupo": "TP v14",
+    "grupo": "TP v22",
     "nota": "p. 7, aplicación de los teoremas 3 y 4 al número e. Ficha L0182.",
     "páginas": 13
   },
@@ -567,7 +567,7 @@
     "año": "2006",
     "título": "A Short Proof of the Simple Continued Fraction Expansion of e",
     "fuente": "https://arxiv.org/abs/math/0601660v3",
-    "grupo": "TP v14",
+    "grupo": "TP v22",
     "nota": "Fórmula (1). Fracción continua de e, para la ficha L0182.",
     "páginas": 6
   },
@@ -578,7 +578,7 @@
     "año": "2026",
     "título": "Notes on Alpöge’s Proof of The Riemann Hypothesis",
     "fuente": "https://tdupu.github.io/riemann-public/riemann-book.pdf",
-    "grupo": "TP v14",
+    "grupo": "TP v22",
     "nota": "Notas de exposición identificadas en portada como generadas con IA. Teorema 7.4.2, p. 175, para contrastar las hipótesis del marco. Ficha L0181.",
     "páginas": 277
   },
@@ -589,7 +589,7 @@
     "año": "2020",
     "título": "Sarnak’s Möbius disjointness for dynamical systems with singular spectrum and dissection of Möbius flow",
     "fuente": "https://arxiv.org/abs/2006.07646",
-    "grupo": "TP v14",
+    "grupo": "TP v22",
     "nota": "Teorema 3.2 y Corolario 3.3, resultados relacionados con U00371.",
     "páginas": 30
   },
@@ -600,7 +600,7 @@
     "año": "1877",
     "título": "On the theory of elliptic functions",
     "fuente": "https://arxiv.org/abs/2603.27466",
-    "grupo": "TP v14",
+    "grupo": "TP v22",
     "nota": "Traducción inglesa de 2026 del artículo de J. Reine Angew. Math. 83, pp. 175–179. Fórmula determinantal.",
     "páginas": 5
   },
@@ -611,7 +611,7 @@
     "año": "2022",
     "título": "Cyclotomic factors of necklace polynomials",
     "fuente": "https://pages.vassar.edu/thyde/files/2023/08/Hyde-Cyclotomic-factors-of-necklace-polynomials.pdf",
-    "grupo": "TP v14",
+    "grupo": "TP v22",
     "nota": "Acta Arithmetica 204.4. La introducción da la fórmula de Witt y su interpretación.",
     "páginas": 30
   },
@@ -622,7 +622,7 @@
     "año": "2002",
     "título": "Cramér functions and Guinand equations",
     "fuente": "https://www.impan.pl/shop/en/publication/transaction/download/product/82943",
-    "grupo": "TP v14",
+    "grupo": "TP v22",
     "nota": "Acta Arithmetica 105.2. §1, antecedentes y continuación de la función de Cramér.",
     "páginas": 16
   },
@@ -633,7 +633,7 @@
     "año": "2002",
     "título": "Iwasawa theory for elliptic curves at supersingular primes",
     "fuente": "https://www.ms.u-tokyo.ac.jp/preprint/pdf/2002-4.pdf",
-    "grupo": "TP v14",
+    "grupo": "TP v22",
     "nota": "Preprint UTMS 2002–4. Artículo publicado en Invent. Math. 152 (2003), 1–36.",
     "páginas": 56
   },
@@ -644,7 +644,7 @@
     "año": "1995",
     "título": "Lectures on zeta functions and motives (according to Deninger and Kurokawa)",
     "fuente": "https://www.numdam.org/item/AST_1995__228__121_0.pdf",
-    "grupo": "TP v14",
+    "grupo": "TP v22",
     "nota": "Astérisque 228, pp. 121–163. Teorema 5.2.1, p. 159, equivalente al 8.2.1 de la versión de Johns Hopkins.",
     "páginas": 44
   },
@@ -655,7 +655,7 @@
     "año": "2024",
     "título": "Higher uniformity of arithmetic functions in short intervals II. Almost all intervals",
     "fuente": "https://arxiv.org/abs/2411.05770v2",
-    "grupo": "TP v14",
+    "grupo": "TP v22",
     "nota": "Teorema 1.1, cotejo de dominios y rangos en L0042.",
     "páginas": 105
   },
@@ -666,7 +666,7 @@
     "año": "1874",
     "título": "Ein Beitrag zur analytischen Zahlentheorie",
     "fuente": "https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0078/LOG_0005.pdf",
-    "grupo": "TP v14",
+    "grupo": "TP v22",
     "nota": "J. Reine Angew. Math. 78, pp. 46–62. DOI 10.1515/crll.1874.78.46. El escaneo incluye portada.",
     "páginas": 18
   },
@@ -677,7 +677,7 @@
     "año": "2026",
     "título": "Ordinary two-point correlations of multiplicative functions",
     "fuente": "https://mathcommunity.github.io/oai-math-revised/papers/Ordinary-two-point-correlations-of-multiplicative-functions-September-24-2026/final.pdf",
-    "grupo": "TP v14",
+    "grupo": "TP v22",
     "nota": "Preprint íntegro de 24 de septiembre, consultado para L0036 y el grafo binario. El PDF previo 424 tiene el árbol de páginas ilegible.",
     "páginas": 87
   },
@@ -688,7 +688,7 @@
     "año": "2026",
     "título": "A roadmap of the claimed Lean proof of the Riemann hypothesis and GRH for Dirichlet L-functions",
     "fuente": "https://doi.org/10.5281/zenodo.24405360",
-    "grupo": "TP v14",
+    "grupo": "TP v22",
     "nota": "Teorema 2.1 y §2.7. Guía de enunciados, con enlace a la versión de la autora o autor en https://peabrane.github.io/files/pei-2026-claimed-lean-proof-rh-roadmap.pdf.",
     "páginas": 23
   },
@@ -699,7 +699,7 @@
     "año": "2003",
     "título": "On the p-adic L-function of a modular form at a supersingular prime",
     "fuente": "https://math.bu.edu/people/rpollack/Papers/On_the_padic_Lfunction_of_a_modular_form_at_a_ss_prime.pdf",
-    "grupo": "TP v14",
+    "grupo": "TP v22",
     "nota": "§4.2 y Teorema 5.6. Artículo de Duke Math. J. 118, 523–558.",
     "páginas": 36
   },
@@ -710,7 +710,7 @@
     "año": "2026",
     "título": "An outline of the shortened proof of the Riemann hypothesis",
     "fuente": "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/rh-outline.pdf",
-    "grupo": "TP v14",
+    "grupo": "TP v22",
     "nota": "Versión 1.5.15, 11 de diciembre de 2026. Exposición de la prueba abreviada.",
     "páginas": 61
   },
@@ -721,7 +721,7 @@
     "año": "1976",
     "título": "On the fractional parts of x/n and related sequences. I",
     "fuente": "https://doi.org/10.5802/aif.634",
-    "grupo": "TP v14",
+    "grupo": "TP v22",
     "nota": "Ann. Inst. Fourier 26(4), 115–131. (1.9), p. 116, define la función de conteo usada en L0082.",
     "páginas": 18
   },
@@ -732,7 +732,7 @@
     "año": "2026",
     "título": "Dirichlet L-functions and the critical line",
     "fuente": "https://www.ulam.ai/research/rh-long.pdf",
-    "grupo": "TP v14",
+    "grupo": "TP v22",
     "nota": "Versión extensa. Teorema 2.2, Proposición 3.3 y Teorema 3.5, fichas L0180–L0181.",
     "páginas": 93
   },
@@ -743,7 +743,7 @@
     "año": "2008",
     "título": "Local class field theory via Lubin–Tate theory",
     "fuente": "https://arxiv.org/abs/math/0606108v2",
-    "grupo": "TP v14",
+    "grupo": "TP v22",
     "nota": "Lema 3.4 y Proposición 3.5, comparación de modelos para U01331.",
     "páginas": 21
   },

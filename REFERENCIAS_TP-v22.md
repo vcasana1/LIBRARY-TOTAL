@@ -1,4 +1,4 @@
-# Referencias cotejadas para TP v13
+# Referencias cotejadas para TP v22
 
 Los PDF se identifican con el número vigente de LIBRARY TOTAL. Para cotejar una entrada del bloque C, usar primero la fuente disponible y anotar la versión y la página consultada. Si se usa otra edición, comprobar el enunciado y sus hipótesis en esa edición. Cuando una fuente secundaria solo cite la obra, usarla para confirmar la cita bibliográfica. Si reproduce el resultado, comprobar su enunciado y sus hipótesis antes de emplearlo.
 
