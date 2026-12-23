@@ -1,6 +1,6 @@
 # LIBRARY TOTAL
 
-**24 de diciembre de 2026.** 583 PDF numerados del 001 al 583 en orden alfabético ASCII del nombre sin número. La carpeta se renumeró entera el 20-12-2026 al incorporar 14 referencias sobre universalidad local (GOE) y matrices deterministas; todos los nombres de este índice, de `REFERENCIAS_TP-v22.md` y de `FUENTES.json` son los nuevos. La tabla nombre anterior → nombre actual está en [CAMBIOS_2026-12-20.md](CAMBIOS_2026-12-20.md). Las incorporaciones posteriores de un solo PDF, con sus desplazamientos, están en [CAMBIOS_2026-12-21.md](CAMBIOS_2026-12-21.md) y [CAMBIOS_2026-12-22.md](CAMBIOS_2026-12-22.md). La incorporación del 23-12-2026 (7 referencias sobre la propiedad de Nikodým y la pregunta de Valdivia), con sus desplazamientos, está en [CAMBIOS_2026-12-23.md](CAMBIOS_2026-12-23.md); en ese mismo fichero, sección «Segunda incorporación», está la de Bueno (arXiv:2602.23100v2), que desplaza 105–581 a 106–582. La incorporación del 24-12-2026 (Green y Tao, arXiv:math/0606087v2), que desplaza 233–582 a 234–583, está en [CAMBIOS_2026-12-24.md](CAMBIOS_2026-12-24.md).
+**24 de diciembre de 2026.** 583 PDF numerados del 001 al 583 en orden alfabético ASCII del nombre sin número. La carpeta se renumeró entera el 20-12-2026 al incorporar 14 referencias sobre universalidad local (GOE) y matrices deterministas; todos los nombres de este índice, de `REFERENCIAS_TP-v22.md` y de `FUENTES.json` son los nuevos. La tabla nombre anterior → nombre actual está en [CAMBIOS_2026-12-20.md](CAMBIOS_2026-12-20.md). Las incorporaciones posteriores de un solo PDF, con sus desplazamientos, están en [CAMBIOS_2026-12-21.md](CAMBIOS_2026-12-21.md) y [CAMBIOS_2026-12-22.md](CAMBIOS_2026-12-22.md). La incorporación del 23-12-2026 (7 referencias sobre la propiedad de Nikodým y la pregunta de Valdivia), con sus desplazamientos, está en [CAMBIOS_2026-12-23.md](CAMBIOS_2026-12-23.md); en ese mismo fichero, sección «Segunda incorporación», está la de Bueno (arXiv:2602.23100v2), que desplaza 105–581 a 106–582. La incorporación del 24-12-2026 (Green y Tao, arXiv:math/0606087v2), que desplaza 233–582 a 234–583, está en [CAMBIOS_2026-12-24.md](CAMBIOS_2026-12-24.md). El mismo día, las versiones de arXiv de Aymone 2020, Green–Tao 2008, Hurst 2018 y Liu 2023 se sustituyeron por las de la revista, sin cambio de numeración.
 
 - [Referencias cotejadas para TP v22, incidencias y fuentes de apoyo](REFERENCIAS_TP-v22.md)
 - [Referencias adicionales pendientes de TP v22](PENDIENTES_DOI_TP-v22.txt)
@@ -333,12 +333,12 @@ Esta lista recoge ausencias detectadas por coincidencia de título/autor en el i
 - `116_Cassaigne-Ferenczi-Mauduit-Rivat-Sarkozy_1999_Liouville_Pseudorandom_Sequences.pdf` — λ como sucesión binaria pseudoaleatoria.
 - `151_Croot_2003_Oscillations_Multiplicative_PlusMinusOne.pdf` — oscilaciones de funciones multiplicativas ±1. [texto extraído ilegible]
 - `230_Granville-Soundararajan_2003_Decay_Of_Mean_Values.pdf` — decaimiento de valores medios. [texto extraído ilegible]
-- `233_Green-Tao_2008_Quadratic_Uniformity_Mobius_Function_arXiv_v2.pdf` — Green y Tao, uniformidad cuadrática de μ (conjetura «Möbius y nilsucesiones» en pasos 1 y 2). Example 2, (1.2), p. 2: Σ_{n≤N} μ(n)χ(n) ≪_A N q^{1/2} log^{-A} N para todo carácter χ mod q (constante no efectiva). Ann. Inst. Fourier 58 (2008), 1863–1935, doi:10.5802/aif.2401; arXiv:math/0606087v2
+- `233_Green-Tao_2008_Quadratic_Uniformity_Mobius_Function.pdf` — Green y Tao, uniformidad cuadrática de μ (conjetura «Möbius y nilsucesiones» en pasos 1 y 2). Example 2, (1.2), p. 1864: Σ_{n≤N} μ(n)χ(n) ≪_A N q^{1/2} log^{-A} N para todo carácter χ mod q (constante no efectiva). Ann. Inst. Fourier 58 (2008), no. 6, 1863–1935, doi:10.5802/aif.2401 (versión de la revista; sustituye a la de arXiv)
 - `503_Sawin_2022_Mobius_Cancellation_Polynomial_Sequences.pdf` — cancelación de Möbius en F_q[u], análogo de Chowla. doi:10.1007/s00222-022-01115-y
 - `170_Drmota_2009_Sum_Of_Digits_Of_Primes.pdf` — suma de dígitos de los primos (charla, con Mauduit y Rivat).
 - `001_AbercrombieBanksShparlinski2009_2009_Arithmetic_functions_on_Beatty_sequences.pdf` — funciones aritméticas sobre sucesiones de Beatty. Acta Arith. 136 (2009), DOI 10.4064/aa136-1-6
 - `028_Aymone-Sidoravicius_2017_Partial_Sums_Biased_Random_Multiplicative_Functions.pdf` — sumas parciales de funciones multiplicativas aleatorias sesgadas. arXiv:1412.1157
-- `029_Aymone2020_2020_A_note_on_multiplicative_functions_resembling_the_M_bius_function.pdf` — funciones multiplicativas que se parecen a μ con M_f(x)=o(√x). arXiv:1908.11014
+- `029_Aymone2020_2020_A_note_on_multiplicative_functions_resembling_the_M_bius_function.pdf` — funciones multiplicativas que se parecen a μ con M_f(x)=o(√x). J. Number Theory 212 (2020), 113–121, doi:10.1016/j.jnt.2019.10.025 (versión de la revista en prueba corregida, paginada 1–9; sustituye a la de arXiv)
 - `055_BergelsonKulagaPrzymusLemanczykRichter2019_2019_Discrete_Contin_Dyn_Syst.pdf` — generalización del criterio de ortogonalidad de Kátai. arXiv:1705.07322
 - `062_Bjorner_2011_Cell_Complex_Number_Theory.pdf` — Björner, complejo simplicial de los libres de cuadrados; característica de Euler = función de Mertens. arXiv:1101.5704
 - `093_Bourgain_undated_On_the_Fourier_Walsh_spectrum_of_the_M_obius_function.pdf` — Bourgain, espectro de Fourier–Walsh de μ. arXiv:1112.1423
@@ -351,7 +351,7 @@ Esta lista recoge ausencias detectadas por coincidencia de título/autor en el i
 - `306_Kaczorowski-Pintz_1986_Oscillatory_Properties_Arithmetical_Functions_I.pdf` — Kaczorowski–Pintz, propiedades oscilatorias de funciones aritméticas I. Acta Math. Hung. 48 (1986)
 - `345_Kotnik-vandeLune_2004_Order_Mertens_Function.pdf` — Kotnik–van de Lune, orden de la función de Mertens (experimento numérico sobre M(x)/√x)
 - `371_LeeLeong2024_2024_New_explicit_bounds_for_the_Mertens_function_and_the_reciprocal_of_the_Riemann_zeta_function.pdf` — cotas explícitas incondicionales para M(x) y para 1/ζ en la banda crítica. arXiv:2208.06141
-- `384_Liu2022_2022_Multiplicative_functions_resembling_the_M_bius_function.pdf` — funciones multiplicativas parecidas a μ: resultados O y Ω. arXiv:2205.00972
+- `384_Liu_2023_Multiplicative_Functions_Resembling_Mobius_Function.pdf` — funciones multiplicativas parecidas a μ: Theorem 1.1 (O, x^{1/3+ε} bajo RH) y Theorem 1.2 (Ω(x^{1/4}) incondicional). Acta Math. Sin. (Engl. Ser.) 39 (2023), no. 12, 2316–2328, doi:10.1007/s10114-023-2259-7 (versión de la revista; sustituye a la de arXiv)
 - `402_Matomaki-Shao-Tao-Teravainen_2023_Higher_Uniformity_Arithmetic_Functions.pdf` — uniformidad superior de μ, Λ y d_k en intervalos cortos. arXiv:2204.03754
 - `404_Matomaki-Teravainen_2023_Mobius_Function_All_Short_Intervals.pdf` — μ en todos los intervalos cortos, Σ_{x<n≤x+x^θ} μ(n)=o(x^θ) para θ>0.55. arXiv:1911.09076
 - `410_MelottiSaias2020_2020_On_path_partitions_of_the_divisor_graph.pdf` — particiones en caminos del grafo de divisores. arXiv:1807.07783
@@ -418,7 +418,7 @@ Esta lista recoge ausencias detectadas por coincidencia de título/autor en el i
 - `149_Corless-Gonnet-Hare-Jeffrey-Knuth_1996_Lambert_W_Function.pdf` — Corless–Gonnet–Hare–Jeffrey–Knuth, la función W de Lambert (inversión del reloj). Adv. Comput. Math. 5 (1996)
 - `254_Helfgott-Thompson_2023_Summing_Mobius_Faster_Elementary_Algorithm.pdf` — Helfgott–Thompson, algoritmo elemental más rápido para M(x). arXiv:2101.08773
 - `276_Hurst2026_2026_Practical_computations_of_the_Mertens_function_M_10.pdf` — Hurst, cálculo de M(10^24) y M(10^25). arXiv:2607.07566
-- `277_Hurst_2018_Computations_Mertens_Function_Improved_Bounds.pdf` — Hurst, cálculos de M(x) y cotas mejoradas de la conjetura de Mertens. arXiv:1610.08551
+- `277_Hurst_2018_Computations_Mertens_Function_Improved_Bounds.pdf` — Hurst, cálculos de M(x) y cotas mejoradas de la conjetura de Mertens. Math. Comp. 87 (2018), no. 310, 1013–1028, doi:10.1090/mcom/3275 (versión de la revista; sustituye a la de arXiv)
 - `279_Hutchinson_1925_Roots_Riemann_Zeta_Function.pdf` — Hutchinson, raíces de ζ (cálculo de ceros, ley de Gram). Trans. AMS 27 (1925)
 - `298_Johansson_2017_Arb_Arbitrary_Precision_Interval_Arithmetic.pdf` — Johansson, Arb: aritmética de intervalos de precisión arbitraria. arXiv:1611.02831
 - `299_Johansson_2018_Numerical_Integration_Ball_Arithmetic.pdf` — Johansson, integración numérica en aritmética de bolas. arXiv:1802.07942
@@ -1055,7 +1055,7 @@ Comprobación de apertura y páginas con pypdf, interpretación de todas las pá
 - [230_Granville-Soundararajan_2003_Decay_Of_Mean_Values.pdf](230_Granville-Soundararajan_2003_Decay_Of_Mean_Values.pdf)
 - [231_Granville_2008_Smooth_Numbers_Survey.pdf](231_Granville_2008_Smooth_Numbers_Survey.pdf)
 - [232_Grayson_1984_Reduction_Theory_Using_Semistability.pdf](232_Grayson_1984_Reduction_Theory_Using_Semistability.pdf)
-- [233_Green-Tao_2008_Quadratic_Uniformity_Mobius_Function_arXiv_v2.pdf](233_Green-Tao_2008_Quadratic_Uniformity_Mobius_Function_arXiv_v2.pdf)
+- [233_Green-Tao_2008_Quadratic_Uniformity_Mobius_Function.pdf](233_Green-Tao_2008_Quadratic_Uniformity_Mobius_Function.pdf)
 - [234_GrepstadEtAl2019_1909_On_the_asymptotic_behaviour_of_the_sine_product.pdf](234_GrepstadEtAl2019_1909_On_the_asymptotic_behaviour_of_the_sine_product.pdf)
 - [235_Gross-Zagier_1985_On_Singular_Moduli.pdf](235_Gross-Zagier_1985_On_Singular_Moduli.pdf)
 - [236_Gross-Zagier_1986_Heegner_Points_Derivatives_L_Series.pdf](236_Gross-Zagier_1986_Heegner_Points_Derivatives_L_Series.pdf)
@@ -1206,7 +1206,7 @@ Comprobación de apertura y páginas con pypdf, interpretación de todas las pá
 - [381_Lim_2012_Poitou_Tate_Duality.pdf](381_Lim_2012_Poitou_Tate_Duality.pdf)
 - [382_Lindqvist-Seip_1998_Note_Greatest_Common_Divisor_Matrices.pdf](382_Lindqvist-Seip_1998_Note_Greatest_Common_Divisor_Matrices.pdf)
 - [383_Littlewood_1924_Zeros_Riemann_Zeta_Function.pdf](383_Littlewood_1924_Zeros_Riemann_Zeta_Function.pdf)
-- [384_Liu2022_2022_Multiplicative_functions_resembling_the_M_bius_function.pdf](384_Liu2022_2022_Multiplicative_functions_resembling_the_M_bius_function.pdf)
+- [384_Liu_2023_Multiplicative_Functions_Resembling_Mobius_Function.pdf](384_Liu_2023_Multiplicative_Functions_Resembling_Mobius_Function.pdf)
 - [385_Lubin-Tate_1965_Formal_Complex_Multiplication_Local_Fields.pdf](385_Lubin-Tate_1965_Formal_Complex_Multiplication_Local_Fields.pdf)
 - [386_Lucas_1878.pdf](386_Lucas_1878.pdf)
 - [387_Lucas_1878_2369311.pdf](387_Lucas_1878_2369311.pdf)

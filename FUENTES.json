@@ -1012,14 +1012,47 @@
     "páginas": 26
   },
   {
-    "archivo": "233_Green-Tao_2008_Quadratic_Uniformity_Mobius_Function_arXiv_v2.pdf",
-    "sha256": "92f3f28bd8701085277b24ba132e1d33e99b11b21baaee9849a93af867a9d10e",
+    "archivo": "029_Aymone2020_2020_A_note_on_multiplicative_functions_resembling_the_M_bius_function.pdf",
+    "sha256": "b3c2c122a02084122c94ebcea9550f0d5498ea2d472693516f55702591d5e691",
+    "autor": "Marco Aymone",
+    "año": "2020",
+    "título": "A note on multiplicative functions resembling the Möbius function",
+    "fuente": "https://doi.org/10.1016/j.jnt.2019.10.025",
+    "grupo": "Versiones de revista (2026-12-24)",
+    "nota": "J. Number Theory 212 (2020), 113–121. Versión de la revista en prueba corregida (Elsevier, paginada 1–9, «Available online xxxx»); numeración de teoremas igual a la impresa. Theorems 1.1 y 1.3 comprobados. Aportado por el autor de la biblioteca; sustituye a la versión de arXiv.",
+    "páginas": 9
+  },
+  {
+    "archivo": "233_Green-Tao_2008_Quadratic_Uniformity_Mobius_Function.pdf",
+    "sha256": "573e18fd234b1d9588034d38edbf04c6c2c42dc81064a00858c295219a18def1",
     "autor": "Ben Green y Terence Tao",
     "año": "2008",
     "título": "Quadratic uniformity of the Möbius function",
-    "fuente": "https://arxiv.org/abs/math/0606087v2",
-    "grupo": "Funciones multiplicativas (2026-12-24)",
-    "nota": "Versión de arXiv v2 (22-9-2007), descargada de arxiv.org. Publicado en Ann. Inst. Fourier (Grenoble) 58 (2008), no. 6, 1863–1935, doi:10.5802/aif.2401 (datos de numdam). Título, autores y sello de arXiv comprobados en la primera página. Example 2, (1.2), p. 2.",
-    "páginas": 60
+    "fuente": "https://doi.org/10.5802/aif.2401",
+    "grupo": "Versiones de revista (2026-12-24)",
+    "nota": "Ann. Inst. Fourier (Grenoble) 58 (2008), no. 6, 1863–1935 (cedram). Example 2, (1.2), p. 1864. Aportado por el autor de la biblioteca; sustituye a la versión de arXiv.",
+    "páginas": 74
+  },
+  {
+    "archivo": "277_Hurst_2018_Computations_Mertens_Function_Improved_Bounds.pdf",
+    "sha256": "4183fa74d1c7991b9ca1a679b3262ffe19c72122ac464c47f6f26775f50b0ace",
+    "autor": "Greg Hurst",
+    "año": "2018",
+    "título": "Computations of the Mertens function and improved bounds on the Mertens conjecture",
+    "fuente": "https://doi.org/10.1090/mcom/3275",
+    "grupo": "Versiones de revista (2026-12-24)",
+    "nota": "Math. Comp. 87 (2018), no. 310, 1013–1028; publicado en línea el 1-11-2017. §6.1 (Sieve) recoge los ceros de M y el modelo de paseo aleatorio. Aportado por el autor de la biblioteca; sustituye a la versión de arXiv.",
+    "páginas": 16
+  },
+  {
+    "archivo": "384_Liu_2023_Multiplicative_Functions_Resembling_Mobius_Function.pdf",
+    "sha256": "008fc68e8e0bbf8da66378341e3ae9c9a4390552c6813dcdf49eb8442a2741fb",
+    "autor": "Qing Yang Liu",
+    "año": "2023",
+    "título": "Multiplicative functions resembling the Möbius function",
+    "fuente": "https://doi.org/10.1007/s10114-023-2259-7",
+    "grupo": "Versiones de revista (2026-12-24)",
+    "nota": "Acta Math. Sin. (Engl. Ser.) 39 (2023), no. 12, 2316–2328; publicado en línea el 8-9-2023. Theorem 1.1 (ii) y Theorem 1.2 comprobados. Aportado por el autor de la biblioteca; sustituye a la versión de arXiv.",
+    "páginas": 13
   }
 ]
