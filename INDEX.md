@@ -25,7 +25,7 @@
 - [397_Manin_1995_Lectures_Zeta_Functions_Motives.pdf](397_Manin_1995_Lectures_Zeta_Functions_Motives.pdf) — Astérisque 228, pp. 121–163. Teorema 5.2.1, p. 159, equivalente al 8.2.1 de la versión de Johns Hopkins. [Fuente](https://www.numdam.org/item/AST_1995__228__121_0.pdf).
 - [403_Matomaki-Radziwill-Shao-Tao-Teravainen_2024_Higher_Uniformity_II_arXiv_v2.pdf](403_Matomaki-Radziwill-Shao-Tao-Teravainen_2024_Higher_Uniformity_II_arXiv_v2.pdf) — Teorema 1.1, cotejo de dominios y rangos en L0042. [Fuente](https://arxiv.org/abs/2411.05770v2).
 - [419_Mertens_1874_Ein_Beitrag_zur_analytischen_Zahlentheorie.pdf](419_Mertens_1874_Ein_Beitrag_zur_analytischen_Zahlentheorie.pdf) — J. Reine Angew. Math. 78, pp. 46–62. DOI 10.1515/crll.1874.78.46. El escaneo incluye portada. [Fuente](https://gdz.sub.uni-goettingen.de/download/pdf/PPN243919689_0078/LOG_0005.pdf).
-- [457_OpenAI_2026_Ordinary_Two_Point_Correlations_Full_Preprint.pdf](457_OpenAI_2026_Ordinary_Two_Point_Correlations_Full_Preprint.pdf) — Preprint íntegro de 24 de septiembre, consultado para L0036 y el grafo binario. El PDF previo `456_OpenAI_2026.pdf` tiene el árbol de páginas ilegible. [Fuente](https://mathcommunity.github.io/oai-math-revised/papers/Ordinary-two-point-correlations-of-multiplicative-functions-September-24-2026/final.pdf).
+- [457_OpenAI_2026_Ordinary_Two_Point_Correlations_Full_Preprint.pdf](457_OpenAI_2026_Ordinary_Two_Point_Correlations_Full_Preprint.pdf) — Preprint íntegro de 24 de septiembre, consultado para L0036 y el grafo binario. [Fuente](https://mathcommunity.github.io/oai-math-revised/papers/Ordinary-two-point-correlations-of-multiplicative-functions-September-24-2026/final.pdf).
 - [465_Pei_2026_Roadmap_Alpoge_Lean_RH_Dirichlet_GRH.pdf](465_Pei_2026_Roadmap_Alpoge_Lean_RH_Dirichlet_GRH.pdf) — Teorema 2.1 y §2.7. Guía de enunciados, con enlace a la versión de la autora o autor en https://peabrane.github.io/files/pei-2026-claimed-lean-proof-rh-roadmap.pdf. [Fuente](https://doi.org/10.5281/zenodo.24405360).
 - [476_Pollack_2003_pAdic_L_Function_Supersingular_Prime.pdf](476_Pollack_2003_pAdic_L_Function_Supersingular_Prime.pdf) — §4.2 y Teorema 5.6. Artículo de Duke Math. J. 118, 523–558. [Fuente](https://math.bu.edu/people/rpollack/Papers/On_the_padic_Lfunction_of_a_modular_form_at_a_ss_prime.pdf).
 - [503_Rubinstein_2026_Outline_Shortened_Proof_RH_v1_5_15.pdf](503_Rubinstein_2026_Outline_Shortened_Proof_RH_v1_5_15.pdf) — Versión 1.5.15, 11 de diciembre de 2026. Exposición de la prueba abreviada. [Fuente](https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/rh-outline.pdf).
@@ -35,7 +35,7 @@
 
 ## Incidencias vigentes
 
-- El archivo `456_OpenAI_2026.pdf` tiene el árbol de páginas dañado. La versión íntegra que se cotejó para TP v22 se enlaza en las altas de esta edición.
+- PDF truncados (cortados a 768 KB, solo se conserva el principio): `013_Amice_1975.pdf`, `356_Kubert_1979.pdf`, `392_Lucas_1878.pdf`, `393_Lucas_1878_2369311.pdf`, `394_Lucas_1878_2369373.pdf`, `417_Menchoff_1923.pdf`, `481_Rademacher_1922.pdf`, `525_Siegel_1935.pdf`, `541_Stickelberger_1890.pdf`. Hay que volver a descargarlos.
 
 - PDF sin capa de texto: `098_Brent_1979_Zeros_Riemann_Zeta_Critical_Strip.pdf`, `225_Gonek_1985_Formula_Landau_Mean_Values_Zeta_INCOMPLETE_pp92-96.pdf`, `572_Volchkov_1995_Equality_Equivalent_Riemann_Hypothesis_Russian.pdf`.
 - OCR delicado en fórmulas: `030_Backlund_1916_Nullstellen_Riemannschen_Zetafunktion.pdf` y `590_vonMangoldt_1905_Verteilung_Nullstellen_Riemannschen_Funktion_Xi.pdf`.
@@ -712,7 +712,7 @@ Citados en esta línea y sin PDF en la biblioteca:
 | [061_Billingsley_1995_Probability_and_Measure_3rd_ed.pdf](061_Billingsley_1995_Probability_and_Measure_3rd_ed.pdf) | 608 | Billingsley (1995), *Probability and Measure, 3.ª ed.*. |
 | [062_Bjorner_2011_Cell_Complex_Number_Theory.pdf](062_Bjorner_2011_Cell_Complex_Number_Theory.pdf) | 16 |  |
 | [063_Blais_2004.pdf](063_Blais_2004.pdf) | 14 |  |
-| [064_Blais_2021.pdf](064_Blais_2021.pdf) | — |  |
+| [064_Blais_2021.pdf](064_Blais_2021.pdf) | 82 | A. Blais, A. L. Grimsmo, S. M. Girvin, A. Wallraff, *Circuit quantum electrodynamics*. arXiv:2005.12667v1. |
 | [065_Bloch_2000_Higher_Regulators_K_Theory_Zeta_Elliptic_Curves.pdf](065_Bloch_2000_Higher_Regulators_K_Theory_Zeta_Elliptic_Curves.pdf) | 110 |  |
 | [066_Blok-Gremmen_2016_Ecological_Innovation_Biomimicry.pdf](066_Blok-Gremmen_2016_Ecological_Innovation_Biomimicry.pdf) | 15 |  |
 | [067_Bogomolny-Keating_1995_Random_Matrix_Theory_Riemann_Zeros_I_Three_Four_Point_Correlations.pdf](067_Bogomolny-Keating_1995_Random_Matrix_Theory_Riemann_Zeros_I_Three_Four_Point_Correlations.pdf) | 17 |  |
@@ -878,7 +878,7 @@ Citados en esta línea y sin PDF en la biblioteca:
 | [227_Gonek_2012_Finite_Euler_Products_Riemann_Hypothesis.pdf](227_Gonek_2012_Finite_Euler_Products_Riemann_Hypothesis.pdf) | 35 |  |
 | [228_GordinPeligrad2011_2011_On_the_functional_central_limit_theorem_via_martingale_approximation.pdf](228_GordinPeligrad2011_2011_On_the_functional_central_limit_theorem_via_martingale_approximation.pdf) | 17 |  |
 | [229_Gorodetsky_2021.pdf](229_Gorodetsky_2021.pdf) | 40 |  |
-| [230_Gorodetsky_2023.pdf](230_Gorodetsky_2023.pdf) | — |  |
+| [230_Gorodetsky_2023.pdf](230_Gorodetsky_2023.pdf) | 34 | O. Gorodetsky, A. P. Mangerel, B. Rodgers, *Squarefrees are Gaussian in short intervals*. arXiv:2112.12234v3. |
 | [231_Gouezel2010_2010_Almost_sure_invariance_principle_for_dynamical_systems_by_spectral_methods.pdf](231_Gouezel2010_2010_Almost_sure_invariance_principle_for_dynamical_systems_by_spectral_methods.pdf) | 33 |  |
 | [232_Graham-Kolesnik_1991_Computing_Optimal_Exponent_Pairs.pdf](232_Graham-Kolesnik_1991_Computing_Optimal_Exponent_Pairs.pdf) | 16 |  |
 | [233_Graham-Kolesnik_1991_Simplest_Van_Der_Corput_Estimates.pdf](233_Graham-Kolesnik_1991_Simplest_Van_Der_Corput_Estimates.pdf) | 15 |  |
@@ -911,7 +911,7 @@ Citados en esta línea y sin PDF en la biblioteca:
 | [260_HerichiLapidus2014_2014_Truncated_infinitesimal_shifts_spectral_operators_and_quantized_universality_of_the_Riemann_zeta_function.pdf](260_HerichiLapidus2014_2014_Truncated_infinitesimal_shifts_spectral_operators_and_quantized_universality_of_the_Riemann_zeta_function.pdf) | 45 |  |
 | [261_HerreraMoree2018_2018_Coefficients_and_higher_order_derivatives_of_cyclotomic_polynomials_old_and_new.pdf](261_HerreraMoree2018_2018_Coefficients_and_higher_order_derivatives_of_cyclotomic_polynomials_old_and_new.pdf) | 30 |  |
 | [262_HeuslerEtAl2007_2007_Periodic_orbit_theory_of_level_correlations.pdf](262_HeuslerEtAl2007_2007_Periodic_orbit_theory_of_level_correlations.pdf) | 6 |  |
-| [263_Heyl_2013.pdf](263_Heyl_2013.pdf) | — |  |
+| [263_Heyl_2013.pdf](263_Heyl_2013.pdf) | 8 | M. Heyl et al., *Dynamical quantum phase transitions in the transverse field Ising model*. arXiv:1206.2505v2. |
 | [264_Hiary-Leong-Yang_2024_Explicit_Bounds_Zeta_1_Line_arXiv_v3.pdf](264_Hiary-Leong-Yang_2024_Explicit_Bounds_Zeta_1_Line_arXiv_v3.pdf) | 31 | Versión v3; se mantiene intacta la v2 (`265_Hiary-Leong-Yang_2025_Explicit_Bounds_Zeta_1_Line.pdf`). |
 | [265_Hiary-Leong-Yang_2025_Explicit_Bounds_Zeta_1_Line.pdf](265_Hiary-Leong-Yang_2025_Explicit_Bounds_Zeta_1_Line.pdf) | 31 |  |
 | [266_Hiary-Patel-Yang_2024_Improved_Explicit_Estimate_Zeta_Critical_Line.pdf](266_Hiary-Patel-Yang_2024_Improved_Explicit_Estimate_Zeta_Critical_Line.pdf) | 23 |  |
@@ -981,11 +981,11 @@ Citados en esta línea y sin PDF en la biblioteca:
 | [330_Kelly-Le_2018_Van_Der_Corput_Sets_Compact_Groups.pdf](330_Kelly-Le_2018_Van_Der_Corput_Sets_Compact_Groups.pdf) | 7 |  |
 | [331_KhorunzhiyMarckert2009_2009_Uniform_bounds_for_exponential_moment_of_maximum_of_a_Dyck_path.pdf](331_KhorunzhiyMarckert2009_2009_Uniform_bounds_for_exponential_moment_of_maximum_of_a_Dyck_path.pdf) | 8 |  |
 | [332_Kinnunen_1997_Hardy_Littlewood_Maximal_Function_Sobolev_Function.pdf](332_Kinnunen_1997_Hardy_Littlewood_Maximal_Function_Sobolev_Function.pdf) | 6 |  |
-| [333_Kirchmair_2013.pdf](333_Kirchmair_2013.pdf) | — |  |
+| [333_Kirchmair_2013.pdf](333_Kirchmair_2013.pdf) | 11 | G. Kirchmair et al., *Observation of quantum state collapse and revival due to the single-photon Kerr effect*. arXiv:1211.2228v1. |
 | [334_Knopp_1994_Dirichlet_Series_Riemann_Functional_Equation.pdf](334_Knopp_1994_Dirichlet_Series_Riemann_Functional_Equation.pdf) | 12 |  |
 | [335_Kobayashi_2002_Iwasawa_Theory_Elliptic_Curves_Supersingular.pdf](335_Kobayashi_2002_Iwasawa_Theory_Elliptic_Curves_Supersingular.pdf) | 56 | Shin-ichi Kobayashi (2002), *Iwasawa theory for elliptic curves at supersingular primes*. Preprint UTMS 2002–4. Artículo publicado en Invent. Math. 152 (2003), 1–36. |
 | [336_Koblitz_1983_pAdic_Eigen_Functions_Kubert_Distributions.pdf](336_Koblitz_1983_pAdic_Eigen_Functions_Kubert_Distributions.pdf) | 13 | Edición de revista, pp. 674–686. |
-| [337_Koch_2007.pdf](337_Koch_2007.pdf) | — |  |
+| [337_Koch_2007.pdf](337_Koch_2007.pdf) | 21 | J. Koch et al., *Charge insensitive qubit design derived from the Cooper pair box*. arXiv:cond-mat/0703002v2. |
 | [338_Kolountzakis-Revesz_2003_Turan_Extremal_Problem.pdf](338_Kolountzakis-Revesz_2003_Turan_Extremal_Problem.pdf) | 18 |  |
 | [339_Kolyvagin_1990_Euler_Systems.pdf](339_Kolyvagin_1990_Euler_Systems.pdf) | 49 |  |
 | [340_Komori-Matsumoto-Tsumura_2023_Zeta_Functions_Root_Systems.pdf](340_Komori-Matsumoto-Tsumura_2023_Zeta_Functions_Root_Systems.pdf) | 419 |  |
@@ -1024,7 +1024,7 @@ Citados en esta línea y sin PDF en la biblioteca:
 | [373_Lazard_1955_Groupes_de_Lie_Formels.pdf](373_Lazard_1955_Groupes_de_Lie_Formels.pdf) | 25 | Artículo clásico sobre grupos formales, pp. 251–274 más portada. |
 | [374_LeClair_2016_Riemann_Hypothesis_Random_Walks_Zeta_Case.pdf](374_LeClair_2016_Riemann_Hypothesis_Random_Walks_Zeta_Case.pdf) | 20 |  |
 | [375_LeeLeong2024_2024_New_explicit_bounds_for_the_Mertens_function_and_the_reciprocal_of_the_Riemann_zeta_function.pdf](375_LeeLeong2024_2024_New_explicit_bounds_for_the_Mertens_function_and_the_reciprocal_of_the_Riemann_zeta_function.pdf) | 25 |  |
-| [376_Lee_2019.pdf](376_Lee_2019.pdf) | — |  |
+| [376_Lee_2019.pdf](376_Lee_2019.pdf) | 11 | M. Lee et al., *Ion-based nondestructive sensor for cavity photon numbers*. arXiv:1810.13340v1. |
 | [377_Leong_2024_Explicit_Estimates_Log_Derivative_Reciprocal_Zeta.pdf](377_Leong_2024_Explicit_Estimates_Log_Derivative_Reciprocal_Zeta.pdf) | 31 |  |
 | [378_Lester-Matomaki-Radziwill_2015_Small_Scale_Zeros_Modular_Forms.pdf](378_Lester-Matomaki-Radziwill_2015_Small_Scale_Zeros_Modular_Forms.pdf) | 31 |  |
 | [379_Lev-Olevskii_2015_Quasicrystals_Poisson_Summation_Formula.pdf](379_Lev-Olevskii_2015_Quasicrystals_Poisson_Summation_Formula.pdf) | 16 |  |
@@ -1046,7 +1046,7 @@ Citados en esta línea y sin PDF en la biblioteca:
 | [395_Lyubarskii-Seip_1997_Complete_Interpolating_Sequences_Paley_Wiener_Muckenhoupt_Ap.pdf](395_Lyubarskii-Seip_1997_Complete_Interpolating_Sequences_Paley_Wiener_Muckenhoupt_Ap.pdf) | 16 |  |
 | [396_LyubarskiiVershynin2010_2010_Uncertainty_principles_and_vector_quantization.pdf](396_LyubarskiiVershynin2010_2010_Uncertainty_principles_and_vector_quantization.pdf) | 13 |  |
 | [397_Manin_1995_Lectures_Zeta_Functions_Motives.pdf](397_Manin_1995_Lectures_Zeta_Functions_Motives.pdf) | 44 | Yuri Manin (1995), *Lectures on zeta functions and motives (according to Deninger and Kurokawa)*. Astérisque 228, pp. 121–163. Teorema 5.2.1, p. 159, equivalente al 8.2.1 de la versión de Johns Hopkins. |
-| [398_Martin_2023.pdf](398_Martin_2023.pdf) | — |  |
+| [398_Martin_2023.pdf](398_Martin_2023.pdf) | 16 | G. Martin, M. J. Mossinghoff, T. S. Trudgian, *Fake mu's*. arXiv:2112.05227v1. |
 | [399_Massart_1990_Tight_Constant_in_DKW_Inequality.pdf](399_Massart_1990_Tight_Constant_in_DKW_Inequality.pdf) | 15 | Massart (1990), *The Tight Constant in the Dvoretzky–Kiefer–Wolfowitz Inequality*. |
 | [400_Matiyasevich2007a_1983_Hidden_Life_of_Riemann_s_Zeta_Function_1_Arrow_Bow_and_Targets.pdf](400_Matiyasevich2007a_1983_Hidden_Life_of_Riemann_s_Zeta_Function_1_Arrow_Bow_and_Targets.pdf) | 23 |  |
 | [401_Matiyasevich2007b_2007_Hidden_Life_of_Riemann_s_Zeta_Function_2_Electrons_and_Trains.pdf](401_Matiyasevich2007b_2007_Hidden_Life_of_Riemann_s_Zeta_Function_2_Electrons_and_Trains.pdf) | 9 |  |
@@ -1062,8 +1062,8 @@ Citados en esta línea y sin PDF en la biblioteca:
 | [411_Matomaki_2010_Smooth_Numbers_Short_Intervals.pdf](411_Matomaki_2010_Smooth_Numbers_Short_Intervals.pdf) | 4 |  |
 | [412_Matomaki_2015.pdf](412_Matomaki_2015.pdf) | 33 |  |
 | [413_Matomaki_2016_Smooth_Numbers_Short_Intervals_II.pdf](413_Matomaki_2016_Smooth_Numbers_Short_Intervals_II.pdf) | 16 |  |
-| [414_Matomaki_2020.pdf](414_Matomaki_2020.pdf) | — |  |
-| [415_Matomaki_2026.pdf](415_Matomaki_2026.pdf) | — |  |
+| [414_Matomaki_2020.pdf](414_Matomaki_2020.pdf) | 52 | K. Matomäki, M. Radziwiłł, T. Tao, *Fourier uniformity of bounded multiplicative functions in short intervals on average*. arXiv:1812.01224v1. |
+| [415_Matomaki_2026.pdf](415_Matomaki_2026.pdf) | 105 | Mismo artículo que `403_Matomaki-Radziwill-Shao-Tao-Teravainen_2024_Higher_Uniformity_II_arXiv_v2.pdf`. arXiv:2411.05770v2. |
 | [416_MelottiSaias2020_2020_On_path_partitions_of_the_divisor_graph.pdf](416_MelottiSaias2020_2020_On_path_partitions_of_the_divisor_graph.pdf) | 13 |  |
 | [417_Menchoff_1923.pdf](417_Menchoff_1923.pdf) | — |  |
 | [418_Mertens_1874.pdf](418_Mertens_1874.pdf) | 51 | Franz Mertens (1874), *Ueber einige asymptotische Gesetze der Zahlentheorie*. J. Reine Angew. Math. 77, pp. 289–338. Copia completa de GDZ que sustituye el PDF ilegible conservando número y nombre. |
@@ -1104,8 +1104,8 @@ Citados en esta línea y sin PDF en la biblioteca:
 | [453_Olver_1974_Introduction_Asymptotics_Special_Functions.pdf](453_Olver_1974_Introduction_Asymptotics_Special_Functions.pdf) | 324 | Libro independiente de 1974, formado por los siete primeros capítulos de Asymptotics and Special Functions; ISBN 0-12-525856-9. |
 | [454_Olver_1997_Asymptotics_Special_Functions_AK_Peters_Reprint.pdf](454_Olver_1997_Asymptotics_Special_Functions_AK_Peters_Reprint.pdf) | 591 | Reimpresión A K Peters de 1997 de la obra de 1974; portada y datos editoriales verificados en el PDF local. |
 | [455_Olver_1997_Asymptotics_Special_Functions_SOLO_Portada_Indice_8pp.pdf](455_Olver_1997_Asymptotics_Special_Functions_SOLO_Portada_Indice_8pp.pdf) | 8 |  |
-| [456_OpenAI_2026.pdf](456_OpenAI_2026.pdf) | — |  |
-| [457_OpenAI_2026_Ordinary_Two_Point_Correlations_Full_Preprint.pdf](457_OpenAI_2026_Ordinary_Two_Point_Correlations_Full_Preprint.pdf) | 87 | OpenAI (2026), *Ordinary two-point correlations of multiplicative functions*. Preprint íntegro de 24 de septiembre, consultado para L0036 y el grafo binario. El PDF previo `456_OpenAI_2026.pdf` tiene el árbol de páginas ilegible. |
+| [456_OpenAI_2026.pdf](456_OpenAI_2026.pdf) | 87 | Mismo preprint que `457_OpenAI_2026_Ordinary_Two_Point_Correlations_Full_Preprint.pdf`. |
+| [457_OpenAI_2026_Ordinary_Two_Point_Correlations_Full_Preprint.pdf](457_OpenAI_2026_Ordinary_Two_Point_Correlations_Full_Preprint.pdf) | 87 | OpenAI (2026), *Ordinary two-point correlations of multiplicative functions*. Preprint íntegro de 24 de septiembre, consultado para L0036 y el grafo binario. |
 | [458_OwczarekPrellberg2014_2014_Pressure_exerted_by_a_vesicle_on_a_surface.pdf](458_OwczarekPrellberg2014_2014_Pressure_exerted_by_a_vesicle_on_a_surface.pdf) | 10 |  |
 | [459_Pandey_2024.pdf](459_Pandey_2024.pdf) | 33 |  |
 | [460_Pandey_2026.pdf](460_Pandey_2026.pdf) | 4 |  |
@@ -1141,7 +1141,7 @@ Citados en esta línea y sin PDF en la biblioteca:
 | [490_Richard_2005_Q_Functional_Equations_Excursion_Moments.pdf](490_Richard_2005_Q_Functional_Equations_Excursion_Moments.pdf) | 35 |  |
 | [491_Riemann-Wilkins_1859_Prime_Counting_English_Translation.pdf](491_Riemann-Wilkins_1859_Prime_Counting_English_Translation.pdf) | 10 |  |
 | [492_RigalZadunaisky2015_2015_Twisted_semigroup_algebras.pdf](492_RigalZadunaisky2015_2015_Twisted_semigroup_algebras.pdf) | 30 |  |
-| [493_Rigetti_2012.pdf](493_Rigetti_2012.pdf) | — |  |
+| [493_Rigetti_2012.pdf](493_Rigetti_2012.pdf) | 4 | C. Rigetti et al., *Superconducting qubit in waveguide cavity with coherence time approaching 0.1ms*. arXiv:1202.5533v1. |
 | [494_Robert_1975_Regularite_Ideaux_Premiers_CM.pdf](494_Robert_1975_Regularite_Ideaux_Premiers_CM.pdf) | 7 | Artículo para el caso de número de clases uno y sus antecedentes sobre Hurwitz. |
 | [495_Robert_1978_Nombres_de_Hurwitz_et_Unites_Elliptiques.pdf](495_Robert_1978_Nombres_de_Hurwitz_et_Unites_Elliptiques.pdf) | 94 | Edición de revista más portada, pp. 297–389. Unidades elípticas y cuerpos cuadráticos imaginarios. |
 | [496_Rodgers-Tao_2020_de_Bruijn_Newman_Constant_Non_Negative.pdf](496_Rodgers-Tao_2020_de_Bruijn_Newman_Constant_Non_Negative.pdf) | 62 | Rodgers y Tao (2020), *The de Bruijn–Newman constant is non-negative*. Edición publicada de la obra cuyo preprint arXiv:1801.05914 ya figura en la biblioteca. |
@@ -1160,7 +1160,7 @@ Citados en esta línea y sin PDF en la biblioteca:
 | [509_Sawin_2022_Mobius_Cancellation_Polynomial_Sequences.pdf](509_Sawin_2022_Mobius_Cancellation_Polynomial_Sequences.pdf) | 177 |  |
 | [510_Schatte_1988_On_Strong_Versions_of_the_Central_Limit_Theorem.pdf](510_Schatte_1988_On_Strong_Versions_of_the_Central_Limit_Theorem.pdf) | 8 | Schatte (1988), *On Strong Versions of the Central Limit Theorem*. |
 | [511_Schechter_2002_Principles_Functional_Analysis_Second_Edition.pdf](511_Schechter_2002_Principles_Functional_Analysis_Second_Edition.pdf) | 444 |  |
-| [512_Sears_2012.pdf](512_Sears_2012.pdf) | — |  |
+| [512_Sears_2012.pdf](512_Sears_2012.pdf) | 11 | A. P. Sears et al., *Photon shot noise dephasing in the strong-dispersive limit of circuit QED*. arXiv:1206.1265v1. |
 | [513_Sekatskii-Beltraminelli-Merlini_2012_Integrals_Logarithm_Zeta_RH.pdf](513_Sekatskii-Beltraminelli-Merlini_2012_Integrals_Logarithm_Zeta_RH.pdf) | 22 |  |
 | [514_Sekatskii_2013_Generalized_Bombieri_Lagarias_Li_Criterion.pdf](514_Sekatskii_2013_Generalized_Bombieri_Lagarias_Li_Criterion.pdf) | 13 |  |
 | [515_Sekatskii_2014_Generalized_Li_Criterion_Zeroes_Location.pdf](515_Sekatskii_2014_Generalized_Li_Criterion_Zeroes_Location.pdf) | 24 |  |
@@ -1224,7 +1224,7 @@ Citados en esta línea y sin PDF en la biblioteca:
 | [573_Weil_1952_Formules_Explicites_Nombres_Premiers_Transcription_VellaChemla.pdf](573_Weil_1952_Formules_Explicites_Nombres_Premiers_Transcription_VellaChemla.pdf) | 11 |  |
 | [574_Wilf_2004_Redheffer_Matrix_Partially_Ordered_Set.pdf](574_Wilf_2004_Redheffer_Matrix_Partially_Ordered_Set.pdf) | 5 |  |
 | [575_Xylouris_2011_Nullstellen_Dirichletschen_L_Funktionen_Kleinste_Primzahl.pdf](575_Xylouris_2011_Nullstellen_Dirichletschen_L_Funktionen_Kleinste_Primzahl.pdf) | 110 |  |
-| [576_Yan_2018.pdf](576_Yan_2018.pdf) | — |  |
+| [576_Yan_2018.pdf](576_Yan_2018.pdf) | 12 | F. Yan et al., *Distinguishing coherent and thermal photon noise in a circuit QED system*. arXiv:1801.00467v1. |
 | [577_Yang_2024_Explicit_Bounds_Zeta_Critical_Strip_Zero_Free_Region.pdf](577_Yang_2024_Explicit_Bounds_Zeta_Critical_Strip_Zero_Free_Region.pdf) | 53 |  |
 | [578_Yoshida_2008_Local_Class_Field_Theory_Lubin_Tate_arXiv_v2.pdf](578_Yoshida_2008_Local_Class_Field_Theory_Lubin_Tate_arXiv_v2.pdf) | 21 | Teruyoshi Yoshida (2008), *Local class field theory via Lubin–Tate theory*. Lema 3.4 y Proposición 3.5, comparación de modelos para U01331. |
 | [579_Young_1974_Inequalities_Perturbation_Theorem_Paley_Wiener.pdf](579_Young_1974_Inequalities_Perturbation_Theorem_Paley_Wiener.pdf) | 3 |  |
